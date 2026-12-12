@@ -30,11 +30,19 @@ export function vindPaginas(html, basis) {
 }
 
 /** Maak van een pagina een document, of null als er geen plaats uit de regio op staat. */
-export function leesDeelnemersPagina(html, url, gaz) {
+export function leesDeelnemersPagina(html, url, gaz, jaar = null) {
   let { h1, tekst } = htmlNaarTekst(html, { selectors: ['main', 'article', 'body'] });
   // Oude seizoenen staan onder 'Archief': die niet meenemen, anders krijg je signalen van jaren terug.
   const archief = tekst.search(/\n(?:Archief|Eerdere seizoenen|Vorige seizoenen)\b/);
   if (archief > 400) tekst = tekst.slice(0, archief);
+  // Sommige pagina's zetten oude seizoenen onder een kop als 'seizoen 4 - 2019': vanaf daar afkappen.
+  const ditJaar = jaar || new Date().getFullYear();
+  for (const m of tekst.matchAll(/\n[^\n]{0,90}\bseizoen \d+\s*[-–]\s*(20\d\d)\b/gi)) {
+    if (+m[1] < ditJaar - 1 && m.index > 400) {
+      tekst = tekst.slice(0, m.index);
+      break;
+    }
+  }
   const hits = gaz.zoek(tekst);
   const programma = h1.replace(/\b(deelnemers|kandidaten)\b/gi, '').replace(/\s+/g, ' ').trim() || null;
   return {

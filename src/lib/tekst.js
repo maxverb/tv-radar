@@ -65,6 +65,12 @@ export function vttNaarCues(vtt) {
       .slice(i + 1)
       .join(' ')
       .replace(/<[^>]+>/g, '')
+      .replace(/&amp;/g, '&')
+      .replace(/&lt;/g, '<')
+      .replace(/&gt;/g, '>')
+      .replace(/&quot;/g, '"')
+      .replace(/&#0?39;|&apos;/g, "'")
+      .replace(/&nbsp;/g, ' ')
       .replace(/\s+/g, ' ')
       .trim();
     if (tekst) cues.push({ t, tekst });

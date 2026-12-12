@@ -6,7 +6,7 @@ import { bouwGazetteer } from '../src/lib/gazetteer.js';
 import { vttNaarCues, htmlNaarTekst, fragmenten } from '../src/lib/tekst.js';
 import { legeState, maakSignaal, voegToe, status } from '../src/lib/store.js';
 import { vanNl, nlDag, plusDagen } from '../src/lib/tijd.js';
-import { leesGidsPagina } from '../src/bronnen/gids.js';
+import { leesGidsPagina, leesNpoGids } from '../src/bronnen/gids.js';
 import { leesDeelnemersPagina, vindPaginas } from '../src/bronnen/deelnemers.js';
 import { leesFeed, leesLinks } from '../src/bronnen/nieuws.js';
 import { passages } from '../src/bronnen/ondertitels.js';
@@ -152,4 +152,31 @@ test('tekst: pagina naar leesbare regels en fragmenten rond treffers', () => {
   const f = fragmenten(tekst, gaz.zoek(tekst), { venster: 30 });
   assert.ok(f.includes('Zij woont in Leiden.'));
   assert.ok(f.length < 120);
+});
+
+test('NPO-gids: beschrijving met plaatsnaam wordt een gidsregel, nieuws en verleden niet', () => {
+  const nu = new Date('2026-12-13T09:00:00Z');
+  const om = (iso) => Math.floor(new Date(iso).getTime() / 1000);
+  const items = [
+    { mainTitle: 'MAX Maakt Mogelijk', synopsis: 'De 99-jarige Geertje uit Rijswijk heeft lang als sopraan gezongen.', programStart: om('2026-12-14T10:30:00Z') },
+    { mainTitle: 'NOS Journaal', synopsis: 'Nieuws uit Rotterdam.', programStart: om('2026-12-14T19:00:00Z') },
+    { mainTitle: 'Oud programma', synopsis: 'Opgenomen in Leiden.', programStart: om('2026-12-12T19:00:00Z') },
+    { mainTitle: 'Zonder plaats', synopsis: 'Niets bijzonders.', programStart: om('2026-12-14T20:00:00Z') },
+  ];
+  const docs = leesNpoGids(items, 'NPO 2', gaz, ['nos journaal'], nu);
+  assert.equal(docs.length, 1);
+  assert.equal(docs[0].meta.programma, 'MAX Maakt Mogelijk');
+  assert.equal(docs[0].meta.start, '2026-12-14T10:30:00.000Z');
+  assert.equal(docs[0].hits[0].gemeente, 'Rijswijk');
+});
+
+test('ondertitels: tekens als &amp; worden gewoon leesbaar', () => {
+  const cues = vttNaarCues('WEBVTT\n\n00:00:01.000 --> 00:00:03.000\nSing &amp; Dance in Rotterdam\n');
+  assert.equal(cues[0].tekst, 'Sing & Dance in Rotterdam');
+});
+
+test('deelnemerspagina: oude seizoenen onder een jaartal-kop tellen niet mee', () => {
+  const html = '<html><body><main><h1>Het Perfecte Plaatje Deelnemers</h1><p>' + 'Dit seizoen op RTL 4. '.repeat(30) + '</p><p>Giel komt uit Haarlem.</p><h2>Deelnemers Het Perfecte Plaatje seizoen 4 - 2019</h2><p>Jan uit Rotterdam won.</p></main></body></html>';
+  const { document } = leesDeelnemersPagina(html, 'https://x/deelnemers', gaz, 2026);
+  assert.equal(document, null);
 });

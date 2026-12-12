@@ -5,6 +5,7 @@
     "actief": true,
     "naam": "Tv-gids (TVgids.nl)",
     "dagen_vooruit": 7,
+    "npo_beschrijvingen": true,
     "zenders": [
       { "id": "npo1", "naam": "NPO 1" },
       { "id": "npo2", "naam": "NPO 2" },
@@ -81,6 +82,7 @@
     "Nieuwsuur", "EenVandaag", "Goedemorgen Nederland", "WNL op Zondag", "Buitenhof", "Op1", "Pauw", "Bar Laat",
     "Sven op 1", "Khalid & Sophie", "Vandaag Inside", "De Oranjezomer", "Nieuws van de Dag",
     "RTL Nieuws", "RTL Weer", "RTL Z Nieuws", "Editie NL", "RTL Boulevard", "RTL Tonight", "Hart van Nederland", "Shownieuws",
+    "Ongehoord Nieuws", "Wat speelt er", "Café Kockelmann", "Even tot hier",
     "Studio Voetbal", "Studio Sport", "Veronica Offside", "Politiek", "Kamerdebat", "Vragenuur",
     "Teleshop", "Tommy Teleshopping", "Tel Sell", "Nederland in Beweging", "Socutera", "Zendtijd Politieke Partijen"
   ],

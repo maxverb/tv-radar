@@ -37,6 +37,63 @@ export function leesGidsPagina(html, dag, zender) {
   return uit;
 }
 
+/**
+ * De eigen gids van NPO heeft per aflevering een langere beschrijving dan TVgids.nl.
+ * Die lezen we erbij voor NPO 1, 2 en 3. Lukt het niet, dan draait de rest gewoon door.
+ */
+export function leesNpoGids(items, zenderNaam, gaz, overslaan, nu) {
+  const documenten = [];
+  for (const item of Array.isArray(items) ? items : []) {
+    if (!item?.programStart) continue;
+    const start = new Date(item.programStart * 1000);
+    if (start < new Date(nu.getTime() - 3 * 3600e3)) continue;
+    const titel = item.series?.title || item.mainTitle || '';
+    const t = norm(titel);
+    if (!t || overslaan.some((o) => t === o || t.startsWith(o + ' '))) continue;
+    const tekst = [item.mainTitle, item.episodeTitle, item.synopsis].filter((x) => typeof x === 'string' && x.trim()).join('. ');
+    const hits = gaz.zoek(tekst);
+    if (!hits.length) continue;
+    documenten.push({
+      bron: 'gids',
+      bronNaam: `NPO-gids ${zenderNaam}`,
+      id: `npogids:${zenderNaam}:${start.toISOString()}:${t}`,
+      hash: hash(tekst),
+      url: 'https://npo.nl/start/gids',
+      titel: item.mainTitle || titel,
+      tekst,
+      hits,
+      meta: { programma: titel, zender: zenderNaam, start: start.toISOString() },
+    });
+  }
+  return documenten;
+}
+
+async function npoBeschrijvingen({ config, gaz, nu, log }, overslaan) {
+  const API = 'https://npo.nl/start/api/domain';
+  const documenten = [];
+  try {
+    const kanalen = await haal(`${API}/guide-channels`, { als: 'json' });
+    const gekozen = (Array.isArray(kanalen) ? kanalen : []).filter((k) => /^NPO ?[123]$/.test(String(k.title || '')));
+    const vandaag = nlDag(nu);
+    let dagenMetInhoud = 0;
+    for (let i = 0; i <= config.gids.dagen_vooruit; i++) {
+      const dag = plusDagen(vandaag, i);
+      let gevonden = 0;
+      for (const k of gekozen) {
+        const items = await haal(`${API}/guide-channel?guid=${k.guid}&date=${ddmmjjjj(dag)}`, { als: 'json', pogingen: 1 }).catch(() => []);
+        if (Array.isArray(items)) gevonden += items.length;
+        documenten.push(...leesNpoGids(items, String(k.title).replace(/^NPO ?(\d)$/, 'NPO $1'), gaz, overslaan, nu));
+      }
+      if (!gevonden) break;
+      dagenMetInhoud++;
+    }
+    log(`gids: NPO-beschrijvingen voor ${dagenMetInhoud} dagen, ${documenten.length} met een plaats uit de regio`);
+  } catch (e) {
+    log(`gids: NPO-beschrijvingen overgeslagen (${e.message})`);
+  }
+  return documenten;
+}
+
 export async function haalOp({ config, gaz, nu, log }) {
   const c = config.gids;
   const vandaag = nlDag(nu);
@@ -91,6 +148,7 @@ export async function haalOp({ config, gaz, nu, log }) {
     });
   }
   log(`gids: ${paginas} pagina's, ${alle.length} uitzendingen, ${documenten.length} met een plaats uit de regio`);
+  if (c.npo_beschrijvingen) documenten.push(...(await npoBeschrijvingen({ config, gaz, nu, log }, overslaan)));
   return {
     documenten,
     uitzendingen: alle,
