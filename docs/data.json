@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-12T23:48:52.730Z",
+ "gemaakt": "2026-12-12T23:57:23.124Z",
  "ai": false,
  "aiMelding": null,
  "omroepen": {
@@ -45,25 +45,25 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 39,
-   "melding": "4 van 4 bronnen bereikbaar, 39 nieuwe artikelen gelezen",
-   "op": "2026-12-12T23:48:52.730Z"
+   "aantal": 0,
+   "melding": "4 van 4 bronnen bereikbaar, 0 nieuwe artikelen gelezen",
+   "op": "2026-12-12T23:57:23.124Z"
   },
   {
    "id": "deelnemers",
    "naam": "Deelnemerspagina's (Ziggo)",
    "ok": true,
-   "aantal": 28,
-   "melding": "28 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-12T23:48:52.730Z"
+   "aantal": 29,
+   "melding": "29 pagina's met iemand uit de regio in beeld, 2 mislukt",
+   "op": "2026-12-12T23:57:23.124Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
-   "ok": true,
-   "aantal": 82,
-   "melding": "82 uitzendingen doorzocht, bij 28 was (nog) geen ondertitel",
-   "op": "2026-12-12T23:48:52.730Z"
+   "ok": false,
+   "aantal": 0,
+   "melding": "Geen ondertitels kunnen lezen (26 geprobeerd). Mogelijk blokkeert NPO verzoeken van buiten Nederland.",
+   "op": "2026-12-12T23:57:23.124Z"
   },
   {
    "id": "gids",
@@ -71,18 +71,350 @@
    "ok": true,
    "aantal": 2803,
    "melding": "2803 uitzendingen gelezen",
-   "op": "2026-12-12T23:48:52.730Z"
+   "op": "2026-12-12T23:57:23.124Z"
   }
  ],
  "telling": {
-  "beoordeeld": 66,
-  "nieuw": 83,
-  "moment": 8,
-  "dubbel": 0,
+  "beoordeeld": 15,
+  "nieuw": 9,
+  "moment": 1,
+  "dubbel": 5,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "rijnmond|rotterdam|https www ziggo nl entertainment series boxing gladiators boxing gladiators 2026",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": null,
+   "zender": "Videoland",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-12T23:57:23.124Z",
+   "bijgewerkt": "2026-12-12T23:57:23.124Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ditie is het evenement gegroeid en zijn er nu bijna 3.000 plaatsen in het Topsportcentrum Rotterdam. De tweede editie van Boxing Gladiators werd voor het eerst live gestreamd, zodat nog meer…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/boxing-gladiators/boxing-gladiators-2026",
+     "titel": "https://www.ziggo.nl/entertainment/series/boxing-gladiators/boxing-gladiators-2026",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|lisse|meer dan verwacht",
+   "omroep": "west",
+   "gemeente": "Lisse",
+   "plaats": "Lisse",
+   "persoon": null,
+   "programma": "Meer dan verwacht",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-12T23:57:23.124Z",
+   "bijgewerkt": "2026-12-12T23:57:23.124Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Meer dan verwacht. Decemberdrukte. De feestdagen zijn begonnen. In Lisse kunnen Ivy, Mae en Nova hun enthousiasme nauwelijks bedwingen, want ze gaan op bezoek bij de stoomboot van Sinterklaas.",
+     "citaat": "",
+     "bron": "NPO-gids NPO 1",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Meer dan verwacht",
+     "uitzending": "2026-12-13T05:35:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-19T18:05:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Meer dan verwacht",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|dordrecht|binnenstebuiten",
+   "omroep": "rijnmond",
+   "gemeente": "Dordrecht",
+   "plaats": "Dordrecht",
+   "persoon": null,
+   "programma": "BinnensteBuiten",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-12T23:57:23.124Z",
+   "bijgewerkt": "2026-12-12T23:57:23.124Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "nnensteBuiten-kerstmenu, verwilderde natuur in Drenthe en een surrealistisch kunstwerk in Dordrecht.",
+     "citaat": "",
+     "bron": "NPO-gids NPO 2",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "BinnensteBuiten",
+     "uitzending": "2026-12-13T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-13T18:05:00.000Z",
+    "zender": "NPO 2",
+    "titel": "BinnensteBuiten",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|nu te zien",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdamse",
+   "persoon": null,
+   "programma": "Nu te Zien!",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-12T23:57:23.124Z",
+   "bijgewerkt": "2026-12-12T23:57:23.124Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "magische effect van het pointillisme in de schilderijen van Paul Signac (1863-1935) in de Rotterdamse Kunsthal.",
+     "citaat": "",
+     "bron": "NPO-gids NPO 2",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Nu te Zien!",
+     "uitzending": "2026-12-14T11:44:45.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-15T20:05:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Nu te zien!",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|nissewaard|binnenstebuiten",
+   "omroep": "rijnmond",
+   "gemeente": "Nissewaard",
+   "plaats": "Geervliet",
+   "persoon": null,
+   "programma": "BinnensteBuiten",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-12T23:57:23.124Z",
+   "bijgewerkt": "2026-12-12T23:57:23.124Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "BinnensteBuiten. Terug in de Tijd met een monumentaal pand in Geervliet dat helemaal in kerstsfeer is, Ramon maakt het hoofdgerecht voor het BinnensteBuiten-kerstmenu en Rogier heeft leuke ver",
+     "citaat": "",
+     "bron": "NPO-gids NPO 2",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "BinnensteBuiten",
+     "uitzending": "2026-12-15T18:10:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "BinnensteBuiten. Terug in de Tijd met een monumentaal pand in Geervliet dat helemaal in kerstsfeer is, Ramon maakt het hoofdgerecht voor het BinnensteBuiten-kerstmenu en Rogier heeft leuke ver",
+     "citaat": "",
+     "bron": "NPO-gids NPO 2",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "BinnensteBuiten",
+     "uitzending": "2026-12-16T10:22:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-13T18:05:00.000Z",
+    "zender": "NPO 2",
+    "titel": "BinnensteBuiten",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|lansingerland|de faker feestmaand",
+   "omroep": "rijnmond",
+   "gemeente": "Lansingerland",
+   "plaats": "Bleiswijk",
+   "persoon": null,
+   "programma": "De Faker Feestmaand",
+   "zender": "NPO 3",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-12T23:57:23.124Z",
+   "bijgewerkt": "2026-12-12T23:57:23.124Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "De Faker Feestmaand. Lights, camera, action! In Bleiswijk probeert Jurre Geluk tussen de scènes van de kerstfilm door de waarheid te achterhalen bij de familie Heeringa. Welk fam",
+     "citaat": "",
+     "bron": "NPO-gids NPO 3",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "De Faker Feestmaand",
+     "uitzending": "2026-12-15T17:25:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-14T17:25:00.000Z",
+    "zender": "NPO 3",
+    "titel": "De faker feestmaand",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|art dept",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdamse",
+   "persoon": null,
+   "programma": "Art Dept.",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-12T23:57:23.124Z",
+   "bijgewerkt": "2026-12-12T23:57:23.124Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Art Dept.. Al Rawi. De Rotterdamse danseres en theatermaker Amira al Rawi nodigt de kijker in woord en dans uit om zich los te maken van stereotypen, om",
+     "citaat": "",
+     "bron": "NPO-gids NPO 2",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Art Dept.",
+     "uitzending": "2026-12-16T14:40:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-16T14:40:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Art dept.",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|dordrecht|het klokhuis",
+   "omroep": "rijnmond",
+   "gemeente": "Dordrecht",
+   "plaats": "Dordrecht",
+   "persoon": null,
+   "programma": "Het Klokhuis",
+   "zender": "NPO 3",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-12T23:57:23.124Z",
+   "bijgewerkt": "2026-12-12T23:57:23.124Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ootste vissoort van ons land. De laatst levende is gevangen in 1952, zo, hoppa ergens bij Dordrecht uit het water gevist.",
+     "citaat": "",
+     "bron": "NPO-gids NPO 3",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Het Klokhuis",
+     "uitzending": "2026-12-17T17:45:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-14T17:40:00.000Z",
+    "zender": "NPO 3",
+    "titel": "Het klokhuis",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|het grote junior songfestival concert 2025 1",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Het Grote Junior Songfestival Concert 2025 (1)",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-12T23:57:23.124Z",
+   "bijgewerkt": "2026-12-12T23:57:23.124Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Het Grote Junior Songfestival Concert 2025 (1). In een bomvol Rotterdam Ahoy vindt Het Grote Songfestival Concert plaats. Een show vol liveoptredens van bekende artiesten die ooit mee hebben g",
+     "citaat": "",
+     "bron": "NPO-gids NPO 2",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Het Grote Junior Songfestival Concert 2025 (1)",
+     "uitzending": "2026-12-20T13:45:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-20T13:45:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Het grote Junior Songfestival concert",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "west|den haag|deze programma s en films zie je op kerstavond 2026 op televisie",
    "omroep": "west",

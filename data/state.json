@@ -676,6 +676,66 @@
   "gids:RTL 5:2026-12-20T22:00:00.000Z:scheveningen dag nacht": {
    "hash": "zonder-ai:01f07da5e11e921b",
    "op": "2026-12-12T23:48:52.730Z"
+  },
+  "dn:https://www.ziggo.nl/entertainment/series/boxing-gladiators/boxing-gladiators-2026": {
+   "hash": "zonder-ai:99caf560ec9b6654",
+   "op": "2026-12-12T23:57:23.124Z"
+  },
+  "npogids:NPO 1:2026-12-13T05:35:00.000Z:meer dan verwacht": {
+   "hash": "zonder-ai:3627815611b921ff",
+   "op": "2026-12-12T23:57:23.124Z"
+  },
+  "npogids:NPO 2:2026-12-13T18:05:00.000Z:binnenstebuiten": {
+   "hash": "zonder-ai:38ac3b0c27effc1c",
+   "op": "2026-12-12T23:57:23.124Z"
+  },
+  "npogids:NPO 2:2026-12-14T11:30:00.000Z:max maakt mogelijk": {
+   "hash": "zonder-ai:11fc3aaaa5f2c571",
+   "op": "2026-12-12T23:57:23.124Z"
+  },
+  "npogids:NPO 2:2026-12-14T11:44:45.000Z:nu te zien": {
+   "hash": "zonder-ai:301660bdb2036171",
+   "op": "2026-12-12T23:57:23.124Z"
+  },
+  "npogids:NPO 2:2026-12-15T18:10:00.000Z:binnenstebuiten": {
+   "hash": "zonder-ai:43d5495fc333ed3f",
+   "op": "2026-12-12T23:57:23.124Z"
+  },
+  "npogids:NPO 3:2026-12-15T17:25:00.000Z:de faker feestmaand": {
+   "hash": "zonder-ai:40b3f087380b6ee4",
+   "op": "2026-12-12T23:57:23.124Z"
+  },
+  "npogids:NPO 2:2026-12-16T10:22:00.000Z:binnenstebuiten": {
+   "hash": "zonder-ai:43d5495fc333ed3f",
+   "op": "2026-12-12T23:57:23.124Z"
+  },
+  "npogids:NPO 2:2026-12-16T14:40:00.000Z:art dept": {
+   "hash": "zonder-ai:c310ec9c00056c79",
+   "op": "2026-12-12T23:57:23.124Z"
+  },
+  "npogids:NPO 3:2026-12-17T17:45:00.000Z:het klokhuis": {
+   "hash": "zonder-ai:1a5b8662378eada1",
+   "op": "2026-12-12T23:57:23.124Z"
+  },
+  "npogids:NPO 1:2026-12-19T18:05:00.000Z:meer dan verwacht": {
+   "hash": "zonder-ai:4d658403ca0d6641",
+   "op": "2026-12-12T23:57:23.124Z"
+  },
+  "npogids:NPO 2:2026-12-19T21:50:00.000Z:nederland zingt": {
+   "hash": "zonder-ai:1d7ef08d524fb6ea",
+   "op": "2026-12-12T23:57:23.124Z"
+  },
+  "npogids:NPO 1:2026-12-20T06:20:00.000Z:meer dan verwacht": {
+   "hash": "zonder-ai:4d658403ca0d6641",
+   "op": "2026-12-12T23:57:23.124Z"
+  },
+  "npogids:NPO 2:2026-12-20T13:45:00.000Z:het grote junior songfestival concert 2025 1": {
+   "hash": "zonder-ai:d44404f3c72b34d3",
+   "op": "2026-12-12T23:57:23.124Z"
+  },
+  "npogids:NPO 2:2026-12-20T16:45:00.000Z:taarten van babel": {
+   "hash": "zonder-ai:9d5b058ee0c7c0d6",
+   "op": "2026-12-12T23:57:23.124Z"
   }
  },
  "oordelen": {},
@@ -3408,6 +3468,329 @@
     "titel": "Taarten van Babel",
     "herhaling": true
    }
+  },
+  "rijnmond|rotterdam|https www ziggo nl entertainment series boxing gladiators boxing gladiators 2026": {
+   "sleutel": "rijnmond|rotterdam|https www ziggo nl entertainment series boxing gladiators boxing gladiators 2026",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": null,
+   "zender": "Videoland",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-12T23:57:23.124Z",
+   "bijgewerkt": "2026-12-12T23:57:23.124Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ditie is het evenement gegroeid en zijn er nu bijna 3.000 plaatsen in het Topsportcentrum Rotterdam. De tweede editie van Boxing Gladiators werd voor het eerst live gestreamd, zodat nog meer…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/boxing-gladiators/boxing-gladiators-2026",
+     "titel": "https://www.ziggo.nl/entertainment/series/boxing-gladiators/boxing-gladiators-2026",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null
+  },
+  "west|lisse|meer dan verwacht": {
+   "sleutel": "west|lisse|meer dan verwacht",
+   "omroep": "west",
+   "gemeente": "Lisse",
+   "plaats": "Lisse",
+   "persoon": null,
+   "programma": "Meer dan verwacht",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-12T23:57:23.124Z",
+   "bijgewerkt": "2026-12-12T23:57:23.124Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Meer dan verwacht. Decemberdrukte. De feestdagen zijn begonnen. In Lisse kunnen Ivy, Mae en Nova hun enthousiasme nauwelijks bedwingen, want ze gaan op bezoek bij de stoomboot van Sinterklaas.",
+     "citaat": "",
+     "bron": "NPO-gids NPO 1",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Meer dan verwacht",
+     "uitzending": "2026-12-13T05:35:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-19T18:05:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Meer dan verwacht",
+    "herhaling": false
+   }
+  },
+  "rijnmond|dordrecht|binnenstebuiten": {
+   "sleutel": "rijnmond|dordrecht|binnenstebuiten",
+   "omroep": "rijnmond",
+   "gemeente": "Dordrecht",
+   "plaats": "Dordrecht",
+   "persoon": null,
+   "programma": "BinnensteBuiten",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-12T23:57:23.124Z",
+   "bijgewerkt": "2026-12-12T23:57:23.124Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "nnensteBuiten-kerstmenu, verwilderde natuur in Drenthe en een surrealistisch kunstwerk in Dordrecht.",
+     "citaat": "",
+     "bron": "NPO-gids NPO 2",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "BinnensteBuiten",
+     "uitzending": "2026-12-13T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-13T18:05:00.000Z",
+    "zender": "NPO 2",
+    "titel": "BinnensteBuiten",
+    "herhaling": false
+   }
+  },
+  "rijnmond|rotterdam|nu te zien": {
+   "sleutel": "rijnmond|rotterdam|nu te zien",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdamse",
+   "persoon": null,
+   "programma": "Nu te Zien!",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-12T23:57:23.124Z",
+   "bijgewerkt": "2026-12-12T23:57:23.124Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "magische effect van het pointillisme in de schilderijen van Paul Signac (1863-1935) in de Rotterdamse Kunsthal.",
+     "citaat": "",
+     "bron": "NPO-gids NPO 2",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Nu te Zien!",
+     "uitzending": "2026-12-14T11:44:45.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-15T20:05:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Nu te zien!",
+    "herhaling": false
+   }
+  },
+  "rijnmond|nissewaard|binnenstebuiten": {
+   "sleutel": "rijnmond|nissewaard|binnenstebuiten",
+   "omroep": "rijnmond",
+   "gemeente": "Nissewaard",
+   "plaats": "Geervliet",
+   "persoon": null,
+   "programma": "BinnensteBuiten",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-12T23:57:23.124Z",
+   "bijgewerkt": "2026-12-12T23:57:23.124Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "BinnensteBuiten. Terug in de Tijd met een monumentaal pand in Geervliet dat helemaal in kerstsfeer is, Ramon maakt het hoofdgerecht voor het BinnensteBuiten-kerstmenu en Rogier heeft leuke ver",
+     "citaat": "",
+     "bron": "NPO-gids NPO 2",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "BinnensteBuiten",
+     "uitzending": "2026-12-15T18:10:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "BinnensteBuiten. Terug in de Tijd met een monumentaal pand in Geervliet dat helemaal in kerstsfeer is, Ramon maakt het hoofdgerecht voor het BinnensteBuiten-kerstmenu en Rogier heeft leuke ver",
+     "citaat": "",
+     "bron": "NPO-gids NPO 2",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "BinnensteBuiten",
+     "uitzending": "2026-12-16T10:22:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-13T18:05:00.000Z",
+    "zender": "NPO 2",
+    "titel": "BinnensteBuiten",
+    "herhaling": false
+   }
+  },
+  "rijnmond|lansingerland|de faker feestmaand": {
+   "sleutel": "rijnmond|lansingerland|de faker feestmaand",
+   "omroep": "rijnmond",
+   "gemeente": "Lansingerland",
+   "plaats": "Bleiswijk",
+   "persoon": null,
+   "programma": "De Faker Feestmaand",
+   "zender": "NPO 3",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-12T23:57:23.124Z",
+   "bijgewerkt": "2026-12-12T23:57:23.124Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "De Faker Feestmaand. Lights, camera, action! In Bleiswijk probeert Jurre Geluk tussen de scènes van de kerstfilm door de waarheid te achterhalen bij de familie Heeringa. Welk fam",
+     "citaat": "",
+     "bron": "NPO-gids NPO 3",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "De Faker Feestmaand",
+     "uitzending": "2026-12-15T17:25:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-14T17:25:00.000Z",
+    "zender": "NPO 3",
+    "titel": "De faker feestmaand",
+    "herhaling": false
+   }
+  },
+  "rijnmond|rotterdam|art dept": {
+   "sleutel": "rijnmond|rotterdam|art dept",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdamse",
+   "persoon": null,
+   "programma": "Art Dept.",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-12T23:57:23.124Z",
+   "bijgewerkt": "2026-12-12T23:57:23.124Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Art Dept.. Al Rawi. De Rotterdamse danseres en theatermaker Amira al Rawi nodigt de kijker in woord en dans uit om zich los te maken van stereotypen, om",
+     "citaat": "",
+     "bron": "NPO-gids NPO 2",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Art Dept.",
+     "uitzending": "2026-12-16T14:40:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-16T14:40:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Art dept.",
+    "herhaling": false
+   }
+  },
+  "rijnmond|dordrecht|het klokhuis": {
+   "sleutel": "rijnmond|dordrecht|het klokhuis",
+   "omroep": "rijnmond",
+   "gemeente": "Dordrecht",
+   "plaats": "Dordrecht",
+   "persoon": null,
+   "programma": "Het Klokhuis",
+   "zender": "NPO 3",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-12T23:57:23.124Z",
+   "bijgewerkt": "2026-12-12T23:57:23.124Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ootste vissoort van ons land. De laatst levende is gevangen in 1952, zo, hoppa ergens bij Dordrecht uit het water gevist.",
+     "citaat": "",
+     "bron": "NPO-gids NPO 3",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Het Klokhuis",
+     "uitzending": "2026-12-17T17:45:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-14T17:40:00.000Z",
+    "zender": "NPO 3",
+    "titel": "Het klokhuis",
+    "herhaling": false
+   }
+  },
+  "rijnmond|rotterdam|het grote junior songfestival concert 2025 1": {
+   "sleutel": "rijnmond|rotterdam|het grote junior songfestival concert 2025 1",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Het Grote Junior Songfestival Concert 2025 (1)",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-12T23:57:23.124Z",
+   "bijgewerkt": "2026-12-12T23:57:23.124Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-12T23:57:23.124Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Het Grote Junior Songfestival Concert 2025 (1). In een bomvol Rotterdam Ahoy vindt Het Grote Songfestival Concert plaats. Een show vol liveoptredens van bekende artiesten die ooit mee hebben g",
+     "citaat": "",
+     "bron": "NPO-gids NPO 2",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Het Grote Junior Songfestival Concert 2025 (1)",
+     "uitzending": "2026-12-20T13:45:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-20T13:45:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Het grote Junior Songfestival concert",
+    "herhaling": true
+   }
   }
  },
  "deelnemers": {
@@ -4684,103 +5067,162 @@
    "op": "2026-12-12T23:48:52.730Z"
   },
   "https://www.ziggo.nl/entertainment/series/als-de-brandweer/als-de-brandweer-2026/deelnemers": {
-   "status": "nieuw"
+   "status": "geen",
+   "op": "2026-12-12T23:57:23.124Z"
   },
   "https://www.ziggo.nl/entertainment/series/room-for-change": {
    "status": "nieuw"
   },
   "https://www.ziggo.nl/entertainment/series/room-for-change/deelnemers": {
-   "status": "nieuw"
+   "status": "geen",
+   "op": "2026-12-12T23:57:23.124Z"
   },
   "https://www.ziggo.nl/entertainment/series/blade-runner-2099": {
-   "status": "nieuw"
+   "status": "ok",
+   "hash": "6f9f315a455cd810",
+   "op": "2026-12-12T23:57:23.124Z",
+   "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/blade-runner-2099/deelnemers": {
-   "status": "nieuw"
+   "status": "geen",
+   "op": "2026-12-12T23:57:23.124Z"
   },
   "https://www.ziggo.nl/entertainment/series/missie-verhulst": {
-   "status": "nieuw"
+   "status": "ok",
+   "hash": "546f020add776b7b",
+   "op": "2026-12-12T23:57:23.124Z",
+   "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/missie-verhulst/deelnemers": {
-   "status": "nieuw"
+   "status": "geen",
+   "op": "2026-12-12T23:57:23.124Z"
   },
   "https://www.ziggo.nl/entertainment/series/the-hunting-wives/the-hunting-wives-seizoen-2": {
-   "status": "nieuw"
+   "status": "ok",
+   "hash": "1113007d7c85e93e",
+   "op": "2026-12-12T23:57:23.124Z",
+   "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/the-hunting-wives/deelnemers": {
-   "status": "nieuw"
+   "status": "geen",
+   "op": "2026-12-12T23:57:23.124Z"
   },
   "https://www.ziggo.nl/entertainment/series/the-hunting-wives/the-hunting-wives-seizoen-2/deelnemers": {
-   "status": "nieuw"
+   "status": "geen",
+   "op": "2026-12-12T23:57:23.124Z"
   },
   "https://www.ziggo.nl/entertainment/series/toos": {
-   "status": "nieuw"
+   "status": "ok",
+   "hash": "d1c4c603ae6fa6cc",
+   "op": "2026-12-12T23:57:23.124Z",
+   "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/toos/deelnemers": {
-   "status": "nieuw"
+   "status": "geen",
+   "op": "2026-12-12T23:57:23.124Z"
   },
   "https://www.ziggo.nl/entertainment/series/always-on-call": {
    "status": "nieuw"
   },
   "https://www.ziggo.nl/entertainment/series/always-on-call/deelnemers": {
-   "status": "nieuw"
+   "status": "geen",
+   "op": "2026-12-12T23:57:23.124Z"
   },
   "https://www.ziggo.nl/entertainment/series/tyson-fury-docu": {
-   "status": "nieuw"
+   "status": "ok",
+   "hash": "c677bdd19d09b095",
+   "op": "2026-12-12T23:57:23.124Z",
+   "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/tyson-fury-docu/deelnemers": {
-   "status": "nieuw"
+   "status": "geen",
+   "op": "2026-12-12T23:57:23.124Z"
   },
   "https://www.ziggo.nl/entertainment/series/top-4000": {
-   "status": "nieuw"
+   "status": "ok",
+   "hash": "5ce6899cda4b7743",
+   "op": "2026-12-12T23:57:23.124Z",
+   "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/top-4000/deelnemers": {
-   "status": "nieuw"
+   "status": "geen",
+   "op": "2026-12-12T23:57:23.124Z"
   },
   "https://www.ziggo.nl/entertainment/series/patatje-hoop/patatje-hoop-2026": {
-   "status": "nieuw"
+   "status": "ok",
+   "hash": "232dfb15a8767349",
+   "op": "2026-12-12T23:57:23.124Z",
+   "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/patatje-hoop/deelnemers": {
-   "status": "nieuw"
+   "status": "geen",
+   "op": "2026-12-12T23:57:23.124Z"
   },
   "https://www.ziggo.nl/entertainment/series/patatje-hoop/patatje-hoop-2026/deelnemers": {
-   "status": "nieuw"
+   "status": "geen",
+   "op": "2026-12-12T23:57:23.124Z"
   },
   "https://www.ziggo.nl/entertainment/series/till-death-do-us-part": {
-   "status": "nieuw"
+   "status": "ok",
+   "hash": "7693ebc0f10c4c31",
+   "op": "2026-12-12T23:57:23.124Z",
+   "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/till-death-do-us-part/deelnemers": {
-   "status": "nieuw"
+   "status": "geen",
+   "op": "2026-12-12T23:57:23.124Z"
   },
   "https://www.ziggo.nl/entertainment/series/boxing-gladiators/boxing-gladiators-2026": {
-   "status": "nieuw"
+   "status": "ok",
+   "hash": "99caf560ec9b6654",
+   "op": "2026-12-12T23:57:23.124Z",
+   "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/boxing-gladiators/deelnemers": {
-   "status": "nieuw"
+   "status": "ok",
+   "hash": "984e0743b5d103b3",
+   "op": "2026-12-12T23:57:23.124Z",
+   "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/boxing-gladiators/boxing-gladiators-2026/deelnemers": {
-   "status": "nieuw"
+   "status": "geen",
+   "op": "2026-12-12T23:57:23.124Z"
   },
   "https://www.ziggo.nl/entertainment/series/top-4000/top-4000-muziekquiz": {
-   "status": "nieuw"
+   "status": "ok",
+   "hash": "840b8b31f7dd3c08",
+   "op": "2026-12-12T23:57:23.124Z",
+   "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/single-bells/single-bells-seizoen-3": {
-   "status": "nieuw"
+   "status": "ok",
+   "hash": "84626e23f4d9cb72",
+   "op": "2026-12-12T23:57:23.124Z",
+   "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/single-bells/deelnemers": {
-   "status": "nieuw"
+   "status": "geen",
+   "op": "2026-12-12T23:57:23.124Z"
   },
   "https://www.ziggo.nl/entertainment/series/single-bells/single-bells-seizoen-3/deelnemers": {
-   "status": "nieuw"
+   "status": "geen",
+   "op": "2026-12-12T23:57:23.124Z"
   },
   "https://www.ziggo.nl/entertainment/series/top-2000/top-2000-quiz": {
-   "status": "nieuw"
+   "status": "ok",
+   "hash": "4c2203987190b8ab",
+   "op": "2026-12-12T23:57:23.124Z",
+   "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/dirty-tony": {
-   "status": "nieuw"
+   "status": "ok",
+   "hash": "677ae8291520c0f6",
+   "op": "2026-12-12T23:57:23.124Z",
+   "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/dirty-tony/deelnemers": {
-   "status": "nieuw"
+   "status": "geen",
+   "op": "2026-12-12T23:57:23.124Z"
   }
  },
  "laatsteZoektocht": "2026-12-12T23:48:52.730Z"
