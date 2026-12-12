@@ -1,0 +1,15 @@
+{
+  "name": "tv-radar",
+  "version": "0.1.0",
+  "description": "Wie en wat uit de regio van Omroep West en Rijnmond is op landelijke tv",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "radar": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>TV-radar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=JetBrains+Mono:wght@400;600&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --inkt: #1d1b26; --grijs: #6a6777; --lijn: #dcd8cf; --papier: #faf8f3; --vlak: #ffffff;
+    --teal: #0c7c78; --teal-licht: #dff1ef; --koraal: #e2553a; --koraal-licht: #fde7e1;
+    --paars: #5a3ea8; --paars-licht: #ebe5f9; --geel-licht: #fff3c9;
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 19px; }
+  body { margin: 0; background: var(--papier); color: var(--inkt); font-family: Sora, system-ui, sans-serif; line-height: 1.45; }
+  a { color: var(--paars); text-underline-offset: 3px; }
+  .wrap { max-width: 1500px; margin: 0 auto; padding: 0 28px 80px; }
+  header.top { display: flex; flex-wrap: wrap; gap: 18px 32px; align-items: end; justify-content: space-between; padding: 30px 0 22px; border-bottom: 3px solid var(--inkt); }
+  .merk { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+  .merk h1 { font-family: Fraunces, Georgia, serif; font-weight: 650; font-size: 2.3rem; margin: 0; letter-spacing: -0.02em; }
+  .merk h1 span { background: var(--paars); color: #fff; padding: 0 10px; margin-left: 4px; }
+  .merk p { margin: 0; color: var(--grijs); }
+  .knoppen { display: flex; border: 2px solid var(--inkt); }
+  .knoppen button { font: inherit; font-weight: 500; background: var(--vlak); color: var(--inkt); border: 0; border-right: 2px solid var(--inkt); padding: 9px 18px; cursor: pointer; }
+  .knoppen button:last-child { border-right: 0; }
+  .knoppen button[aria-pressed="true"] { background: var(--inkt); color: #fff; }
+  .knoppen button:focus-visible, .actie:focus-visible, a:focus-visible { outline: 3px solid var(--paars); outline-offset: 2px; }
+  .meta { font-family: "JetBrains Mono", monospace; font-size: 0.72rem; color: var(--grijs); margin: 12px 0 0; }
+  .melding { border: 2px solid var(--koraal); background: var(--koraal-licht); padding: 12px 16px; margin: 20px 0 0; font-size: 0.9rem; }
+  h2 { font-family: Fraunces, Georgia, serif; font-weight: 650; font-size: 1.55rem; margin: 46px 0 4px; letter-spacing: -0.01em; }
+  .uitleg { color: var(--grijs); margin: 0 0 16px; font-size: 0.88rem; max-width: 70ch; }
+  .leeg { border: 2px dashed var(--lijn); padding: 22px; color: var(--grijs); }
+  .dag { font-family: "JetBrains Mono", monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; margin: 24px 0 8px; padding-bottom: 5px; border-bottom: 2px solid var(--inkt); }
+  .rij { display: grid; grid-template-columns: 76px 96px minmax(0, 1fr) auto; gap: 6px 18px; align-items: start; padding: 13px 14px; background: var(--vlak); border: 1px solid var(--lijn); border-top: 0; }
+  .dag + .rij, .lijst > .rij:first-child { border-top: 1px solid var(--lijn); }
+  .rij.opgepakt { opacity: 0.5; }
+  .tijd { font-family: "JetBrains Mono", monospace; font-weight: 600; }
+  .zender { font-family: "JetBrains Mono", monospace; font-size: 0.78rem; padding-top: 3px; color: var(--grijs); }
+  .kop { font-weight: 600; }
+  .kop .prog { font-weight: 400; color: var(--grijs); }
+  .tekst { font-size: 0.88rem; margin-top: 3px; }
+  .citaat { font-size: 0.82rem; color: var(--grijs); border-left: 3px solid var(--lijn); padding-left: 10px; margin-top: 6px; }
+  .labels { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; align-items: center; font-size: 0.74rem; }
+  .label { padding: 2px 8px; font-weight: 600; border: 1px solid transparent; }
+  .label.west { background: var(--teal); color: #fff; }
+  .label.rijnmond { background: var(--koraal); color: #fff; }
+  .label.plaats { background: var(--vlak); border-color: var(--inkt); }
+  .label.status { background: var(--paars-licht); color: var(--paars); }
+  .label.status.afgevallen { background: var(--inkt); color: #fff; }
+  .label.status.gewonnen, .label.status.finale { background: var(--geel-licht); color: var(--inkt); border-color: var(--inkt); }
+  .label.twijfel { background: var(--geel-licht); border-color: #c9a700; }
+  .bron { font-family: "JetBrains Mono", monospace; font-size: 0.7rem; color: var(--grijs); }
+  .zeker { font-family: "JetBrains Mono", monospace; font-size: 0.72rem; color: var(--grijs); white-space: nowrap; }
+  .zeker b { color: var(--inkt); letter-spacing: 2px; }
+  .rechts { display: flex; flex-direction: column; gap: 8px; align-items: end; }
+  .actie { font: inherit; font-size: 0.72rem; background: none; border: 1px solid var(--lijn); padding: 3px 9px; cursor: pointer; color: var(--grijs); }
+  .actie:hover { border-color: var(--inkt); color: var(--inkt); }
+  .kaarten { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 16px; }
+  .kaart { background: var(--vlak); border: 1px solid var(--lijn); border-top: 5px solid var(--inkt); padding: 16px 18px; }
+  .kaart.west { border-top-color: var(--teal); }
+  .kaart.rijnmond { border-top-color: var(--koraal); }
+  .kaart h3 { font-family: Fraunces, Georgia, serif; font-weight: 650; font-size: 1.2rem; margin: 0; }
+  .kaart .sub { color: var(--grijs); font-size: 0.85rem; margin: 2px 0 0; }
+  .tijdlijn { list-style: none; margin: 14px 0 0; padding: 0; border-left: 2px solid var(--lijn); }
+  .tijdlijn li { position: relative; padding: 0 0 12px 16px; font-size: 0.84rem; }
+  .tijdlijn li::before { content: ""; position: absolute; left: -6px; top: 6px; width: 10px; height: 10px; background: var(--inkt); }
+  .tijdlijn .wanneer { font-family: "JetBrains Mono", monospace; font-size: 0.7rem; color: var(--grijs); display: block; }
+  .straks { background: var(--paars-licht); padding: 8px 10px; font-size: 0.82rem; margin-top: 4px; }
+  table { border-collapse: collapse; width: 100%; background: var(--vlak); font-size: 0.82rem; }
+  th, td { text-align: left; padding: 9px 12px; border: 1px solid var(--lijn); vertical-align: top; }
+  th { font-family: "JetBrains Mono", monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; }
+  .stip { display: inline-block; width: 11px; height: 11px; margin-right: 8px; background: var(--teal); }
+  .stip.fout { background: var(--koraal); }
+  .stip.uit { background: var(--lijn); }
+  @media (max-width: 760px) {
+    html { font-size: 17px; }
+    .rij { grid-template-columns: 64px minmax(0, 1fr); }
+    .zender { grid-column: 2; padding: 0; }
+    .rij > .inhoud { grid-column: 1 / -1; }
+    .rechts { grid-column: 1 / -1; flex-direction: row; align-items: center; }
+    .kaarten { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <div class="merk"><h1>TV<span>radar</span></h1><p>Wie uit de regio is op tv.</p></div>
+      <p class="meta" id="meta">Laden…</p>
+    </div>
+    <div class="knoppen" role="group" aria-label="Kies omroep">
+      <button type="button" data-omroep="alle" aria-pressed="true">Beide</button>
+      <button type="button" data-omroep="west" aria-pressed="false">Omroep West</button>
+      <button type="button" data-omroep="rijnmond" aria-pressed="false">Rijnmond</button>
+    </div>
+  </header>
+  <div id="meldingen"></div>
+
+  <h2>Komende zeven dagen</h2>
+  <p class="uitleg">Uitzendingen op NPO, RTL en SBS met iemand of iets uit de regio. Handig om een verhaal vooraf klaar te zetten.</p>
+  <div id="straks"></div>
+
+  <h2>Net gebeurd</h2>
+  <p class="uitleg">Wat er de afgelopen dagen op tv gebeurde: afvallers, winnaars, gasten en opnames in de regio.</p>
+  <div id="gebeurd" class="lijst"></div>
+
+  <h2>Kandidaten die we volgen</h2>
+  <p class="uitleg">Iedereen uit de regio die in een lopend programma zit, met wat er tot nu toe gebeurde.</p>
+  <div id="kandidaten" class="kaarten"></div>
+
+  <h2>Bronnen</h2>
+  <p class="uitleg">Of het ophalen de laatste ronde lukte. Een rode stip betekent dat een site niet bereikbaar was of anders is opgebouwd dan verwacht.</p>
+  <div id="bronnen"></div>
+</div>
+
+<script>
+(() => {
+  const TZ = 'Europe/Amsterdam';
+  const STATUS = { doet_mee: 'doet mee', door: 'is door', afgevallen: 'ligt eruit', finale: 'in de finale', gewonnen: 'gewonnen', te_gast: 'te gast', opname: 'opname in de regio', genoemd: 'genoemd' };
+  const ROL = { kandidaat: 'kandidaat', gast: 'gast', presentator: 'presentator', locatie: 'locatie', onderwerp: 'onderwerp' };
+  let data = null;
+  let omroep = 'alle';
+
+  const opslag = {
+    lees(k) { try { return JSON.parse(localStorage.getItem(k) || '{}'); } catch { return {}; } },
+    schrijf(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* opslag niet beschikbaar: dan onthouden we het alleen tot je de pagina sluit */ } },
+  };
+  let opgepakt = opslag.lees('tvradar-opgepakt');
+  try { omroep = localStorage.getItem('tvradar-omroep') || 'alle'; } catch { /* idem */ }
+
+  function el(tag, attrs, ...kinderen) {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (v == null || v === false) continue;
+      if (k === 'class') n.className = v; else if (k === 'text') n.textContent = v; else n.setAttribute(k, v);
+    }
+    for (const k of kinderen.flat()) if (k != null && k !== false) n.append(k);
+    return n;
+  }
+  const veiligeLink = (url) => (/^https?:\/\//i.test(url || '') ? url : null);
+  const f = (opties) => new Intl.DateTimeFormat('nl-NL', { timeZone: TZ, ...opties });
+  const dagSleutel = (d) => f({ year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
+  const tijd = (d) => f({ hour: '2-digit', minute: '2-digit' }).format(d);
+  const dagNaam = (d) => {
+    const nu = new Date();
+    if (dagSleutel(d) === dagSleutel(nu)) return 'Vandaag';
+    if (dagSleutel(d) === dagSleutel(new Date(nu.getTime() + 864e5))) return 'Morgen';
+    if (dagSleutel(d) === dagSleutel(new Date(nu.getTime() - 864e5))) return 'Gisteren';
+    return f({ weekday: 'long', day: 'numeric', month: 'long' }).format(d);
+  };
+  const kort = (d) => f({ weekday: 'short', day: 'numeric', month: 'short' }).format(d);
+
+  function labels(s, gebeurtenis) {
+    return el('div', { class: 'labels' },
+      el('span', { class: `label ${s.omroep}`, text: data.omroepen[s.omroep]?.naam || s.omroep }),
+      el('span', { class: 'label plaats', text: s.plaats === s.gemeente ? s.plaats : `${s.plaats}, gem. ${s.gemeente}` }),
+      el('span', { class: `label status ${gebeurtenis}`, text: STATUS[gebeurtenis] || gebeurtenis }),
+      s.onbevestigd ? el('span', { class: 'label twijfel', text: 'niet beoordeeld' }) : null,
+    );
+  }
+  function zekerheid(s) {
+    if (s.onbevestigd) return null;
+    return el('span', { class: 'zeker', title: 'Hoe zeker de AI is, van 1 tot 5' }, el('b', { text: '●'.repeat(s.zekerheid) + '○'.repeat(5 - s.zekerheid) }), ` ${s.zekerheid}/5`);
+  }
+  function bronLink(m) {
+    const url = veiligeLink(m.url);
+    const tekst = `${m.bron}${m.tijdcode ? ` · rond ${m.tijdcode}` : ''}`;
+    return el('span', { class: 'bron' }, url ? el('a', { href: url, target: '_blank', rel: 'noopener', text: tekst }) : tekst);
+  }
+  function wie(s) {
+    const naam = s.persoon || (s.rol === 'locatie' ? s.plaats : `Iemand of iets uit ${s.plaats}`);
+    return el('div', { class: 'kop' }, naam, s.programma ? el('span', { class: 'prog', text: ` in ${s.programma}` }) : null);
+  }
+  function pakKnop(sleutel, rij) {
+    const knop = el('button', { class: 'actie', type: 'button', text: opgepakt[sleutel] ? 'Opgepakt ✓' : 'Markeer als opgepakt' });
+    knop.addEventListener('click', () => {
+      if (opgepakt[sleutel]) delete opgepakt[sleutel]; else opgepakt[sleutel] = Date.now();
+      opslag.schrijf('tvradar-opgepakt', opgepakt);
+      rij.classList.toggle('opgepakt', Boolean(opgepakt[sleutel]));
+      knop.textContent = opgepakt[sleutel] ? 'Opgepakt ✓' : 'Markeer als opgepakt';
+    });
+    return knop;
+  }
+  function rij({ s, moment, wanneer, toonTijd, sleutel }) {
+    const r = el('div', { class: `rij${opgepakt[sleutel] ? ' opgepakt' : ''}` });
+    r.append(
+      el('div', { class: 'tijd', text: toonTijd ? tijd(wanneer) : '' }),
+      el('div', { class: 'zender', text: s.zender || moment?.zender || '' }),
+      el('div', { class: 'inhoud' },
+        wie(s),
+        moment?.samenvatting ? el('div', { class: 'tekst', text: moment.samenvatting }) : null,
+        moment?.citaat ? el('div', { class: 'citaat', text: `“${moment.citaat}”` }) : null,
+        labels(s, moment?.gebeurtenis || s.status),
+        moment ? el('div', { class: 'labels' }, bronLink(moment)) : null,
+      ),
+      el('div', { class: 'rechts' }, zekerheid(s), pakKnop(sleutel, r)),
+    );
+    return r;
+  }
+
+  function teken() {
+    const nu = new Date();
+    const lijst = data.signalen.filter((s) => omroep === 'alle' || s.omroep === omroep);
+
+    // Komende zeven dagen
+    const straks = [];
+    const actief = (s) => !['afgevallen', 'gewonnen'].includes(s.status);
+    for (const s of lijst) {
+      const gezien = new Set();
+      for (const m of s.momenten) {
+        if (m.uitzending && m.heeftTijd && new Date(m.uitzending) > new Date(nu.getTime() - 3600e3)) {
+          straks.push({ s, moment: m, wanneer: new Date(m.uitzending), sleutel: `${s.sleutel}|${m.uitzending}` });
+          gezien.add(m.uitzending);
+        }
+      }
+      if (s.volgende && actief(s) && !gezien.has(s.volgende.start) && new Date(s.volgende.start) > new Date(nu.getTime() - 3600e3)) {
+        const laatste = s.momenten[s.momenten.length - 1];
+        straks.push({ s: { ...s, zender: s.volgende.zender }, moment: { ...laatste, gebeurtenis: s.status }, wanneer: new Date(s.volgende.start), sleutel: `${s.sleutel}|${s.volgende.start}` });
+      }
+    }
+    straks.sort((a, b) => a.wanneer - b.wanneer);
+    // Meerdere plaatsen in dezelfde uitzending (bijvoorbeeld een vaartocht) worden één regel.
+    const samen = new Map();
+    for (let i = straks.length - 1; i >= 0; i--) {
+      const x = straks[i];
+      if (x.s.persoon) continue;
+      const k = `${x.s.programma}|${x.wanneer.getTime()}|${x.s.omroep}`;
+      const eerste = samen.get(k);
+      if (!eerste) { samen.set(k, x); continue; }
+      const plaatsen = [x.s.plaats, ...eerste.s.plaats.split(' en ')].filter((p, n, alle) => alle.indexOf(p) === n).join(' en ');
+      straks[i] = { ...x, s: { ...x.s, plaats: plaatsen, gemeente: plaatsen, zekerheid: Math.min(x.s.zekerheid, eerste.s.zekerheid) } };
+      straks.splice(straks.indexOf(eerste), 1);
+      samen.set(k, straks[i]);
+    }
+    const doelStraks = document.getElementById('straks');
+    doelStraks.replaceChildren();
+    if (!straks.length) doelStraks.append(el('div', { class: 'leeg', text: 'Nog niets gevonden voor de komende dagen.' }));
+    let vorigeDag = null;
+    for (const x of straks.slice(0, 120)) {
+      const d = dagSleutel(x.wanneer);
+      if (d !== vorigeDag) { doelStraks.append(el('div', { class: 'dag', text: dagNaam(x.wanneer) })); vorigeDag = d; }
+      doelStraks.append(rij({ ...x, toonTijd: true }));
+    }
+
+    // Net gebeurd: momenten van de laatste vier dagen die niet in de toekomst liggen
+    const gebeurd = [];
+    for (const s of lijst) for (const m of s.momenten) {
+      const wanneer = new Date(m.uitzending && new Date(m.uitzending) <= nu ? m.uitzending : m.gezien);
+      if (m.uitzending && m.heeftTijd && new Date(m.uitzending) > nu) continue;
+      if (nu - wanneer > 4 * 864e5) continue;
+      gebeurd.push({ s, moment: m, wanneer, sleutel: `${s.sleutel}|${m.gebeurtenis}|${m.url}` });
+    }
+    gebeurd.sort((a, b) => b.wanneer - a.wanneer);
+    const doelGebeurd = document.getElementById('gebeurd');
+    doelGebeurd.replaceChildren();
+    if (!gebeurd.length) doelGebeurd.append(el('div', { class: 'leeg', text: 'De afgelopen dagen niets gevonden.' }));
+    vorigeDag = null;
+    for (const x of gebeurd.slice(0, 80)) {
+      const d = dagSleutel(x.wanneer);
+      if (d !== vorigeDag) { doelGebeurd.append(el('div', { class: 'dag', text: dagNaam(x.wanneer) })); vorigeDag = d; }
+      doelGebeurd.append(rij({ ...x, toonTijd: Boolean(x.moment.heeftTijd) }));
+    }
+
+    // Kandidaten
+    const kandidaten = lijst.filter((s) => s.persoon && (['kandidaat', 'presentator'].includes(s.rol) || s.momenten.length > 1));
+    const doelK = document.getElementById('kandidaten');
+    doelK.replaceChildren();
+    if (!kandidaten.length) doelK.append(el('div', { class: 'leeg', text: 'Nog geen kandidaten uit de regio in beeld.' }));
+    for (const s of kandidaten.slice(0, 90)) {
+      doelK.append(el('article', { class: `kaart ${s.omroep}` },
+        el('h3', { text: s.persoon }),
+        el('p', { class: 'sub', text: [ROL[s.rol], s.programma, s.zender].filter(Boolean).join(' · ') }),
+        labels(s, s.status),
+        s.volgende && actief(s) ? el('div', { class: 'straks', text: `Eerstvolgende uitzending: ${kort(new Date(s.volgende.start))} ${tijd(new Date(s.volgende.start))} op ${s.volgende.zender}` }) : null,
+        el('ul', { class: 'tijdlijn' }, s.momenten.map((m) => el('li', {},
+          el('span', { class: 'wanneer', text: `${kort(new Date(m.uitzending && m.heeftTijd ? m.uitzending : m.gezien))} · ${STATUS[m.gebeurtenis] || m.gebeurtenis}` }),
+          m.samenvatting, ' ', bronLink(m),
+        ))),
+      ));
+    }
+
+    // Bronnen
+    const doelB = document.getElementById('bronnen');
+    doelB.replaceChildren(el('table', {},
+      el('thead', {}, el('tr', {}, el('th', { text: 'Bron' }), el('th', { text: 'Laatste ronde' }))),
+      el('tbody', {}, data.bronnen.map((b) => el('tr', {},
+        el('td', {}, el('span', { class: `stip${b.uit ? ' uit' : b.ok ? '' : ' fout'}` }), b.naam),
+        el('td', { text: b.melding || '' }),
+      ))),
+    ));
+    if (data.controleren?.length) {
+      doelB.append(el('p', { class: 'uitleg', text: `Regio-indeling nog na te lopen in config/regio.json: ${data.controleren.map((c) => `${c.gemeente} (nu ${data.omroepen[c.omroep]?.naam || c.omroep})`).join(', ')}.` }));
+    }
+  }
+
+  function kies(nieuw) {
+    omroep = nieuw;
+    try { localStorage.setItem('tvradar-omroep', omroep); } catch { /* niet erg */ }
+    for (const b of document.querySelectorAll('.knoppen button')) b.setAttribute('aria-pressed', String(b.dataset.omroep === omroep));
+    if (data) teken();
+  }
+  for (const b of document.querySelectorAll('.knoppen button')) b.addEventListener('click', () => kies(b.dataset.omroep));
+
+  fetch(`data.json?t=${Date.now()}`).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); }).then((d) => {
+    data = d;
+    const gemaakt = new Date(d.gemaakt);
+    document.getElementById('meta').textContent = `Bijgewerkt ${dagNaam(gemaakt).toLowerCase()} om ${tijd(gemaakt)} · ${d.signalen.length} signalen · proefversie voor Omroep West en Rijnmond`;
+    const m = document.getElementById('meldingen');
+    if (!d.ai) m.append(el('div', { class: 'melding', text: 'De AI staat nog uit (er is geen Mistral-sleutel ingesteld). Je ziet nu elke keer dat een plaats uit de regio genoemd wordt, zonder beoordeling. Dat is veel ruis.' }));
+    else if (d.aiMelding) m.append(el('div', { class: 'melding', text: `De AI gaf deze ronde een fout: ${d.aiMelding}. Niet-beoordeelde teksten schuiven door naar de volgende ronde.` }));
+    if (Date.now() - gemaakt > 30 * 3600e3) m.append(el('div', { class: 'melding', text: 'Let op: de laatste verversing is meer dan een dag oud. Kijk in GitHub bij Actions of de ronde nog draait.' }));
+    kies(omroep);
+  }).catch((e) => {
+    document.getElementById('meta').textContent = 'Geen gegevens gevonden.';
+    document.getElementById('meldingen').append(el('div', { class: 'melding', text: `data.json kon niet geladen worden (${e.message}). Heeft de eerste ronde al gedraaid?` }));
+  });
+})();
+</script>
+</body>
+</html>

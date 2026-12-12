@@ -1,0 +1,43 @@
+name: TV-radar verversen
+
+on:
+  schedule:
+    # Tijden in UTC. In de winter is dat 06:17, 11:17, 16:17 en 22:47 Nederlandse tijd.
+    - cron: '17 5,10,15 * * *'
+    - cron: '47 21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tv-radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Bronnen ophalen en beoordelen
+        run: node src/index.js
+        env:
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+      - name: Resultaat opslaan
+        run: |
+          git config user.name "tv-radar"
+          git config user.email "tv-radar@users.noreply.github.com"
+          git add docs/data.json data/state.json
+          if git diff --cached --quiet; then
+            echo "Niets veranderd."
+          else
+            git commit -m "Radar bijgewerkt $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git pull --rebase --autostash
+            git push
+          fi

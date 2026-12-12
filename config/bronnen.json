@@ -1,0 +1,92 @@
+{
+  "_uitleg": "Zet 'actief' op false om een bron tijdelijk uit te zetten. De statusregel onderaan de pagina laat per bron zien of het ophalen lukte.",
+
+  "gids": {
+    "actief": true,
+    "naam": "Tv-gids (TVgids.nl)",
+    "dagen_vooruit": 7,
+    "zenders": [
+      { "id": "npo1", "naam": "NPO 1" },
+      { "id": "npo2", "naam": "NPO 2" },
+      { "id": "npo3", "naam": "NPO 3" },
+      { "id": "rtl4", "naam": "RTL 4" },
+      { "id": "rtl5", "naam": "RTL 5" },
+      { "id": "rtl7", "naam": "RTL 7" },
+      { "id": "rtl8", "naam": "RTL 8" },
+      { "id": "sbs6", "naam": "SBS6" },
+      { "id": "net5", "naam": "Net5" },
+      { "id": "veronica", "naam": "Veronica" }
+    ],
+    "sla_over_rubrieken": ["nieuws-actualiteiten", "sport"]
+  },
+
+  "deelnemers": {
+    "actief": true,
+    "naam": "Deelnemerspagina's (Ziggo)",
+    "overzicht": "https://www.ziggo.nl/entertainment/series",
+    "max_paginas": 260,
+    "opnieuw_zoeken_na_uren": 20,
+    "startlijst": [
+      "https://www.ziggo.nl/entertainment/series/married-at-first-sight/deelnemers",
+      "https://www.ziggo.nl/entertainment/series/bestemming-x/deelnemers",
+      "https://www.ziggo.nl/entertainment/series/de-bachelorette/deelnemers",
+      "https://www.ziggo.nl/entertainment/series/het-diner/deelnemers",
+      "https://www.ziggo.nl/entertainment/series/waar-doen-ze-het-van/deelnemers",
+      "https://www.ziggo.nl/entertainment/series/de-slechtste-chauffeur-van-nederland/deelnemers",
+      "https://www.ziggo.nl/entertainment/series/top-2000/top-2000-quiz/deelnemers",
+      "https://www.ziggo.nl/entertainment/series/top-4000/top-4000-muziekquiz/deelnemers",
+      "https://www.ziggo.nl/entertainment/series/volle-zalen/deelnemers",
+      "https://www.ziggo.nl/entertainment/series/no-way-back/no-way-back-vips/deelnemers",
+      "https://www.ziggo.nl/entertainment/series/dutchie-shore"
+    ]
+  },
+
+  "nieuws": {
+    "actief": true,
+    "naam": "Tv-nieuws en persberichten",
+    "max_artikelen_per_bron": 30,
+    "bronnen": [
+      { "naam": "Mediacourant", "soort": "rss", "url": "https://www.mediacourant.nl/feed/" },
+      {
+        "naam": "TVgids.nl nieuws",
+        "soort": "links",
+        "url": "https://www.tvgids.nl/nieuws/",
+        "patroon": "^https://www\\.tvgids\\.nl/nieuws/(amusement|reality|gemist|actueel|televisie|sterren)/[a-z0-9-]{12,}$"
+      },
+      {
+        "naam": "TVgids.nl reality",
+        "soort": "links",
+        "url": "https://www.tvgids.nl/nieuws/reality",
+        "patroon": "^https://www\\.tvgids\\.nl/nieuws/(amusement|reality|gemist|actueel|televisie|sterren)/[a-z0-9-]{12,}$"
+      },
+      {
+        "naam": "TVgids.nl amusement",
+        "soort": "links",
+        "url": "https://www.tvgids.nl/nieuws/amusement",
+        "patroon": "^https://www\\.tvgids\\.nl/nieuws/(amusement|reality|gemist|actueel|televisie|sterren)/[a-z0-9-]{12,}$"
+      }
+    ]
+  },
+
+  "ondertitels": {
+    "actief": true,
+    "naam": "NPO-ondertitels",
+    "zenders": ["NPO1", "NPO2", "NPO3"],
+    "dagen_terug": 1,
+    "max_per_run": 140
+  },
+
+  "sla_over_titels": [
+    "NOS Journaal", "NOS Jeugdjournaal", "NOS Sportjournaal", "NOS Studio", "NOS Sport", "NOS Voetbal", "NOS Langlaufen",
+    "Nieuwsuur", "EenVandaag", "Goedemorgen Nederland", "WNL op Zondag", "Buitenhof", "Op1", "Pauw", "Bar Laat",
+    "Sven op 1", "Khalid & Sophie", "Vandaag Inside", "De Oranjezomer", "Nieuws van de Dag",
+    "RTL Nieuws", "RTL Weer", "RTL Z Nieuws", "Editie NL", "RTL Boulevard", "RTL Tonight", "Hart van Nederland", "Shownieuws",
+    "Studio Voetbal", "Studio Sport", "Veronica Offside", "Politiek", "Kamerdebat", "Vragenuur",
+    "Teleshop", "Tommy Teleshopping", "Tel Sell", "Nederland in Beweging", "Socutera", "Zendtijd Politieke Partijen"
+  ],
+
+  "ai": {
+    "model": "mistral-small-latest",
+    "max_aanroepen_per_run": 160
+  }
+}
