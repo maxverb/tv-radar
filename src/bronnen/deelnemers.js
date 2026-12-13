@@ -99,9 +99,9 @@ export async function haalOp({ config, state, gaz, nu, log }) {
     try {
       const { hash: h, document } = leesDeelnemersPagina(await haal(url, { pogingen: 1 }), url, gaz);
       goed++;
-      const veranderd = info.hash !== h;
       bekend[url] = { status: 'ok', hash: h, op: nu.toISOString(), regio: Boolean(document) };
-      if (document && veranderd) documenten.push(document);
+      // Of de tekst al beoordeeld is, houdt de radar centraal bij. Zo raakt er niets kwijt als de AI een ronde uitvalt.
+      if (document) documenten.push(document);
     } catch (e) {
       if (e.status === 404 || e.status === 410) bekend[url] = { status: 'geen', op: nu.toISOString() };
       else {
@@ -111,7 +111,7 @@ export async function haalOp({ config, state, gaz, nu, log }) {
     }
   }
   const metRegio = Object.values(bekend).filter((b) => b.regio).length;
-  log(`deelnemers: ${bezocht} pagina's bezocht, ${goed} gelezen, ${documenten.length} nieuw of veranderd met een plaats uit de regio`);
+  log(`deelnemers: ${bezocht} pagina's bezocht, ${goed} gelezen, ${documenten.length} met een plaats uit de regio`);
   return {
     documenten,
     status: {

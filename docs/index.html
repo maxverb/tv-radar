@@ -311,7 +311,7 @@
     const gemaakt = new Date(d.gemaakt);
     document.getElementById('meta').textContent = `Bijgewerkt ${dagNaam(gemaakt).toLowerCase()} om ${tijd(gemaakt)} · ${d.signalen.length} signalen · proefversie voor Omroep West en Rijnmond`;
     const m = document.getElementById('meldingen');
-    if (!d.ai) m.append(el('div', { class: 'melding', text: 'De AI staat nog uit (er is geen Mistral-sleutel ingesteld). Je ziet nu elke keer dat een plaats uit de regio genoemd wordt, zonder beoordeling. Dat is veel ruis.' }));
+    if (!d.ai) m.append(el('div', { class: 'melding', text: `De AI staat uit: ${d.aiMelding || 'er is geen Mistral-sleutel ingesteld'}. Je ziet nu elke keer dat een plaats uit de regio genoemd wordt, zonder beoordeling. Dat is veel ruis.` }));
     else if (d.aiMelding) m.append(el('div', { class: 'melding', text: `De AI gaf deze ronde een fout: ${d.aiMelding}. Niet-beoordeelde teksten schuiven door naar de volgende ronde.` }));
     if (Date.now() - gemaakt > 30 * 3600e3) m.append(el('div', { class: 'melding', text: 'Let op: de laatste verversing is meer dan een dag oud. Kijk in GitHub bij Actions of de ronde nog draait.' }));
     kies(omroep);

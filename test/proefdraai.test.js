@@ -49,6 +49,8 @@ function nepInternet(teller) {
     const ok = (inhoud, type = 'text/html') => new Response(typeof inhoud === 'string' ? inhoud : JSON.stringify(inhoud), { status: 200, headers: { 'content-type': type } });
     const weg = () => new Response('niet gevonden', { status: 404 });
     if (url.startsWith('https://api.mistral.ai/')) {
+      if (teller.betaalmuur) return new Response('{}', { status: 402 });
+      if (JSON.parse(opties.body).max_tokens === 1) return ok({ choices: [{ message: { content: 'ok' } }] }, 'application/json');
       teller.ai++;
       const vraag = JSON.parse(opties.body).messages[1].content;
       return ok({ choices: [{ message: { content: JSON.stringify({ signalen: nepAi(vraag) }) } }] }, 'application/json');
@@ -148,5 +150,30 @@ test('proefdraai zonder AI-sleutel: treffers verschijnen als niet beoordeeld', a
     assert.ok(uit.signalen.every((s) => s.onbevestigd));
   } finally {
     globalThis.fetch = echteFetch;
+  }
+});
+
+test('proefdraai: weigert Mistral (402), dan draait de radar zonder AI en haalt hij het later in', async () => {
+  const map = mkdtempSync(join(tmpdir(), 'tv-radar-'));
+  const teller = { ai: 0, onbekend: [], betaalmuur: true };
+  const echteFetch = globalThis.fetch;
+  globalThis.fetch = nepInternet(teller);
+  process.env.MISTRAL_API_KEY = 'nep';
+  try {
+    const uit = await draai({ nu: NU, log: () => {}, uitvoerMap: map });
+    assert.equal(uit.ai, false);
+    assert.match(uit.aiMelding, /betaalmethode/);
+    assert.ok(uit.signalen.length >= 5 && uit.signalen.every((s) => s.onbevestigd));
+
+    // Betaling geregeld: de volgende ronde beoordeelt alles alsnog en de voorlopige treffers verdwijnen.
+    teller.betaalmuur = false;
+    const uit2 = await draai({ nu: new Date(NU.getTime() + 3600e3), log: () => {}, uitvoerMap: map });
+    assert.equal(uit2.ai, true);
+    assert.equal(teller.ai, 4);
+    assert.equal(uit2.signalen.length, 6);
+    assert.ok(uit2.signalen.every((s) => !s.onbevestigd));
+  } finally {
+    globalThis.fetch = echteFetch;
+    delete process.env.MISTRAL_API_KEY;
   }
 });

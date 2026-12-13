@@ -3,7 +3,7 @@
 import { appendFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { bouwGazetteer } from './lib/gazetteer.js';
-import { analyseer, zonderAi, heeftSleutel } from './lib/mistral.js';
+import { analyseer, zonderAi, heeftSleutel, controleerSleutel } from './lib/mistral.js';
 import { leesJson, schrijfJson, legeState, maakSignaal, voegToe, status, ruimOp } from './lib/store.js';
 import { norm } from './lib/tekst.js';
 import * as gids from './bronnen/gids.js';
@@ -45,11 +45,24 @@ export async function draai({ nu = new Date(), log = console.log, uitvoerMap = n
   const state = { ...legeState(), ...(await leesJson(uit('data/state.json'), {})) };
   const gaz = bouwGazetteer(regio);
   const nuIso = nu.toISOString();
-  const ai = heeftSleutel();
-  log(`TV-radar ${nuIso} | ${gaz.aantal} namen in de regiolijst | AI: ${ai ? 'aan' : 'uit (geen MISTRAL_API_KEY)'}`);
+  // Werkt de AI? Eerst de sleutel proberen, zodat we niet op een weigerende sleutel gaan bouwen.
+  const proef = heeftSleutel() ? await controleerSleutel({ model: config.ai?.model }) : { ok: false, melding: null };
+  const ai = proef.ok;
+  let aiFout = proef.melding;
+  log(`TV-radar ${nuIso} | ${gaz.aantal} namen in de regiolijst | AI: ${ai ? 'aan' : aiFout ? `uit (${aiFout})` : 'uit (geen MISTRAL_API_KEY)'}`);
 
-  // Zodra de AI aan staat: voorlopige treffers uit de periode zonder AI weggooien, ze worden opnieuw beoordeeld.
-  if (ai) for (const [k, s] of Object.entries(state.signalen)) if (s.onbevestigd) delete state.signalen[k];
+  // Zodra de AI werkt: alles wat zonder AI is gevonden opnieuw laten beoordelen.
+  if (ai) {
+    for (const [k, sig] of Object.entries(state.signalen)) if (sig.onbevestigd) delete state.signalen[k];
+    let ingehaald = 0;
+    for (const [id, v] of Object.entries(state.verwerkt)) {
+      if (!String(v.hash).startsWith('zonder-ai:')) continue;
+      delete state.verwerkt[id];
+      ingehaald++;
+    }
+    // Deelnemerspagina's met iemand uit de regio dan ook meteen opnieuw bezoeken.
+    if (ingehaald) for (const info of Object.values(state.deelnemers || {})) if (info.regio) delete info.op;
+  }
 
   // 1. Bronnen ophalen.
   const ctx = { config, state, gaz, nu, log };
@@ -76,7 +89,6 @@ export async function draai({ nu = new Date(), log = console.log, uitvoerMap = n
   // 2. Beoordelen: alleen documenten die nieuw of veranderd zijn.
   const maxAi = config.ai?.max_aanroepen_per_run ?? 160;
   const tel = { beoordeeld: 0, nieuw: 0, moment: 0, dubbel: 0, uitgesteld: 0, aanroepen: 0 };
-  let aiFout = null;
   for (const doc of documenten) {
     const merk = ai ? doc.hash : `zonder-ai:${doc.hash}`;
     if (state.verwerkt[doc.id]?.hash === merk) continue;

@@ -46,6 +46,34 @@ export function heeftSleutel() {
   return Boolean(process.env.MISTRAL_API_KEY);
 }
 
+function hardeFout(status) {
+  if (status === 402) return 'Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)';
+  return `Mistral weigert de sleutel (HTTP ${status})`;
+}
+
+/**
+ * Probeer de sleutel met één piepklein verzoek, voordat we er werk op bouwen.
+ * Geeft { ok: true } of { ok: false, melding }.
+ */
+export async function controleerSleutel({ model = 'mistral-small-latest' } = {}) {
+  const sleutel = process.env.MISTRAL_API_KEY;
+  if (!sleutel) return { ok: false, melding: null };
+  try {
+    const r = await fetch('https://api.mistral.ai/v1/chat/completions', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', authorization: `Bearer ${sleutel}` },
+      body: JSON.stringify({ model: process.env.MISTRAL_MODEL || model, max_tokens: 1, messages: [{ role: 'user', content: 'ok' }] }),
+      signal: AbortSignal.timeout(30000),
+    });
+    laatsteAanroep = Date.now();
+    if ([401, 402, 403].includes(r.status)) return { ok: false, melding: hardeFout(r.status) };
+    // Andere storingen (te druk, tijdelijk plat) vangen we per tekst op: dan schuift het werk door.
+    return { ok: true };
+  } catch {
+    return { ok: true };
+  }
+}
+
 /** Geeft een lijst ruwe signalen terug, of gooit een fout als de dienst niet bereikbaar is. */
 export async function analyseer(doc, hits, { model = 'mistral-small-latest' } = {}) {
   const sleutel = process.env.MISTRAL_API_KEY;
@@ -72,8 +100,8 @@ export async function analyseer(doc, hits, { model = 'mistral-small-latest' } = 
         body: JSON.stringify(body),
         signal: AbortSignal.timeout(60000),
       });
-      if (r.status === 401 || r.status === 403) {
-        const e = new Error(`Mistral weigert de sleutel (HTTP ${r.status})`);
+      if ([401, 402, 403].includes(r.status)) {
+        const e = new Error(hardeFout(r.status));
         e.fataal = true;
         throw e;
       }
