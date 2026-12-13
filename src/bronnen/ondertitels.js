@@ -89,6 +89,10 @@ export async function haalOp({ config, state, gaz, nu, log }) {
 
   const vandaag = nlDag(nu);
   const documenten = [];
+  state.ondertitelWacht ||= {};
+  const wachtrij = state.ondertitelWacht;
+  for (const [id, op] of Object.entries(wachtrij)) if (nu - new Date(op) > 3 * 864e5) delete wachtrij[id];
+  let wachtend = 0;
   let bekeken = 0;
   let metOndertitel = 0;
   let zonder = 0;
@@ -118,6 +122,11 @@ export async function haalOp({ config, state, gaz, nu, log }) {
         if (!t || overslaan.some((o) => t === o || t.startsWith(o + ' '))) continue;
         const id = `ot:${prog.guid}`;
         if (state.verwerkt[id]) continue;
+        // Was er vorige keer nog geen ondertitel, dan proberen we het pas na vijf uur opnieuw.
+        if (wachtrij[id] && nu - new Date(wachtrij[id]) < 5 * 3600e3) {
+          wachtend++;
+          continue;
+        }
         if (bekeken >= c.max_per_run) break uiterste;
         bekeken++;
         try {
@@ -125,6 +134,7 @@ export async function haalOp({ config, state, gaz, nu, log }) {
           if (!productId) {
             zonder++;
             if (nu - einde > 20 * 3600e3) state.verwerkt[id] = { hash: 'geen-id', op: nu.toISOString() };
+            else wachtrij[id] = nu.toISOString();
             continue;
           }
           let vtt;
@@ -134,7 +144,8 @@ export async function haalOp({ config, state, gaz, nu, log }) {
             zonder++;
             // Ondertitels komen soms later online: pas na een dag opgeven.
             if (e.status && nu - einde > 20 * 3600e3) state.verwerkt[id] = { hash: 'geen-ondertitel', op: nu.toISOString() };
-            else if (!e.status) fouten.push(e.message);
+            else if (e.status) wachtrij[id] = nu.toISOString();
+            else fouten.push(e.message);
             continue;
           }
           const cues = vttNaarCues(vtt);
@@ -170,16 +181,21 @@ export async function haalOp({ config, state, gaz, nu, log }) {
       }
     }
   }
-  log(`ondertitels: ${bekeken} uitzendingen bekeken, ${metOndertitel} met ondertitels, ${zonder} zonder, ${documenten.length} met een plaats uit de regio`);
-  const ok = metOndertitel > 0 || bekeken === 0;
+  log(`ondertitels: ${bekeken} uitzendingen bekeken, ${metOndertitel} met ondertitels, ${zonder} zonder, ${wachtend} wachten nog, ${documenten.length} met een plaats uit de regio`);
+  // Een ronde zonder nieuwe ondertitels is normaal (alles is al gelezen). Pas als het anderhalve dag
+  // niet meer lukt, is er iets mis.
+  if (metOndertitel > 0) state.ondertitelsGelukt = nu.toISOString();
+  const laatst = state.ondertitelsGelukt ? (nu - new Date(state.ondertitelsGelukt)) / 3600e3 : Infinity;
+  const ok = metOndertitel > 0 || laatst < 36;
+  const open = zonder + wachtend;
   return {
     documenten,
     status: {
       ok,
       aantal: metOndertitel,
       melding: ok
-        ? `${metOndertitel} uitzendingen doorzocht${zonder ? `, bij ${zonder} was (nog) geen ondertitel` : ''}`
-        : `Geen ondertitels kunnen lezen (${bekeken} geprobeerd). ${fouten[0] || 'Mogelijk blokkeert NPO verzoeken van buiten Nederland.'}`,
+        ? `${metOndertitel} nieuwe uitzendingen doorzocht${open ? `, bij ${open} is er (nog) geen ondertitel` : ''}`
+        : `Al anderhalve dag geen ondertitels kunnen lezen (${bekeken} geprobeerd). ${fouten[0] || 'Mogelijk blokkeert NPO verzoeken van buiten Nederland of is het adres veranderd.'}`,
     },
   };
 }
