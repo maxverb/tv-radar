@@ -7,9 +7,6 @@ on:
     - cron: '47 21 * * *'
   workflow_dispatch:
 
-permissions:
-  contents: write
-
 concurrency:
   group: tv-radar
   cancel-in-progress: false
@@ -18,6 +15,8 @@ jobs:
   radar:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -41,3 +40,25 @@ jobs:
             git pull --rebase --autostash
             git push
           fi
+
+  # Zet de map docs/ online als webpagina (GitHub Pages, bron: GitHub Actions).
+  publiceer:
+    needs: radar
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pagina.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: pagina
+        uses: actions/deploy-pages@v4

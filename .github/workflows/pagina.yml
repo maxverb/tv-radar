@@ -1,0 +1,33 @@
+name: Pagina publiceren
+
+# Zet de pagina opnieuw online als de opmaak of de gegevens met de hand zijn aangepast.
+# Na elke radarronde gebeurt dit al vanzelf in 'TV-radar verversen'.
+on:
+  push:
+    branches: [main]
+    paths: ['docs/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pagina
+  cancel-in-progress: true
+
+jobs:
+  publiceer:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pagina.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: pagina
+        uses: actions/deploy-pages@v4

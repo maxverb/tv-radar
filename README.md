@@ -6,7 +6,7 @@ Proefversie voor Omroep West en Rijnmond. De radar zoekt een paar keer per dag u
 
 1. Maak op GitHub een lege, openbare repo `tv-radar` aan en zet deze bestanden erin.
 2. Ga naar Settings, Secrets and variables, Actions en voeg het geheim `MISTRAL_API_KEY` toe met je Mistral-sleutel. Zonder sleutel draait de radar ook, maar dan zie je elke genoemde plaatsnaam zonder beoordeling.
-3. Ga naar Settings, Pages en kies bij Source voor "Deploy from a branch", branch `main`, map `/docs`. Start daarna bij Actions de workflow "TV-radar verversen" één keer met de hand.
+3. Ga naar Settings, Pages en kies bij Source voor "GitHub Actions". Start daarna bij Actions de workflow "TV-radar verversen" één keer met de hand. Elke ronde zet de pagina daarna zelf opnieuw online.
 
 De pagina staat dan op `https://maxverb.github.io/tv-radar/`. Daarna ververst hij vanzelf om ongeveer 06:17, 11:17, 16:17 en 22:47 (wintertijd).
 
