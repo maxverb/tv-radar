@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-13T19:54:24.000Z",
+ "gemaakt": "2026-12-14T09:42:17.619Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 9,
-   "melding": "4 van 4 bronnen bereikbaar, 9 nieuwe artikelen gelezen",
-   "op": "2026-12-13T19:54:24.000Z"
+   "aantal": 7,
+   "melding": "4 van 4 bronnen bereikbaar, 7 nieuwe artikelen gelezen",
+   "op": "2026-12-14T09:42:17.619Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,322 @@
    "ok": true,
    "aantal": 26,
    "melding": "26 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-13T19:54:24.000Z"
+   "op": "2026-12-14T09:42:17.619Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 56,
-   "melding": "56 nieuwe uitzendingen doorzocht, bij 46 is er (nog) geen ondertitel",
-   "op": "2026-12-13T19:54:24.000Z"
+   "aantal": 31,
+   "melding": "31 nieuwe uitzendingen doorzocht, bij 39 is er (nog) geen ondertitel",
+   "op": "2026-12-14T09:42:17.619Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2803,
-   "melding": "2803 uitzendingen gelezen",
-   "op": "2026-12-13T19:54:24.000Z"
+   "aantal": 2844,
+   "melding": "2844 uitzendingen gelezen",
+   "op": "2026-12-14T09:42:17.619Z"
   }
  ],
  "telling": {
-  "beoordeeld": 9,
-  "nieuw": 6,
-  "moment": 3,
-  "dubbel": 3,
+  "beoordeeld": 8,
+  "nieuw": 8,
+  "moment": 0,
+  "dubbel": 2,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "west|leiden|the connection",
+   "omroep": "west",
+   "gemeente": "Leiden",
+   "plaats": "Naturalis",
+   "persoon": null,
+   "programma": "The Connection",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-14T09:42:17.619Z",
+   "bijgewerkt": "2026-12-14T09:42:17.619Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-14T09:42:17.619Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": ", de tijd beweegt met je mee. En ja, je zag een paar visuele hints. Zoals de T-rex die in Naturalis staat, schilderijen.... een jurk. Dus wij waren op zoek naar museum. Dan is de tussenstand als…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/the-connection/seizoen-6/team-misdaad",
+     "titel": "The Connection",
+     "uitzending": "2026-12-13T20:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "26:31"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-20T20:50:00.000Z",
+    "zender": "NPO 1",
+    "titel": "The connection",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|boerderij van dorst",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Boerderij van Dorst",
+   "zender": "NPO 3",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-14T09:42:17.619Z",
+   "bijgewerkt": "2026-12-14T09:42:17.619Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-14T09:42:17.619Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "niet. Ik ben wel vaker ergens naartoe geweest. Ja. Nou. Waar moest je vandaan komen? Uit Den Haag. Oh, leuk. Meestal komt iedereen uit Amsterdam. Klopt. Maar ja. Ik wil me gewoon lekker mee laten…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/boerderij-van-dorst/seizoen-6/kees-van-der-spek-en-willem-treur",
+     "titel": "Boerderij van Dorst",
+     "uitzending": "2026-12-13T21:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "3:38"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-16T20:50:00.000Z",
+    "zender": "NPO 3",
+    "titel": "Boerderij Van Dorst",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|wassenaar|max geheugentrainer",
+   "omroep": "west",
+   "gemeente": "Wassenaar",
+   "plaats": "Wassenaar",
+   "persoon": null,
+   "programma": "MAX Geheugentrainer",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-14T09:42:17.619Z",
+   "bijgewerkt": "2026-12-14T09:42:17.619Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-14T09:42:17.619Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "n welke plaats staat Kasteel Drakensteyn? Staat dit kasteel A, in Lage Vuursche? Of B, in Wassenaar? Is dat Lage Vuursche, A? Lage Vuursche? Ja, heel goed. En uit welk jaar dateert Kasteel…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/max-geheugentrainer/seizoen-2026/max-geheugentrainer_4207",
+     "titel": "MAX Geheugentrainer",
+     "uitzending": "2026-12-14T05:10:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "6:21"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-14T09:30:00.000Z",
+    "zender": "NPO 1",
+    "titel": "MAX geheugentrainer",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|max geheugentrainer",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "MAX Geheugentrainer",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-14T09:42:17.619Z",
+   "bijgewerkt": "2026-12-14T09:42:17.619Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-14T09:42:17.619Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "welke stad ontving zij dit geschenk? Kreeg ze dit van A, de stad Amsterdam? Of B, de stad Den Haag? A, Amsterdam. Van de stad Amsterdam, ja. En hoe heet de beeldhouwer die de bronzen uil heeft…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/max-geheugentrainer/seizoen-2026/max-geheugentrainer_4207",
+     "titel": "MAX Geheugentrainer",
+     "uitzending": "2026-12-14T05:10:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "6:21"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-14T09:30:00.000Z",
+    "zender": "NPO 1",
+    "titel": "MAX geheugentrainer",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|vlaardingen|binnenstebuiten",
+   "omroep": "rijnmond",
+   "gemeente": "Vlaardingen",
+   "plaats": "Vlaardingen",
+   "persoon": null,
+   "programma": "BinnensteBuiten",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-14T09:42:17.619Z",
+   "bijgewerkt": "2026-12-14T09:42:17.619Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-14T09:42:17.619Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ar geleden ontmoet hebben. Ja, ik zag Margreet al wel vaker rondlopen... in het gebouw in Vlaardingen. En ik dacht: Nou, wat een leuke verschijning. Wat moet ik daarmee? Haha. Dus op een gegeven…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/binnenstebuiten/seizoen-12/binnenstebuiten_3725",
+     "titel": "BinnensteBuiten",
+     "uitzending": "2026-12-14T06:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "14:57"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-14T18:05:00.000Z",
+    "zender": "NPO 2",
+    "titel": "BinnensteBuiten",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|binnenstebuiten",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Hoek van Holland",
+   "persoon": null,
+   "programma": "BinnensteBuiten",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-14T09:42:17.619Z",
+   "bijgewerkt": "2026-12-14T09:42:17.619Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-14T09:42:17.619Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "et heeft ooit als affiche in het Spoorwegmuseum gehangen. En is eigenlijk een plaatje van Hoek van Holland. Een plek waar ik vlakbij geboren ben. En we hebben hier ook deze kast. En de kast heb ik…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/binnenstebuiten/seizoen-12/binnenstebuiten_3725",
+     "titel": "BinnensteBuiten",
+     "uitzending": "2026-12-14T06:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "14:57"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-14T18:05:00.000Z",
+    "zender": "NPO 2",
+    "titel": "BinnensteBuiten",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|zoetermeer|de faker feestmaand",
+   "omroep": "west",
+   "gemeente": "Zoetermeer",
+   "plaats": "Zoetermeer",
+   "persoon": null,
+   "programma": "De faker feestmaand",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-14T09:42:17.619Z",
+   "bijgewerkt": "2026-12-14T09:42:17.619Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-14T09:42:17.619Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "De faker feestmaand. In Zoetermeer staat Jurre Geluk een winters uitje te wachten.",
+     "citaat": "",
+     "bron": "Tv-gids NPO 2",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/npo2",
+     "titel": "De faker feestmaand",
+     "uitzending": "2026-12-21T17:25:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-14T17:25:00.000Z",
+    "zender": "NPO 3",
+    "titel": "De faker feestmaand",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|wassenaar|de moeite waard",
+   "omroep": "west",
+   "gemeente": "Wassenaar",
+   "plaats": "Wassenaar",
+   "persoon": null,
+   "programma": "De moeite waard?!",
+   "zender": "RTL 4",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-14T09:42:17.619Z",
+   "bijgewerkt": "2026-12-14T09:42:17.619Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-14T09:42:17.619Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "De moeite waard?!. Pim is een ervaren huizenflipper en zijn project in Wassenaar is dan ook niet zijn eerste verbouwing.",
+     "citaat": "",
+     "bron": "Tv-gids RTL 4",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl4",
+     "titel": "De moeite waard?!",
+     "uitzending": "2026-12-21T19:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-14T19:31:00.000Z",
+    "zender": "RTL 4",
+    "titel": "De moeite waard?!",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "west|den haag|iedereen verlicht",
    "omroep": "west",
@@ -2050,12 +2338,7 @@
      "tijdcode": "15:29"
     }
    ],
-   "volgende": {
-    "start": "2026-12-14T06:50:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Appeltjes van Oranje",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
