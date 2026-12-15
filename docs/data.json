@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-14T22:31:41.645Z",
+ "gemaakt": "2026-12-15T15:44:11.392Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 16,
-   "melding": "4 van 4 bronnen bereikbaar, 16 nieuwe artikelen gelezen",
-   "op": "2026-12-14T22:31:41.645Z"
+   "aantal": 17,
+   "melding": "4 van 4 bronnen bereikbaar, 17 nieuwe artikelen gelezen",
+   "op": "2026-12-15T15:44:11.392Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,395 @@
    "ok": true,
    "aantal": 26,
    "melding": "26 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-14T22:31:41.645Z"
+   "op": "2026-12-15T15:44:11.392Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 58,
-   "melding": "58 nieuwe uitzendingen doorzocht, bij 36 is er (nog) geen ondertitel",
-   "op": "2026-12-14T22:31:41.645Z"
+   "aantal": 54,
+   "melding": "54 nieuwe uitzendingen doorzocht, bij 59 is er (nog) geen ondertitel",
+   "op": "2026-12-15T15:44:11.392Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2844,
-   "melding": "2844 uitzendingen gelezen",
-   "op": "2026-12-14T22:31:41.645Z"
+   "aantal": 2831,
+   "melding": "2831 uitzendingen gelezen",
+   "op": "2026-12-15T15:44:11.392Z"
   }
  ],
  "telling": {
-  "beoordeeld": 22,
-  "nieuw": 20,
-  "moment": 4,
-  "dubbel": 7,
+  "beoordeeld": 12,
+  "nieuw": 6,
+  "moment": 3,
+  "dubbel": 4,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "rijnmond|rotterdam|nu te zien",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdamse",
+   "persoon": null,
+   "programma": "Nu te Zien!",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-13T00:40:02.060Z",
+   "bijgewerkt": "2026-12-15T15:44:11.392Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-13T00:40:02.060Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "magische effect van het pointillisme in de schilderijen van Paul Signac (1863-1935) in de Rotterdamse Kunsthal.",
+     "citaat": "",
+     "bron": "NPO-gids NPO 2",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Nu te Zien!",
+     "uitzending": "2026-12-14T11:44:45.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-14T22:31:41.645Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "magische effect van het pointillisme in de schilderijen van Paul Signac (1863-1935) in de Rotterdamse Kunsthal.",
+     "citaat": "",
+     "bron": "NPO-gids NPO 2",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Nu te Zien!",
+     "uitzending": "2026-12-15T11:10:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-15T15:44:11.392Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "magische effect van het pointillisme in de schilderijen van Paul Signac (1863-1935) in de Rotterdamse Kunsthal.",
+     "citaat": "",
+     "bron": "NPO-gids NPO 2",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Nu te Zien!",
+     "uitzending": "2026-12-16T07:10:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-15T20:05:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Nu te zien!",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|art dept",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdamse",
+   "persoon": null,
+   "programma": "Art Dept.",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-13T00:40:02.060Z",
+   "bijgewerkt": "2026-12-15T15:44:11.392Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-13T00:40:02.060Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Art Dept.. Al Rawi. De Rotterdamse danseres en theatermaker Amira al Rawi nodigt de kijker in woord en dans uit om zich los te maken van stereotypen, om",
+     "citaat": "",
+     "bron": "NPO-gids NPO 2",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Art Dept.",
+     "uitzending": "2026-12-16T14:40:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-15T15:44:11.392Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "wel het meest Nederlander. Nee, dat is niet het goede antwoord. Ik voel me het meest een Rotterdammer. Maar ik voel wel een soort groot verlangen naar een verleden... wat ik niet helemaal begrijp,…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/art-dept/seizoen-4_2/fatherland_1",
+     "titel": "Art Dept.",
+     "uitzending": "2026-12-15T14:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:59"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-16T14:40:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Art dept.",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|wassenaar|de moeite waard",
+   "omroep": "west",
+   "gemeente": "Wassenaar",
+   "plaats": "Wassenaar",
+   "persoon": null,
+   "programma": "De moeite waard?!",
+   "zender": "RTL 4",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-14T09:42:17.619Z",
+   "bijgewerkt": "2026-12-15T15:44:11.392Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-14T09:42:17.619Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "De moeite waard?!. Pim is een ervaren huizenflipper en zijn project in Wassenaar is dan ook niet zijn eerste verbouwing.",
+     "citaat": "",
+     "bron": "Tv-gids RTL 4",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl4",
+     "titel": "De moeite waard?!",
+     "uitzending": "2026-12-21T19:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-15T15:44:11.392Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "De moeite waard?!. Pim is een ervaren huizenflipper en zijn project in Wassenaar is dan ook niet zijn eerste verbouwing.",
+     "citaat": "",
+     "bron": "Tv-gids RTL 4",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl4",
+     "titel": "De moeite waard?!",
+     "uitzending": "2026-12-22T15:26:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-21T19:30:00.000Z",
+    "zender": "RTL 4",
+    "titel": "De moeite waard?!",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|avrotros eert cees geel met bijzondere video een onvergetelijk mens",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": null,
+   "zender": null,
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-15T15:44:11.392Z",
+   "bijgewerkt": "2026-12-15T15:44:11.392Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-15T15:44:11.392Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "s in juni ook met lovende woorden. \"Een gewaardeerd acteur die vanaf het begin in Flikken Rotterdam te zien is geweest als rechercheur Stan Vroom. Zijn professionaliteit, nuchterheid en…",
+     "citaat": "",
+     "bron": "TVgids.nl",
+     "soort": "nieuws",
+     "url": "https://www.tvgids.nl/nieuws/actueel/avrotros-eert-cees-geel-met-bijzondere-video-een-onvergetelijk-mens",
+     "titel": "AVROTROS eert Cees Geel met bijzondere video: 'Een onvergetelijk mens'",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|brandmerk kind van een gedetineerde",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "BRANDMERK - Kind van een Gedetineerde",
+   "zender": "NPO 3",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-15T15:44:11.392Z",
+   "bijgewerkt": "2026-12-15T15:44:11.392Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-15T15:44:11.392Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "zo goed gedaan heeft als Terry. Ik ben onder de indruk van dat. Eh... ja, dat. Ik ben in Den Haag waar ik heb afgesproken... met staatssecretaris van Justitie en Veiligheid Ingrid Coenradie. Wat kan…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/brandmerk/seizoen-1/terry",
+     "titel": "BRANDMERK - Kind van een Gedetineerde",
+     "uitzending": "2026-12-14T22:45:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "29:48"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|nos het vragenuurtje",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Maasvlakte",
+   "persoon": null,
+   "programma": "NOS Het vragenuurtje",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-15T15:44:11.392Z",
+   "bijgewerkt": "2026-12-15T15:44:11.392Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-15T15:44:11.392Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "minister... van Justitie en Veiligheid over het bericht... 'Onzichtbare waterstofbrand op Maasvlakte mogelijk sabotageactie van ander land'. U ziet hem hier staan links. De tweede vraag is van…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/nos-het-vragenuurtje/seizoen-26/nos-het-vragenuurtje_632",
+     "titel": "NOS Het vragenuurtje",
+     "uitzending": "2026-12-15T13:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "0:41"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|de faker feestmaand",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "De faker feestmaand",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-15T15:44:11.392Z",
+   "bijgewerkt": "2026-12-15T15:44:11.392Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-15T15:44:11.392Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "De faker feestmaand. Jandino wordt opgewacht door de familie Rijs uit Den Haag.",
+     "citaat": "",
+     "bron": "Tv-gids NPO 2",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/npo2",
+     "titel": "De faker feestmaand",
+     "uitzending": "2026-12-22T17:25:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-15T17:25:00.000Z",
+    "zender": "NPO 3",
+    "titel": "De faker feestmaand",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|haaglanden|p i haaglanden",
+   "omroep": "west",
+   "gemeente": "Haaglanden",
+   "plaats": "Haaglanden",
+   "persoon": null,
+   "programma": "P.I. Haaglanden",
+   "zender": "RTL 5",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-15T15:44:11.392Z",
+   "bijgewerkt": "2026-12-15T15:44:11.392Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-15T15:44:11.392Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "P.I. Haaglanden. Beveiliger John gaat op een vechtpartij tussen twee gedetineerden af waarbij een collega betrokken is geraakt.",
+     "citaat": "",
+     "bron": "Tv-gids RTL 5",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl5",
+     "titel": "P.I. Haaglanden",
+     "uitzending": "2026-12-22T19:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-22T19:30:00.000Z",
+    "zender": "RTL 5",
+    "titel": "P.I. Haaglanden",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|nu te zien",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Nu te zien!",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-15T15:44:11.392Z",
+   "bijgewerkt": "2026-12-15T15:44:11.392Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-15T15:44:11.392Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Nu te zien!. Directeur van Kunstmuseum Den Haag Margriet Schavemaker duikt in het werk van de Venezolaans-Amerikaanse kunstenaar...",
+     "citaat": "",
+     "bron": "Tv-gids NPO 2",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/npo2",
+     "titel": "Nu te zien!",
+     "uitzending": "2026-12-22T20:10:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-15T20:05:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Nu te zien!",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "west|den haag|de grote top 2000 quiz",
    "omroep": "west",
@@ -141,55 +502,6 @@
     "start": "2026-12-15T20:45:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "rijnmond|rotterdam|nu te zien",
-   "omroep": "rijnmond",
-   "gemeente": "Rotterdam",
-   "plaats": "Rotterdamse",
-   "persoon": null,
-   "programma": "Nu te Zien!",
-   "zender": "NPO 2",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-13T00:40:02.060Z",
-   "bijgewerkt": "2026-12-14T22:31:41.645Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-13T00:40:02.060Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "magische effect van het pointillisme in de schilderijen van Paul Signac (1863-1935) in de Rotterdamse Kunsthal.",
-     "citaat": "",
-     "bron": "NPO-gids NPO 2",
-     "soort": "gids",
-     "url": "https://npo.nl/start/gids",
-     "titel": "Nu te Zien!",
-     "uitzending": "2026-12-14T11:44:45.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-14T22:31:41.645Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "magische effect van het pointillisme in de schilderijen van Paul Signac (1863-1935) in de Rotterdamse Kunsthal.",
-     "citaat": "",
-     "bron": "NPO-gids NPO 2",
-     "soort": "gids",
-     "url": "https://npo.nl/start/gids",
-     "titel": "Nu te Zien!",
-     "uitzending": "2026-12-15T11:10:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-15T20:05:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Nu te zien!",
     "herhaling": false
    },
    "status": "genoemd"
@@ -378,7 +690,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T09:30:00.000Z",
+    "start": "2026-12-16T09:30:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
     "herhaling": false
@@ -836,7 +1148,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-14T23:30:00.000Z",
+    "start": "2026-12-15T21:45:00.000Z",
     "zender": "NPO 3",
     "titel": "Van Roosmalen & Groenteman",
     "herhaling": true
@@ -872,7 +1184,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-14T23:30:00.000Z",
+    "start": "2026-12-15T21:45:00.000Z",
     "zender": "NPO 3",
     "titel": "Van Roosmalen & Groenteman",
     "herhaling": true
@@ -1060,7 +1372,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T09:30:00.000Z",
+    "start": "2026-12-16T09:30:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
     "herhaling": false
@@ -1096,7 +1408,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T09:30:00.000Z",
+    "start": "2026-12-16T09:30:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
     "herhaling": false
@@ -1207,42 +1519,6 @@
     "start": "2026-12-15T17:25:00.000Z",
     "zender": "NPO 3",
     "titel": "De faker feestmaand",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "west|wassenaar|de moeite waard",
-   "omroep": "west",
-   "gemeente": "Wassenaar",
-   "plaats": "Wassenaar",
-   "persoon": null,
-   "programma": "De moeite waard?!",
-   "zender": "RTL 4",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-14T09:42:17.619Z",
-   "bijgewerkt": "2026-12-14T09:42:17.619Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-14T09:42:17.619Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "De moeite waard?!. Pim is een ervaren huizenflipper en zijn project in Wassenaar is dan ook niet zijn eerste verbouwing.",
-     "citaat": "",
-     "bron": "Tv-gids RTL 4",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/rtl4",
-     "titel": "De moeite waard?!",
-     "uitzending": "2026-12-21T19:30:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-21T19:30:00.000Z",
-    "zender": "RTL 4",
-    "titel": "De moeite waard?!",
     "herhaling": false
    },
    "status": "genoemd"
@@ -1425,12 +1701,7 @@
      "tijdcode": "18:18"
     }
    ],
-   "volgende": {
-    "start": "2026-12-15T14:30:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Kefah en de wijzen",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -3454,7 +3725,12 @@
      "tijdcode": "20:03"
     }
    ],
-   "volgende": null,
+   "volgende": {
+    "start": "2026-12-19T16:35:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Klaas kan alles",
+    "herhaling": false
+   },
    "status": "genoemd"
   },
   {
@@ -3640,12 +3916,7 @@
      "tijdcode": null
     }
    ],
-   "volgende": {
-    "start": "2026-12-15T11:50:00.000Z",
-    "zender": "SBS6",
-    "titel": "Oh oh Den Haag",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -3945,42 +4216,6 @@
     "start": "2026-12-15T17:25:00.000Z",
     "zender": "NPO 3",
     "titel": "De faker feestmaand",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "rijnmond|rotterdam|art dept",
-   "omroep": "rijnmond",
-   "gemeente": "Rotterdam",
-   "plaats": "Rotterdamse",
-   "persoon": null,
-   "programma": "Art Dept.",
-   "zender": "NPO 2",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-13T00:40:02.060Z",
-   "bijgewerkt": "2026-12-13T00:40:02.060Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-13T00:40:02.060Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Art Dept.. Al Rawi. De Rotterdamse danseres en theatermaker Amira al Rawi nodigt de kijker in woord en dans uit om zich los te maken van stereotypen, om",
-     "citaat": "",
-     "bron": "NPO-gids NPO 2",
-     "soort": "gids",
-     "url": "https://npo.nl/start/gids",
-     "titel": "Art Dept.",
-     "uitzending": "2026-12-16T14:40:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-16T14:40:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Art dept.",
     "herhaling": false
    },
    "status": "genoemd"
