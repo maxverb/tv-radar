@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-15T15:44:11.392Z",
+ "gemaakt": "2026-12-16T01:07:52.952Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 17,
-   "melding": "4 van 4 bronnen bereikbaar, 17 nieuwe artikelen gelezen",
-   "op": "2026-12-15T15:44:11.392Z"
+   "aantal": 4,
+   "melding": "4 van 4 bronnen bereikbaar, 4 nieuwe artikelen gelezen",
+   "op": "2026-12-16T01:07:52.952Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,449 @@
    "ok": true,
    "aantal": 26,
    "melding": "26 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-15T15:44:11.392Z"
+   "op": "2026-12-16T01:07:52.952Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 54,
-   "melding": "54 nieuwe uitzendingen doorzocht, bij 59 is er (nog) geen ondertitel",
-   "op": "2026-12-15T15:44:11.392Z"
+   "aantal": 29,
+   "melding": "29 nieuwe uitzendingen doorzocht, bij 35 is er (nog) geen ondertitel",
+   "op": "2026-12-16T01:07:52.952Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2831,
-   "melding": "2831 uitzendingen gelezen",
-   "op": "2026-12-15T15:44:11.392Z"
+   "aantal": 2823,
+   "melding": "2823 uitzendingen gelezen",
+   "op": "2026-12-16T01:07:52.952Z"
   }
  ],
  "telling": {
-  "beoordeeld": 12,
-  "nieuw": 6,
-  "moment": 3,
+  "beoordeeld": 11,
+  "nieuw": 5,
+  "moment": 5,
   "dubbel": 4,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "west|den haag|taarten van babel",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Taarten van Babel",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-13T00:40:02.060Z",
+   "bijgewerkt": "2026-12-16T01:07:52.952Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-13T00:40:02.060Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Babel. Amir maakt een winterwonderlandtaart voor de vrijwilligers van de kinderkeuken in Den Haag.",
+     "citaat": "",
+     "bron": "Tv-gids NPO 2",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/npo2",
+     "titel": "Taarten van Babel",
+     "uitzending": "2026-12-20T16:45:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-16T01:07:52.952Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Babel. Amir maakt een winterwonderlandtaart voor de vrijwilligers van de kinderkeuken in Den Haag.",
+     "citaat": "",
+     "bron": "Tv-gids NPO 2",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/npo2",
+     "titel": "Taarten van Babel",
+     "uitzending": "2026-12-23T15:25:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-20T16:45:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Taarten van Babel",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|tijd voor max",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Tijd voor MAX",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-14T22:31:41.645Z",
+   "bijgewerkt": "2026-12-16T01:07:52.952Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-14T22:31:41.645Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "m jongeren en dat die vrienden kunnen worden... contact leggen. En het Straatconsulaat in Den Haag. Die houden zich bezig met dakloosheid, thuislooisheid. En ik heb meegelopen met Mohammed in…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/tijd-voor-max/seizoen-53/tijd-voor-max_933",
+     "titel": "Tijd voor MAX",
+     "uitzending": "2026-12-14T10:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "4:39"
+    },
+    {
+     "gezien": "2026-12-16T01:07:52.952Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": ". Maar het is ook de dag dat Robèrt van Beckhoven oliebollen uitdeelt op het Binnenhof in Den Haag. Ons bakkertje doet dat niet alleen om de politici te verwennen... maar ook om aandacht te vragen…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/tijd-voor-max/seizoen-53/tijd-voor-max_939",
+     "titel": "Tijd voor MAX",
+     "uitzending": "2026-12-15T16:10:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "2:10"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-16T16:10:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Tijd voor MAX",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|eva",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Eva",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-14T22:31:41.645Z",
+   "bijgewerkt": "2026-12-16T01:07:52.952Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-14T22:31:41.645Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "erlands bedrijf. Een kroonjuweel van ons. En we hebben ook het Internationaal Strafhof in Den Haag. En die 2 staan onder druk. Dus hij gaat er heen met een flinke lobbytas. En wat is de opdracht?…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/eva/seizoen-3/eva_355",
+     "titel": "Eva",
+     "uitzending": "2026-12-14T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "5:49"
+    },
+    {
+     "gezien": "2026-12-16T01:07:52.952Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "wat de Russen doen. Hoe zullen de Russen hierop reageren? Ik begrijp dat de ambassade in Den Haag al gereageerd heeft. Dat klopt. Dit is voorspelbaar. Dit verwacht je als zo'n artikel verschijnt het…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/eva/seizoen-3/eva_373",
+     "titel": "Eva",
+     "uitzending": "2026-12-15T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "11:59"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|leiden|binnenstebuiten",
+   "omroep": "west",
+   "gemeente": "Leiden",
+   "plaats": "Leiden",
+   "persoon": null,
+   "programma": "BinnensteBuiten",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-14T22:31:41.645Z",
+   "bijgewerkt": "2026-12-16T01:07:52.952Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-14T22:31:41.645Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "e is er al! De feestdagen komen eraan. Duurzame lifestyle-expert Marieke Eyskoot zoekt in Leiden een geschikte outfit. Goeiemorgen. Hee Dieuwertje. Hee Lot. Hallo. Wat een mooie winkel is dit. Ja,…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/binnenstebuiten/seizoen-12/binnenstebuiten_3746",
+     "titel": "BinnensteBuiten",
+     "uitzending": "2026-12-14T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:09"
+    },
+    {
+     "gezien": "2026-12-16T01:07:52.952Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "t ruikt al heerlijk. Tot welke bijzondere smaken dit allemaal leidt, dat zie je zo. In de Leidse Hortus groeit een bijzondere plant... die onlosmakelijk is verbonden met kerst. Rogier van Vugt…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/binnenstebuiten/seizoen-12/binnenstebuiten_3747",
+     "titel": "BinnensteBuiten",
+     "uitzending": "2026-12-15T18:10:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "0:44"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-16T18:05:00.000Z",
+    "zender": "NPO 2",
+    "titel": "BinnensteBuiten",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|haaglanden|p i haaglanden",
+   "omroep": "west",
+   "gemeente": "Haaglanden",
+   "plaats": "Haaglanden",
+   "persoon": null,
+   "programma": "P.I. Haaglanden",
+   "zender": "RTL 5",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-15T15:44:11.392Z",
+   "bijgewerkt": "2026-12-16T01:07:52.952Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-15T15:44:11.392Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "P.I. Haaglanden. Beveiliger John gaat op een vechtpartij tussen twee gedetineerden af waarbij een collega betrokken is geraakt.",
+     "citaat": "",
+     "bron": "Tv-gids RTL 5",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl5",
+     "titel": "P.I. Haaglanden",
+     "uitzending": "2026-12-22T19:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-16T01:07:52.952Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "P.I. Haaglanden. Beveiliger John gaat op een vechtpartij tussen twee gedetineerden af waarbij een collega betrokken is geraakt.",
+     "citaat": "",
+     "bron": "Tv-gids RTL 5",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl5",
+     "titel": "P.I. Haaglanden",
+     "uitzending": "2026-12-23T16:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-22T19:30:00.000Z",
+    "zender": "RTL 5",
+    "titel": "P.I. Haaglanden",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|eva",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Maasvlakte",
+   "persoon": null,
+   "programma": "Eva",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-16T01:07:52.952Z",
+   "bijgewerkt": "2026-12-16T01:07:52.952Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-16T01:07:52.952Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "t nieuws geluisterd? We zien veel gebeuren om ons heen. Vorige week nog de sabotage op de Maasvlakte. Er gebeurt elke dag wel wat in Nederland. En de vraag is: Wat doen we eigenlijk terug? Dat leeft…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/eva/seizoen-3/eva_373",
+     "titel": "Eva",
+     "uitzending": "2026-12-15T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "11:59"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|noord zuid oost west",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Noord-Zuid-Oost-West",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-16T01:07:52.952Z",
+   "bijgewerkt": "2026-12-16T01:07:52.952Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-16T01:07:52.952Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "n. Ik vond het hartstikke leuk. Ik ook. De singels hier behoren tot de mooiste plekken in Rotterdam. Maar het staat wel in schril contrast met de reden waarom ze hier zo idyllisch bij liggen.…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_681",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-15T17:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:20"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-16T17:30:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Noord-Zuid-Oost-West",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|leiden|noord zuid oost west",
+   "omroep": "west",
+   "gemeente": "Leiden",
+   "plaats": "Leiden",
+   "persoon": null,
+   "programma": "Noord-Zuid-Oost-West",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-16T01:07:52.952Z",
+   "bijgewerkt": "2026-12-16T01:07:52.952Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-16T01:07:52.952Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "[9:03] Ik vind het een prachtig plekje. En heel leuk voor kinderen. Heb jij kinderen? Ja, ik heb twee kinderen. Hoe oud zijn ze? V",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_681",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-15T17:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:20"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-16T17:30:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Noord-Zuid-Oost-West",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|volle zalen",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Ahoy",
+   "persoon": null,
+   "programma": "Volle Zalen",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-16T01:07:52.952Z",
+   "bijgewerkt": "2026-12-16T01:07:52.952Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-16T01:07:52.952Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "is het eigenlijk alleen maar minder geworden. Ja. Ik was bij Paul de Leeuw gaan kijken in Ahoy. En die begint zo met allemaal fragmenten uit zijn carrière. Maar ik vond dat eigenlijk heel mooi. Het…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/volle-zalen_1/seizoen-11/volle-zalen-2026",
+     "titel": "Volle Zalen",
+     "uitzending": "2026-12-15T19:25:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "6:51"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-22T19:25:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Volle zalen",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|het klokhuis",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Ahoy",
+   "persoon": null,
+   "programma": "Het Klokhuis",
+   "zender": "NPO 3",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-16T01:07:52.952Z",
+   "bijgewerkt": "2026-12-16T01:07:52.952Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-16T01:07:52.952Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "nlijk best wel geniaal. Een container kippenvoer. Dat is spotgoedkoop per kilo. Verkocht. Ahoy, landrot. Ja, ik heb een container kippenvoer gekocht. Ja, dat is die. Oh, maar hoe krijg ik die van…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/het-klokhuis/seizoen-12/vrachtzeilschepen",
+     "titel": "Het Klokhuis",
+     "uitzending": "2026-12-15T17:45:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "4:00"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-16T17:45:00.000Z",
+    "zender": "NPO 3",
+    "titel": "Het klokhuis",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "rijnmond|rotterdam|nu te zien",
    "omroep": "rijnmond",
@@ -138,10 +553,10 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T20:05:00.000Z",
+    "start": "2026-12-16T07:10:00.000Z",
     "zender": "NPO 2",
     "titel": "Nu te zien!",
-    "herhaling": false
+    "herhaling": true
    },
    "status": "genoemd"
   },
@@ -365,46 +780,10 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T17:25:00.000Z",
+    "start": "2026-12-16T17:25:00.000Z",
     "zender": "NPO 3",
     "titel": "De faker feestmaand",
     "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "west|haaglanden|p i haaglanden",
-   "omroep": "west",
-   "gemeente": "Haaglanden",
-   "plaats": "Haaglanden",
-   "persoon": null,
-   "programma": "P.I. Haaglanden",
-   "zender": "RTL 5",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-15T15:44:11.392Z",
-   "bijgewerkt": "2026-12-15T15:44:11.392Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-15T15:44:11.392Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "P.I. Haaglanden. Beveiliger John gaat op een vechtpartij tussen twee gedetineerden af waarbij een collega betrokken is geraakt.",
-     "citaat": "",
-     "bron": "Tv-gids RTL 5",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/rtl5",
-     "titel": "P.I. Haaglanden",
-     "uitzending": "2026-12-22T19:30:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-22T19:30:00.000Z",
-    "zender": "RTL 5",
-    "titel": "P.I. Haaglanden",
-    "herhaling": true
    },
    "status": "genoemd"
   },
@@ -437,10 +816,10 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T20:05:00.000Z",
+    "start": "2026-12-16T07:10:00.000Z",
     "zender": "NPO 2",
     "titel": "Nu te zien!",
-    "herhaling": false
+    "herhaling": true
    },
    "status": "genoemd"
   },
@@ -499,7 +878,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T20:45:00.000Z",
+    "start": "2026-12-16T20:30:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -561,7 +940,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T18:10:00.000Z",
+    "start": "2026-12-16T18:05:00.000Z",
     "zender": "NPO 2",
     "titel": "BinnensteBuiten",
     "herhaling": false
@@ -698,42 +1077,6 @@
    "status": "genoemd"
   },
   {
-   "sleutel": "west|den haag|tijd voor max",
-   "omroep": "west",
-   "gemeente": "Den Haag",
-   "plaats": "Den Haag",
-   "persoon": null,
-   "programma": "Tijd voor MAX",
-   "zender": "NPO 1",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-14T22:31:41.645Z",
-   "bijgewerkt": "2026-12-14T22:31:41.645Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-14T22:31:41.645Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "m jongeren en dat die vrienden kunnen worden... contact leggen. En het Straatconsulaat in Den Haag. Die houden zich bezig met dakloosheid, thuislooisheid. En ik heb meegelopen met Mohammed in…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/tijd-voor-max/seizoen-53/tijd-voor-max_933",
-     "titel": "Tijd voor MAX",
-     "uitzending": "2026-12-14T10:15:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "4:39"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-15T16:10:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Tijd voor MAX",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
    "sleutel": "rijnmond|rotterdam|tijd voor max",
    "omroep": "rijnmond",
    "gemeente": "Rotterdam",
@@ -762,42 +1105,11 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T16:10:00.000Z",
+    "start": "2026-12-16T16:10:00.000Z",
     "zender": "NPO 1",
     "titel": "Tijd voor MAX",
     "herhaling": false
    },
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "west|den haag|eva",
-   "omroep": "west",
-   "gemeente": "Den Haag",
-   "plaats": "Den Haag",
-   "persoon": null,
-   "programma": "Eva",
-   "zender": "NPO 1",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-14T22:31:41.645Z",
-   "bijgewerkt": "2026-12-14T22:31:41.645Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-14T22:31:41.645Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "erlands bedrijf. Een kroonjuweel van ons. En we hebben ook het Internationaal Strafhof in Den Haag. En die 2 staan onder druk. Dus hij gaat er heen met een flinke lobbytas. En wat is de opdracht?…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/eva/seizoen-3/eva_355",
-     "titel": "Eva",
-     "uitzending": "2026-12-14T18:05:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "5:49"
-    }
-   ],
-   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -899,42 +1211,6 @@
     "start": "2026-12-21T14:20:00.000Z",
     "zender": "NPO 1",
     "titel": "Expeditie Nederland",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "west|leiden|binnenstebuiten",
-   "omroep": "west",
-   "gemeente": "Leiden",
-   "plaats": "Leiden",
-   "persoon": null,
-   "programma": "BinnensteBuiten",
-   "zender": "NPO 2",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-14T22:31:41.645Z",
-   "bijgewerkt": "2026-12-14T22:31:41.645Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-14T22:31:41.645Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "e is er al! De feestdagen komen eraan. Duurzame lifestyle-expert Marieke Eyskoot zoekt in Leiden een geschikte outfit. Goeiemorgen. Hee Dieuwertje. Hee Lot. Hallo. Wat een mooie winkel is dit. Ja,…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/binnenstebuiten/seizoen-12/binnenstebuiten_3746",
-     "titel": "BinnensteBuiten",
-     "uitzending": "2026-12-14T18:05:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "9:09"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-15T18:10:00.000Z",
-    "zender": "NPO 2",
-    "titel": "BinnensteBuiten",
     "herhaling": false
    },
    "status": "genoemd"
@@ -1147,12 +1423,7 @@
      "tijdcode": "14:21"
     }
    ],
-   "volgende": {
-    "start": "2026-12-15T21:45:00.000Z",
-    "zender": "NPO 3",
-    "titel": "Van Roosmalen & Groenteman",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -1183,12 +1454,7 @@
      "tijdcode": "14:21"
     }
    ],
-   "volgende": {
-    "start": "2026-12-15T21:45:00.000Z",
-    "zender": "NPO 3",
-    "titel": "Van Roosmalen & Groenteman",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -1264,7 +1530,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T21:07:00.000Z",
+    "start": "2026-12-16T21:05:00.000Z",
     "zender": "RTL 4",
     "titel": "Renze",
     "herhaling": false
@@ -1444,7 +1710,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T18:10:00.000Z",
+    "start": "2026-12-16T18:05:00.000Z",
     "zender": "NPO 2",
     "titel": "BinnensteBuiten",
     "herhaling": false
@@ -1480,7 +1746,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T18:10:00.000Z",
+    "start": "2026-12-16T18:05:00.000Z",
     "zender": "NPO 2",
     "titel": "BinnensteBuiten",
     "herhaling": false
@@ -1516,7 +1782,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T17:25:00.000Z",
+    "start": "2026-12-16T17:25:00.000Z",
     "zender": "NPO 3",
     "titel": "De faker feestmaand",
     "herhaling": false
@@ -1733,7 +1999,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T20:45:00.000Z",
+    "start": "2026-12-16T20:30:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -1769,7 +2035,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T20:45:00.000Z",
+    "start": "2026-12-16T20:30:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -3728,8 +3994,8 @@
    "volgende": {
     "start": "2026-12-19T16:35:00.000Z",
     "zender": "NPO 2",
-    "titel": "Klaas kan alles",
-    "herhaling": false
+    "titel": "Klaas kan alles winterspecial",
+    "herhaling": true
    },
    "status": "genoemd"
   },
@@ -3801,10 +4067,10 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T19:27:00.000Z",
+    "start": "2026-12-16T16:24:00.000Z",
     "zender": "RTL 5",
     "titel": "Scheveningen: Dag & nacht",
-    "herhaling": false
+    "herhaling": true
    },
    "status": "genoemd"
   },
@@ -3948,7 +4214,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T18:10:00.000Z",
+    "start": "2026-12-16T18:05:00.000Z",
     "zender": "NPO 2",
     "titel": "BinnensteBuiten",
     "herhaling": false
@@ -4077,42 +4343,6 @@
    "status": "genoemd"
   },
   {
-   "sleutel": "west|den haag|taarten van babel",
-   "omroep": "west",
-   "gemeente": "Den Haag",
-   "plaats": "Den Haag",
-   "persoon": null,
-   "programma": "Taarten van Babel",
-   "zender": "NPO 2",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-13T00:40:02.060Z",
-   "bijgewerkt": "2026-12-13T00:40:02.060Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-13T00:40:02.060Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Babel. Amir maakt een winterwonderlandtaart voor de vrijwilligers van de kinderkeuken in Den Haag.",
-     "citaat": "",
-     "bron": "Tv-gids NPO 2",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/npo2",
-     "titel": "Taarten van Babel",
-     "uitzending": "2026-12-20T16:45:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-20T16:45:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Taarten van Babel",
-    "herhaling": true
-   },
-   "status": "genoemd"
-  },
-  {
    "sleutel": "west|lisse|meer dan verwacht",
    "omroep": "west",
    "gemeente": "Lisse",
@@ -4177,7 +4407,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T18:10:00.000Z",
+    "start": "2026-12-16T18:05:00.000Z",
     "zender": "NPO 2",
     "titel": "BinnensteBuiten",
     "herhaling": false
@@ -4213,7 +4443,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T17:25:00.000Z",
+    "start": "2026-12-16T17:25:00.000Z",
     "zender": "NPO 3",
     "titel": "De faker feestmaand",
     "herhaling": false
@@ -4249,7 +4479,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-15T17:45:00.000Z",
+    "start": "2026-12-16T17:45:00.000Z",
     "zender": "NPO 3",
     "titel": "Het klokhuis",
     "herhaling": false
