@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-16T01:07:52.952Z",
+ "gemaakt": "2026-12-16T09:38:11.806Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 4,
-   "melding": "4 van 4 bronnen bereikbaar, 4 nieuwe artikelen gelezen",
-   "op": "2026-12-16T01:07:52.952Z"
+   "aantal": 9,
+   "melding": "4 van 4 bronnen bereikbaar, 9 nieuwe artikelen gelezen",
+   "op": "2026-12-16T09:38:11.806Z"
   },
   {
    "id": "deelnemers",
@@ -55,15 +55,15 @@
    "ok": true,
    "aantal": 26,
    "melding": "26 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-16T01:07:52.952Z"
+   "op": "2026-12-16T09:38:11.806Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 29,
-   "melding": "29 nieuwe uitzendingen doorzocht, bij 35 is er (nog) geen ondertitel",
-   "op": "2026-12-16T01:07:52.952Z"
+   "aantal": 18,
+   "melding": "18 nieuwe uitzendingen doorzocht, bij 44 is er (nog) geen ondertitel",
+   "op": "2026-12-16T09:38:11.806Z"
   },
   {
    "id": "gids",
@@ -71,18 +71,170 @@
    "ok": true,
    "aantal": 2823,
    "melding": "2823 uitzendingen gelezen",
-   "op": "2026-12-16T01:07:52.952Z"
+   "op": "2026-12-16T09:38:11.806Z"
   }
  ],
  "telling": {
-  "beoordeeld": 11,
-  "nieuw": 5,
-  "moment": 5,
-  "dubbel": 4,
+  "beoordeeld": 3,
+  "nieuw": 3,
+  "moment": 1,
+  "dubbel": 2,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "rijnmond|rotterdam|binnenstebuiten",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Hoek van Holland",
+   "persoon": null,
+   "programma": "BinnensteBuiten",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-14T09:42:17.619Z",
+   "bijgewerkt": "2026-12-16T09:38:11.806Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-14T09:42:17.619Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "et heeft ooit als affiche in het Spoorwegmuseum gehangen. En is eigenlijk een plaatje van Hoek van Holland. Een plek waar ik vlakbij geboren ben. En we hebben hier ook deze kast. En de kast heb ik…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/binnenstebuiten/seizoen-12/binnenstebuiten_3725",
+     "titel": "BinnensteBuiten",
+     "uitzending": "2026-12-14T06:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "14:57"
+    },
+    {
+     "gezien": "2026-12-16T09:38:11.806Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "e kunstenaars en ambachtslieden werden aangetrokken. Zoals de Haagse firma Mutters, of de Rotterdamse schilder Fabri. Zij maakten een geheel nieuw interieur... passend bij het ontwerp van Daniel…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/binnenstebuiten/seizoen-12/binnenstebuiten_3722",
+     "titel": "BinnensteBuiten",
+     "uitzending": "2026-12-16T07:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "1:12"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-16T18:05:00.000Z",
+    "zender": "NPO 2",
+    "titel": "BinnensteBuiten",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|jeroen van der boom reageert op dumpprijzen toppers kaartjes",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": null,
+   "zender": null,
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-16T09:38:11.806Z",
+   "bijgewerkt": "2026-12-16T09:38:11.806Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-16T09:38:11.806Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "oepsapp. Die kan ik openen waar jullie bij zijn, maar ik heb vanaf vorige week maandag in Rotterdam Ahoy gezeten en gisteren was René bij mij. Ik heb nog zó’n bos bloemen van Gerard gekregen…”…",
+     "citaat": "",
+     "bron": "Mediacourant",
+     "soort": "nieuws",
+     "url": "https://www.mediacourant.nl/2026/12/jeroen-van-der-boom-reageert-op-dumpprijzen-toppers-kaartjes/",
+     "titel": "Jeroen van der Boom reageert op dumpprijzen Toppers-kaartjes",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|binnenstebuiten",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "BinnensteBuiten",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-16T09:38:11.806Z",
+   "bijgewerkt": "2026-12-16T09:38:11.806Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-16T09:38:11.806Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "nt de deuren gaan voor me open. Architectuurhistoricus Valentijn Carbo is in onze Hofstad Den Haag. Verscholen in het groen achter de paleistuin... staat hier de Koepel van Fagel. Ik loop op 't…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/binnenstebuiten/seizoen-12/binnenstebuiten_3722",
+     "titel": "BinnensteBuiten",
+     "uitzending": "2026-12-16T07:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "1:12"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-16T18:05:00.000Z",
+    "zender": "NPO 2",
+    "titel": "BinnensteBuiten",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|teylingen|binnenstebuiten",
+   "omroep": "west",
+   "gemeente": "Teylingen",
+   "plaats": "Voorhout",
+   "persoon": null,
+   "programma": "BinnensteBuiten",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-16T09:38:11.806Z",
+   "bijgewerkt": "2026-12-16T09:38:11.806Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-16T09:38:11.806Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "antal van de interieuronderdelen veiligstellen. Dit goudleer kwam terecht in Paleis Lange Voorhout. Daarna is het gebruikt voor dit kamerscherm. Het is toch bijzonder dat dit bewaard is gebleven...…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/binnenstebuiten/seizoen-12/binnenstebuiten_3722",
+     "titel": "BinnensteBuiten",
+     "uitzending": "2026-12-16T07:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "1:12"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-16T18:05:00.000Z",
+    "zender": "NPO 2",
+    "titel": "BinnensteBuiten",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "west|den haag|taarten van babel",
    "omroep": "west",
@@ -553,7 +705,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-16T07:10:00.000Z",
+    "start": "2026-12-17T14:45:00.000Z",
     "zender": "NPO 2",
     "titel": "Nu te zien!",
     "herhaling": true
@@ -816,7 +968,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-16T07:10:00.000Z",
+    "start": "2026-12-17T14:45:00.000Z",
     "zender": "NPO 2",
     "titel": "Nu te zien!",
     "herhaling": true
@@ -1699,42 +1851,6 @@
      "gezien": "2026-12-14T09:42:17.619Z",
      "gebeurtenis": "genoemd",
      "samenvatting": "ar geleden ontmoet hebben. Ja, ik zag Margreet al wel vaker rondlopen... in het gebouw in Vlaardingen. En ik dacht: Nou, wat een leuke verschijning. Wat moet ik daarmee? Haha. Dus op een gegeven…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/binnenstebuiten/seizoen-12/binnenstebuiten_3725",
-     "titel": "BinnensteBuiten",
-     "uitzending": "2026-12-14T06:15:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "14:57"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-16T18:05:00.000Z",
-    "zender": "NPO 2",
-    "titel": "BinnensteBuiten",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "rijnmond|rotterdam|binnenstebuiten",
-   "omroep": "rijnmond",
-   "gemeente": "Rotterdam",
-   "plaats": "Hoek van Holland",
-   "persoon": null,
-   "programma": "BinnensteBuiten",
-   "zender": "NPO 2",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-14T09:42:17.619Z",
-   "bijgewerkt": "2026-12-14T09:42:17.619Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-14T09:42:17.619Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "et heeft ooit als affiche in het Spoorwegmuseum gehangen. En is eigenlijk een plaatje van Hoek van Holland. Een plek waar ik vlakbij geboren ben. En we hebben hier ook deze kast. En de kast heb ik…",
      "citaat": "",
      "bron": "NPO-ondertitels",
      "soort": "ondertitels",
