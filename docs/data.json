@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-16T09:38:11.806Z",
+ "gemaakt": "2026-12-16T15:57:05.268Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 9,
-   "melding": "4 van 4 bronnen bereikbaar, 9 nieuwe artikelen gelezen",
-   "op": "2026-12-16T09:38:11.806Z"
+   "aantal": 7,
+   "melding": "4 van 4 bronnen bereikbaar, 7 nieuwe artikelen gelezen",
+   "op": "2026-12-16T15:57:05.268Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,101 @@
    "ok": true,
    "aantal": 26,
    "melding": "26 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-16T09:38:11.806Z"
+   "op": "2026-12-16T15:57:05.268Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 18,
-   "melding": "18 nieuwe uitzendingen doorzocht, bij 44 is er (nog) geen ondertitel",
-   "op": "2026-12-16T09:38:11.806Z"
+   "aantal": 29,
+   "melding": "29 nieuwe uitzendingen doorzocht, bij 37 is er (nog) geen ondertitel",
+   "op": "2026-12-16T15:57:05.268Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2823,
-   "melding": "2823 uitzendingen gelezen",
-   "op": "2026-12-16T09:38:11.806Z"
+   "aantal": 2822,
+   "melding": "2822 uitzendingen gelezen",
+   "op": "2026-12-16T15:57:05.268Z"
   }
  ],
  "telling": {
-  "beoordeeld": 3,
-  "nieuw": 3,
-  "moment": 1,
-  "dubbel": 2,
+  "beoordeeld": 2,
+  "nieuw": 2,
+  "moment": 0,
+  "dubbel": 0,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "rijnmond|rotterdam|martine van os volgt patienten en medewerkers maasstad ziekenhuis",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Maasstad Ziekenhuis",
+   "persoon": null,
+   "programma": null,
+   "zender": null,
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-16T15:57:05.268Z",
+   "bijgewerkt": "2026-12-16T15:57:05.268Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-16T15:57:05.268Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Martine van Os volgt patiënten en medewerkers Maasstad Ziekenhuis Martine van Os volgt patiënten en medewerkers Maasstad Ziekenhuis Televisie Martine van Os volgt patiënten en",
+     "citaat": "",
+     "bron": "TVgids.nl",
+     "soort": "nieuws",
+     "url": "https://www.tvgids.nl/nieuws/televisie/martine-van-os-volgt-patienten-en-medewerkers-maasstad-ziekenhuis",
+     "titel": "Martine van Os volgt patiënten en medewerkers Maasstad Ziekenhuis",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|sesamstraat 10 voor",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Ahoy",
+   "persoon": null,
+   "programma": "Sesamstraat 10 voor...",
+   "zender": "NPO 3",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-16T15:57:05.268Z",
+   "bijgewerkt": "2026-12-16T15:57:05.268Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-16T15:57:05.268Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "eet heb je... een piratenhoed! Dat is mijn krant! Ja, Bert, jouw krant, maar hergebruikt! Ahoy, maatje! Arrrr! Aahhh!! Ggg-gg-gg! O nee, Bert, het is meer van: Arrrrr! Zal ik er een voor jou maken?…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/sesamstraat-10-voor/seizoen-40/bert-ernie_709",
+     "titel": "Sesamstraat 10 voor...",
+     "uitzending": "2026-12-16T09:36:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "8:36"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-17T09:40:00.000Z",
+    "zender": "NPO 3",
+    "titel": "Sesamstraat: 10 voor ...",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "rijnmond|rotterdam|binnenstebuiten",
    "omroep": "rijnmond",
@@ -753,12 +820,7 @@
      "tijdcode": "9:59"
     }
    ],
-   "volgende": {
-    "start": "2026-12-16T14:40:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Art dept.",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -1030,7 +1092,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-16T20:30:00.000Z",
+    "start": "2026-12-16T20:35:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -1221,7 +1283,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-16T09:30:00.000Z",
+    "start": "2026-12-17T09:30:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
     "herhaling": false
@@ -1790,7 +1852,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-16T09:30:00.000Z",
+    "start": "2026-12-17T09:30:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
     "herhaling": false
@@ -1826,7 +1888,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-16T09:30:00.000Z",
+    "start": "2026-12-17T09:30:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
     "herhaling": false
@@ -2115,7 +2177,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-16T20:30:00.000Z",
+    "start": "2026-12-16T20:35:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -2151,7 +2213,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-16T20:30:00.000Z",
+    "start": "2026-12-16T20:35:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
