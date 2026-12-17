@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-17T01:56:09.190Z",
+ "gemaakt": "2026-12-17T11:39:13.842Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 2,
-   "melding": "4 van 4 bronnen bereikbaar, 2 nieuwe artikelen gelezen",
-   "op": "2026-12-17T01:56:09.190Z"
+   "aantal": 10,
+   "melding": "4 van 4 bronnen bereikbaar, 10 nieuwe artikelen gelezen",
+   "op": "2026-12-17T11:39:13.842Z"
   },
   {
    "id": "deelnemers",
@@ -55,15 +55,15 @@
    "ok": true,
    "aantal": 31,
    "melding": "31 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-17T01:56:09.190Z"
+   "op": "2026-12-17T11:39:13.842Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 29,
-   "melding": "29 nieuwe uitzendingen doorzocht, bij 34 is er (nog) geen ondertitel",
-   "op": "2026-12-17T01:56:09.190Z"
+   "aantal": 28,
+   "melding": "28 nieuwe uitzendingen doorzocht, bij 44 is er (nog) geen ondertitel",
+   "op": "2026-12-17T11:39:13.842Z"
   },
   {
    "id": "gids",
@@ -71,18 +71,80 @@
    "ok": true,
    "aantal": 2795,
    "melding": "2795 uitzendingen gelezen",
-   "op": "2026-12-17T01:56:09.190Z"
+   "op": "2026-12-17T11:39:13.842Z"
   }
  ],
  "telling": {
-  "beoordeeld": 14,
-  "nieuw": 19,
-  "moment": 2,
-  "dubbel": 2,
+  "beoordeeld": 6,
+  "nieuw": 2,
+  "moment": 0,
+  "dubbel": 5,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "rijnmond|rotterdam|verfilming jumbo rel glennis grace op komst geen slim project",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Ahoy",
+   "persoon": null,
+   "programma": null,
+   "zender": null,
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-17T11:39:13.842Z",
+   "bijgewerkt": "2026-12-17T11:39:13.842Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-17T11:39:13.842Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "leiding van haar emotionele optreden bij de Pianoman-concerten van Jeroen van der Boom in Ahoy. “Ik vroeg haar of ze ook nog verdere acteerambities heeft, omdat ze natuurlijk in Sleepers had…",
+     "citaat": "",
+     "bron": "Mediacourant",
+     "soort": "nieuws",
+     "url": "https://www.mediacourant.nl/2026/12/verfilming-jumbo-rel-glennis-grace-op-komst-geen-slim-project/",
+     "titel": "Verfilming Jumbo-rel Glennis Grace op komst? ‘Geen slim project’",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|fans weten het zeker in deze stad neemt ewout genemans zijn volgende bureau serie op",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": null,
+   "zender": null,
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-17T11:39:13.842Z",
+   "bijgewerkt": "2026-12-17T11:39:13.842Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-17T11:39:13.842Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "der liep de presentator al mee met de politie in onder meer Amsterdam, Eindhoven, Arnhem, Rotterdam, Maastricht en Groningen. Of de fans het met Breda bij het juiste eind hebben en wanneer het…",
+     "citaat": "",
+     "bron": "TVgids.nl",
+     "soort": "nieuws",
+     "url": "https://www.tvgids.nl/nieuws/amusement/fans-weten-het-zeker-in-deze-stad-neemt-ewout-genemans-zijn-volgende-bureau-serie-op",
+     "titel": "Fans weten het zeker: in deze stad neemt Ewout Genemans zijn volgende Bureau-serie op",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
   {
    "sleutel": "rijnmond|rotterdam|eva",
    "omroep": "rijnmond",
@@ -860,8 +922,8 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-17T09:40:00.000Z",
-    "zender": "NPO 3",
+    "start": "2026-12-18T09:30:00.000Z",
+    "zender": "NPO 2",
     "titel": "Sesamstraat: 10 voor ...",
     "herhaling": true
    },
@@ -1933,7 +1995,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-17T09:30:00.000Z",
+    "start": "2026-12-18T09:30:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
     "herhaling": false
@@ -2466,7 +2528,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-17T21:05:00.000Z",
+    "start": "2026-12-17T21:00:00.000Z",
     "zender": "NPO 3",
     "titel": "Boerderij Van Dorst",
     "herhaling": true
@@ -2502,7 +2564,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-17T09:30:00.000Z",
+    "start": "2026-12-18T09:30:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
     "herhaling": false
@@ -2538,7 +2600,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-17T09:30:00.000Z",
+    "start": "2026-12-18T09:30:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
     "herhaling": false
