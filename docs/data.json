@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-17T19:43:28.241Z",
+ "gemaakt": "2026-12-18T00:59:55.688Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 9,
-   "melding": "4 van 4 bronnen bereikbaar, 9 nieuwe artikelen gelezen",
-   "op": "2026-12-17T19:43:28.241Z"
+   "aantal": 0,
+   "melding": "4 van 4 bronnen bereikbaar, 0 nieuwe artikelen gelezen",
+   "op": "2026-12-18T00:59:55.688Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,212 @@
    "ok": true,
    "aantal": 31,
    "melding": "31 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-17T19:43:28.241Z"
+   "op": "2026-12-18T00:59:55.688Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 31,
-   "melding": "31 nieuwe uitzendingen doorzocht, bij 36 is er (nog) geen ondertitel",
-   "op": "2026-12-17T19:43:28.241Z"
+   "aantal": 10,
+   "melding": "10 nieuwe uitzendingen doorzocht, bij 36 is er (nog) geen ondertitel",
+   "op": "2026-12-18T00:59:55.688Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2795,
-   "melding": "2795 uitzendingen gelezen",
-   "op": "2026-12-17T19:43:28.241Z"
+   "aantal": 2713,
+   "melding": "2713 uitzendingen gelezen",
+   "op": "2026-12-18T00:59:55.688Z"
   }
  ],
  "telling": {
-  "beoordeeld": 11,
-  "nieuw": 5,
-  "moment": 4,
-  "dubbel": 5,
+  "beoordeeld": 4,
+  "nieuw": 3,
+  "moment": 1,
+  "dubbel": 0,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "west|den haag|de grote top 2000 quiz",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "De Grote Top 2000 quiz",
+   "zender": "NPO 3",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-13T00:40:02.060Z",
+   "bijgewerkt": "2026-12-18T00:59:55.688Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-13T00:40:02.060Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "werd ze bekogeld met eieren. Toen maakte ze de show af in haar rode bh. En het wapen van Den Haag. Hartstikke goed. Jullie zijn verbaasd hierover. We vonden het gewoon heel snel. En we kunnen weer…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/top-2000-quiz/seizoen-85_1/de-grote-top-2000-quiz_9",
+     "titel": "De Grote Top 2000 quiz",
+     "uitzending": "2026-12-11T23:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "23:44"
+    },
+    {
+     "gezien": "2026-12-13T19:54:24.000Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "treedt. Uit welke bekende band kennen we deze violiste? Zei je een Nederlandse band? Een Haagse band is het. DI-RECT? Nee, dat is niet goed. Son Mieux? Dat is hartstikke goed. Dit is Maud Akkermans.",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/top-2000-quiz/seizoen-85_1/de-grote-top-2000-quiz_10",
+     "titel": "De Grote Top 2000 quiz",
+     "uitzending": "2026-12-13T01:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "23:49"
+    },
+    {
+     "gezien": "2026-12-14T22:31:41.645Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "s hot they say *You see I'm burning up here* Voor 1 punt. In welke stad is Anouk geboren? Den Haag. Hartstikke goed. Voor twee punten. Met welke Nederlandse zanger nam Anouk het duet Hold Me op?…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/top-2000-quiz/seizoen-85_1/de-grote-top-2000-quiz_8",
+     "titel": "De Grote Top 2000 quiz",
+     "uitzending": "2026-12-14T18:25:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "7:21"
+    },
+    {
+     "gezien": "2026-12-18T00:59:55.688Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "en in totaal. Dus daar gaan we. *Raad dit lied *Raad dit lied *Dit eerste lied is van een Haagse band *De zanger is een hele leuke vent *Zijn voornaam is Camiel *Zijn stem die is subtiel *En hij…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/top-2000-quiz/seizoen-85_1/de-grote-top-2000-quiz_13",
+     "titel": "De Grote Top 2000 quiz",
+     "uitzending": "2026-12-17T20:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "12:47"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-18T20:45:00.000Z",
+    "zender": "NPO 1",
+    "titel": "De grote Top 2000 quiz",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|adieu volgende kaart",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Adieu! Volgende kaart",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-18T00:59:55.688Z",
+   "bijgewerkt": "2026-12-18T00:59:55.688Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-18T00:59:55.688Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "end... was bij een van die try-outs. Want mijn ouders zijn toen komen kijken in Pepijn in Den Haag. En we moesten een half uur optreden bij zo'n try-out. En er waren vijf dingen waarvan ik wilde dat…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/adieu_1/seizoen-15/adieu-volgende-kaart_9",
+     "titel": "Adieu! Volgende kaart",
+     "uitzending": "2026-12-17T21:45:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "16:25"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|de nachtzoen",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Erasmus MC",
+   "persoon": null,
+   "programma": "De Nachtzoen",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-18T00:59:55.688Z",
+   "bijgewerkt": "2026-12-18T00:59:55.688Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-18T00:59:55.688Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "mijn zoons teruggeven aan God. Want dit gaat hij nooit overleven. En toen ben ik naar het Erasmus MC gebracht. En toen ik daar aankwam, stonden verschillende teams klaar om mij te gaan opereren. Een…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/de-nachtzoen/seizoen-17/de-nachtzoen_393",
+     "titel": "De Nachtzoen",
+     "uitzending": "2026-12-17T23:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "1:18"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-18T23:50:00.000Z",
+    "zender": "NPO 2",
+    "titel": "De nachtzoen",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|oh oh kerst",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Oh oh Kerst",
+   "zender": "SBS6",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-18T00:59:55.688Z",
+   "bijgewerkt": "2026-12-18T00:59:55.688Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-18T00:59:55.688Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Oh oh Kerst. Een aantal bekende gezichten uit 'Oh Oh Den Haag' slaat samen met de familie Hansler de handen ineen om twintig...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Oh oh Kerst",
+     "uitzending": "2026-12-25T16:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-24T19:30:00.000Z",
+    "zender": "SBS6",
+    "titel": "Oh oh Kerst",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "rijnmond|rotterdam|tijd voor max",
    "omroep": "rijnmond",
@@ -409,7 +587,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-17T21:04:00.000Z",
+    "start": "2026-12-18T20:58:00.000Z",
     "zender": "RTL 4",
     "titel": "Renze",
     "herhaling": false
@@ -901,12 +1079,7 @@
      "tijdcode": "1:04"
     }
    ],
-   "volgende": {
-    "start": "2026-12-17T18:50:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Met het mes op tafel",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -937,12 +1110,7 @@
      "tijdcode": "1:04"
     }
    ],
-   "volgende": {
-    "start": "2026-12-17T18:50:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Met het mes op tafel",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -973,12 +1141,7 @@
      "tijdcode": "1:04"
     }
    ],
-   "volgende": {
-    "start": "2026-12-17T18:50:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Met het mes op tafel",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -1009,12 +1172,7 @@
      "tijdcode": "1:04"
     }
    ],
-   "volgende": {
-    "start": "2026-12-17T18:50:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Met het mes op tafel",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -1998,68 +2156,6 @@
    "status": "genoemd"
   },
   {
-   "sleutel": "west|den haag|de grote top 2000 quiz",
-   "omroep": "west",
-   "gemeente": "Den Haag",
-   "plaats": "Den Haag",
-   "persoon": null,
-   "programma": "De Grote Top 2000 quiz",
-   "zender": "NPO 3",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-13T00:40:02.060Z",
-   "bijgewerkt": "2026-12-14T22:31:41.645Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-13T00:40:02.060Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "werd ze bekogeld met eieren. Toen maakte ze de show af in haar rode bh. En het wapen van Den Haag. Hartstikke goed. Jullie zijn verbaasd hierover. We vonden het gewoon heel snel. En we kunnen weer…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/top-2000-quiz/seizoen-85_1/de-grote-top-2000-quiz_9",
-     "titel": "De Grote Top 2000 quiz",
-     "uitzending": "2026-12-11T23:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "23:44"
-    },
-    {
-     "gezien": "2026-12-13T19:54:24.000Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "treedt. Uit welke bekende band kennen we deze violiste? Zei je een Nederlandse band? Een Haagse band is het. DI-RECT? Nee, dat is niet goed. Son Mieux? Dat is hartstikke goed. Dit is Maud Akkermans.",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/top-2000-quiz/seizoen-85_1/de-grote-top-2000-quiz_10",
-     "titel": "De Grote Top 2000 quiz",
-     "uitzending": "2026-12-13T01:00:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "23:49"
-    },
-    {
-     "gezien": "2026-12-14T22:31:41.645Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "s hot they say *You see I'm burning up here* Voor 1 punt. In welke stad is Anouk geboren? Den Haag. Hartstikke goed. Voor twee punten. Met welke Nederlandse zanger nam Anouk het duet Hold Me op?…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/top-2000-quiz/seizoen-85_1/de-grote-top-2000-quiz_8",
-     "titel": "De Grote Top 2000 quiz",
-     "uitzending": "2026-12-14T18:25:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "7:21"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-17T20:30:00.000Z",
-    "zender": "NPO 1",
-    "titel": "De grote Top 2000 quiz",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
    "sleutel": "rijnmond|nissewaard|binnenstebuiten",
    "omroep": "rijnmond",
    "gemeente": "Nissewaard",
@@ -2668,7 +2764,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-17T21:04:00.000Z",
+    "start": "2026-12-18T20:58:00.000Z",
     "zender": "RTL 4",
     "titel": "Renze",
     "herhaling": false
@@ -2740,10 +2836,10 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-17T21:00:00.000Z",
+    "start": "2026-12-24T19:05:00.000Z",
     "zender": "NPO 3",
-    "titel": "Boerderij Van Dorst",
-    "herhaling": true
+    "titel": "Boerderij Van Dorst kerstspecial",
+    "herhaling": false
    },
    "status": "genoemd"
   },
@@ -3101,7 +3197,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-17T20:30:00.000Z",
+    "start": "2026-12-18T20:45:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -3137,7 +3233,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-17T20:30:00.000Z",
+    "start": "2026-12-18T20:45:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
