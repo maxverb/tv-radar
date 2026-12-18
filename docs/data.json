@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-18T11:16:05.641Z",
+ "gemaakt": "2026-12-18T19:44:44.693Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 8,
-   "melding": "4 van 4 bronnen bereikbaar, 8 nieuwe artikelen gelezen",
-   "op": "2026-12-18T11:16:05.641Z"
+   "aantal": 7,
+   "melding": "4 van 4 bronnen bereikbaar, 7 nieuwe artikelen gelezen",
+   "op": "2026-12-18T19:44:44.693Z"
   },
   {
    "id": "deelnemers",
@@ -55,15 +55,15 @@
    "ok": true,
    "aantal": 30,
    "melding": "30 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-18T11:16:05.641Z"
+   "op": "2026-12-18T19:44:44.693Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 24,
-   "melding": "24 nieuwe uitzendingen doorzocht, bij 47 is er (nog) geen ondertitel",
-   "op": "2026-12-18T11:16:05.641Z"
+   "aantal": 31,
+   "melding": "31 nieuwe uitzendingen doorzocht, bij 33 is er (nog) geen ondertitel",
+   "op": "2026-12-18T19:44:44.693Z"
   },
   {
    "id": "gids",
@@ -71,18 +71,263 @@
    "ok": true,
    "aantal": 2713,
    "melding": "2713 uitzendingen gelezen",
-   "op": "2026-12-18T11:16:05.641Z"
+   "op": "2026-12-18T19:44:44.693Z"
   }
  ],
  "telling": {
-  "beoordeeld": 2,
-  "nieuw": 0,
+  "beoordeeld": 7,
+  "nieuw": 5,
   "moment": 1,
-  "dubbel": 2,
+  "dubbel": 3,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "rijnmond|rotterdam|het klokhuis",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Ahoy",
+   "persoon": null,
+   "programma": "Het Klokhuis",
+   "zender": "NPO 3",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-16T01:07:52.952Z",
+   "bijgewerkt": "2026-12-18T19:44:44.693Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-16T01:07:52.952Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "nlijk best wel geniaal. Een container kippenvoer. Dat is spotgoedkoop per kilo. Verkocht. Ahoy, landrot. Ja, ik heb een container kippenvoer gekocht. Ja, dat is die. Oh, maar hoe krijg ik die van…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/het-klokhuis/seizoen-12/vrachtzeilschepen",
+     "titel": "Het Klokhuis",
+     "uitzending": "2026-12-15T17:45:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "4:00"
+    },
+    {
+     "gezien": "2026-12-17T01:56:09.190Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "n ze. 'Dingin.' 'Dingin' betekent koud. Op 21 maart 1951... komt hier aan de Lloydkade in Rotterdam het eerste schip aan. Ze moesten alles achterlaten. Ja. Je laat je familie achter, je spullen. Dat…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/het-klokhuis/seizoen-12/molukse-wijk",
+     "titel": "Het Klokhuis",
+     "uitzending": "2026-12-16T17:45:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "8:44"
+    },
+    {
+     "gezien": "2026-12-17T19:43:28.241Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "r first things first: wat voor een vis is de steur eigenlijk? Je kunt hem hier vinden, in Blijdorp. Kijk, hier heb je er een. Wauw. Daar heb je hem. Je ziet hoe hij met die snorharen voelt op de…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/het-klokhuis/seizoen-12/de-steur",
+     "titel": "Het Klokhuis",
+     "uitzending": "2026-12-17T17:45:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "0:31"
+    },
+    {
+     "gezien": "2026-12-18T19:44:44.693Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": ". met het brandwonden-voorkomingsteam. Dag. (ze joelen) Dit is het Maasstad ziekenhuis in Rotterdam. Hier zit een van de drie brandwondencentra van ons land. Dus als je ernstige brandwonden hebt,…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/het-klokhuis/seizoen-12/brandwonden_6",
+     "titel": "Het Klokhuis",
+     "uitzending": "2026-12-18T17:45:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "6:04"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-21T17:45:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Het klokhuis",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|wassenaar|https www ziggo nl entertainment series de moeite waard deelnemers",
+   "omroep": "west",
+   "gemeente": "Wassenaar",
+   "plaats": "Wassenaar",
+   "persoon": null,
+   "programma": null,
+   "zender": "RTL 4",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-18T19:44:44.693Z",
+   "bijgewerkt": "2026-12-18T19:44:44.693Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-18T19:44:44.693Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "entje aan de slag, maar is dan ook wel een ervaren huizenflipper. Maar dit enorme pand in Wassenaar, dat bekendstaat als het lelijke eendje van de straat, blijkt ook voor hem een flinke uitdaging te…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/de-moeite-waard/deelnemers",
+     "titel": "https://www.ziggo.nl/entertainment/series/de-moeite-waard/deelnemers",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|leiden|tv monument",
+   "omroep": "west",
+   "gemeente": "Leiden",
+   "plaats": "Leiden",
+   "persoon": null,
+   "programma": "TV Monument",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-18T19:44:44.693Z",
+   "bijgewerkt": "2026-12-18T19:44:44.693Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-18T19:44:44.693Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ijzonder dat jullie samen de Vierdaagse lopen, jongens. Ja, het mocht van Radboud, of van Leiden, dus... Geniet van dit moment, hè? Dank je. En ik hoop beterschap. Ja, bedankt. Geniet van dit…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/tv-monument/seizoen-18/harm-edens_5",
+     "titel": "TV Monument",
+     "uitzending": "2026-12-18T11:10:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "25:52"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-19T09:30:00.000Z",
+    "zender": "NPO 1",
+    "titel": "TV monument",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|tv monument",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Haagse",
+   "persoon": null,
+   "programma": "TV Monument",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-18T19:44:44.693Z",
+   "bijgewerkt": "2026-12-18T19:44:44.693Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-18T19:44:44.693Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "jken. 'Een van je grootste succes.' Je houdt er niet van om zo te praten. Opeens kwam dat Haagse weer een beetje omhoog. Nee, dat is toch bijzonder leuk? Binnenkort 30 jaar, hè? Daarom. Wat een…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/tv-monument/seizoen-18/harm-edens_5",
+     "titel": "TV Monument",
+     "uitzending": "2026-12-18T11:10:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "25:52"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-19T09:30:00.000Z",
+    "zender": "NPO 1",
+    "titel": "TV monument",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|delft|fryslan dok",
+   "omroep": "west",
+   "gemeente": "Delft",
+   "plaats": "Delft",
+   "persoon": null,
+   "programma": "Fryslân DOK",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-18T19:44:44.693Z",
+   "bijgewerkt": "2026-12-18T19:44:44.693Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-18T19:44:44.693Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "t het leven saai. Ha, het ruikt lekker. Ik was elf toen de oorlog uitbrak. Wij woonden in Delft. Mijn ouders en mijn twee jaar jongere broer Jaap. In een groot bovenhuis... aan de Havenstraat nummer…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/fryslan-dok/seizoen-17/dolf-verroen-het-kind-de-schrijver_1",
+     "titel": "Fryslân DOK",
+     "uitzending": "2026-12-18T13:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "6:14"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-20T07:15:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Fryslân dok",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|welkom bij 75 jaar jeugd tv",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Welkom bij 75 jaar Jeugd TV",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-18T19:44:44.693Z",
+   "bijgewerkt": "2026-12-18T19:44:44.693Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-18T19:44:44.693Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "oep. Mijn vader ook! We zouden toch kinderen uit heel Nederland krijgen?! Uit Twente, uit Den Haag, uit Rrrotterdam! Wij dus niet. Dat bleek onwijs lastig... qua ahrbeidsinspectie en reiskosten en…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/video/welkom-bij-jeugd-tv",
+     "titel": "Welkom bij 75 jaar Jeugd TV",
+     "uitzending": "2026-12-18T18:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:51"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
   {
    "sleutel": "west|den haag|max geheugentrainer",
    "omroep": "west",
@@ -352,72 +597,10 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-18T15:45:00.000Z",
+    "start": "2026-12-19T06:40:00.000Z",
     "zender": "NPO 1",
     "titel": "Tijd voor MAX",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "rijnmond|rotterdam|het klokhuis",
-   "omroep": "rijnmond",
-   "gemeente": "Rotterdam",
-   "plaats": "Ahoy",
-   "persoon": null,
-   "programma": "Het Klokhuis",
-   "zender": "NPO 3",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-16T01:07:52.952Z",
-   "bijgewerkt": "2026-12-17T19:43:28.241Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-16T01:07:52.952Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "nlijk best wel geniaal. Een container kippenvoer. Dat is spotgoedkoop per kilo. Verkocht. Ahoy, landrot. Ja, ik heb een container kippenvoer gekocht. Ja, dat is die. Oh, maar hoe krijg ik die van…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/het-klokhuis/seizoen-12/vrachtzeilschepen",
-     "titel": "Het Klokhuis",
-     "uitzending": "2026-12-15T17:45:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "4:00"
-    },
-    {
-     "gezien": "2026-12-17T01:56:09.190Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "n ze. 'Dingin.' 'Dingin' betekent koud. Op 21 maart 1951... komt hier aan de Lloydkade in Rotterdam het eerste schip aan. Ze moesten alles achterlaten. Ja. Je laat je familie achter, je spullen. Dat…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/het-klokhuis/seizoen-12/molukse-wijk",
-     "titel": "Het Klokhuis",
-     "uitzending": "2026-12-16T17:45:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "8:44"
-    },
-    {
-     "gezien": "2026-12-17T19:43:28.241Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "r first things first: wat voor een vis is de steur eigenlijk? Je kunt hem hier vinden, in Blijdorp. Kijk, hier heb je er een. Wauw. Daar heb je hem. Je ziet hoe hij met die snorharen voelt op de…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/het-klokhuis/seizoen-12/de-steur",
-     "titel": "Het Klokhuis",
-     "uitzending": "2026-12-17T17:45:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "0:31"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-18T17:45:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Het klokhuis",
-    "herhaling": false
+    "herhaling": true
    },
    "status": "genoemd"
   },
@@ -463,7 +646,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-18T14:20:00.000Z",
+    "start": "2026-12-22T14:20:00.000Z",
     "zender": "NPO 1",
     "titel": "Noord-Zuid-Oost-West",
     "herhaling": false
@@ -1026,7 +1209,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-18T11:10:00.000Z",
+    "start": "2026-12-19T09:30:00.000Z",
     "zender": "NPO 1",
     "titel": "TV monument",
     "herhaling": false
@@ -1627,10 +1810,10 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-18T15:45:00.000Z",
+    "start": "2026-12-19T06:40:00.000Z",
     "zender": "NPO 1",
     "titel": "Tijd voor MAX",
-    "herhaling": false
+    "herhaling": true
    },
    "status": "genoemd"
   },
@@ -1805,7 +1988,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-18T14:20:00.000Z",
+    "start": "2026-12-22T14:20:00.000Z",
     "zender": "NPO 1",
     "titel": "Noord-Zuid-Oost-West",
     "herhaling": false
@@ -1841,7 +2024,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-18T14:20:00.000Z",
+    "start": "2026-12-22T14:20:00.000Z",
     "zender": "NPO 1",
     "titel": "Noord-Zuid-Oost-West",
     "herhaling": false
@@ -2161,7 +2344,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-18T17:30:00.000Z",
+    "start": "2026-12-21T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": false
@@ -2993,7 +3176,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-18T17:30:00.000Z",
+    "start": "2026-12-21T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": false
@@ -4682,7 +4865,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-19T13:35:00.000Z",
+    "start": "2026-12-19T13:31:00.000Z",
     "zender": "NPO 1",
     "titel": "Het Kerst Muziekgala 2026",
     "herhaling": true
@@ -4718,7 +4901,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-19T13:35:00.000Z",
+    "start": "2026-12-19T13:31:00.000Z",
     "zender": "NPO 1",
     "titel": "Het Kerst Muziekgala 2026",
     "herhaling": true
@@ -4754,7 +4937,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-19T13:35:00.000Z",
+    "start": "2026-12-19T13:31:00.000Z",
     "zender": "NPO 1",
     "titel": "Het Kerst Muziekgala 2026",
     "herhaling": true
@@ -5649,7 +5832,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-18T17:30:00.000Z",
+    "start": "2026-12-21T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": false
@@ -5685,7 +5868,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-18T17:45:00.000Z",
+    "start": "2026-12-21T17:45:00.000Z",
     "zender": "NPO 2",
     "titel": "Het klokhuis",
     "herhaling": false
