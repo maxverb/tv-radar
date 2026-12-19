@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-18T19:44:44.693Z",
+ "gemaakt": "2026-12-19T00:54:26.576Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 7,
-   "melding": "4 van 4 bronnen bereikbaar, 7 nieuwe artikelen gelezen",
-   "op": "2026-12-18T19:44:44.693Z"
+   "aantal": 0,
+   "melding": "4 van 4 bronnen bereikbaar, 0 nieuwe artikelen gelezen",
+   "op": "2026-12-19T00:54:26.576Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,338 @@
    "ok": true,
    "aantal": 30,
    "melding": "30 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-18T19:44:44.693Z"
+   "op": "2026-12-19T00:54:26.576Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 31,
-   "melding": "31 nieuwe uitzendingen doorzocht, bij 33 is er (nog) geen ondertitel",
-   "op": "2026-12-18T19:44:44.693Z"
+   "aantal": 7,
+   "melding": "7 nieuwe uitzendingen doorzocht, bij 33 is er (nog) geen ondertitel",
+   "op": "2026-12-19T00:54:26.576Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2713,
-   "melding": "2713 uitzendingen gelezen",
-   "op": "2026-12-18T19:44:44.693Z"
+   "aantal": 2611,
+   "melding": "2611 uitzendingen gelezen",
+   "op": "2026-12-19T00:54:26.576Z"
   }
  ],
  "telling": {
-  "beoordeeld": 7,
-  "nieuw": 5,
+  "beoordeeld": 4,
+  "nieuw": 7,
   "moment": 1,
-  "dubbel": 3,
+  "dubbel": 0,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "west|leiden|binnenstebuiten",
+   "omroep": "west",
+   "gemeente": "Leiden",
+   "plaats": "Leiden",
+   "persoon": null,
+   "programma": "BinnensteBuiten",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-14T22:31:41.645Z",
+   "bijgewerkt": "2026-12-19T00:54:26.576Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-14T22:31:41.645Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "e is er al! De feestdagen komen eraan. Duurzame lifestyle-expert Marieke Eyskoot zoekt in Leiden een geschikte outfit. Goeiemorgen. Hee Dieuwertje. Hee Lot. Hallo. Wat een mooie winkel is dit. Ja,…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/binnenstebuiten/seizoen-12/binnenstebuiten_3746",
+     "titel": "BinnensteBuiten",
+     "uitzending": "2026-12-14T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:09"
+    },
+    {
+     "gezien": "2026-12-16T01:07:52.952Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "t ruikt al heerlijk. Tot welke bijzondere smaken dit allemaal leidt, dat zie je zo. In de Leidse Hortus groeit een bijzondere plant... die onlosmakelijk is verbonden met kerst. Rogier van Vugt…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/binnenstebuiten/seizoen-12/binnenstebuiten_3747",
+     "titel": "BinnensteBuiten",
+     "uitzending": "2026-12-15T18:10:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "0:44"
+    },
+    {
+     "gezien": "2026-12-19T00:54:26.576Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "en bizarre weetjes... over hoe alles groeit en bloeit, als Rogier. Hallo en welkom in de Leidse Hortus. Vanaf zijn favoriete hortus raakt Rogier niet uitgepraat. Er is iets heel bijzonders gaande in…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/binnenstebuiten/seizoen-12/binnenstebuiten_3751",
+     "titel": "BinnensteBuiten",
+     "uitzending": "2026-12-18T19:25:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "25:08"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|delft|ongekend grappig 60 jaar cameretten",
+   "omroep": "west",
+   "gemeente": "Delft",
+   "plaats": "Delft",
+   "persoon": null,
+   "programma": "Ongekend grappig: 60 jaar Cameretten",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-19T00:54:26.576Z",
+   "bijgewerkt": "2026-12-19T00:54:26.576Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-19T00:54:26.576Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "f jouw haar... mijn haar anders nooit leuk zit. De kuthoer. (gelach) Ik met de trein naar Delft. En dan deed je de voorrondes. Ja, het is natuurlijk te leuk voor een meisje van 21... überhaupt om…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/ongekend-grappig-60-jaar-cameretten/seizoen-1/ongekend-grappig-60-jaar-cameretten",
+     "titel": "Ongekend grappig: 60 jaar Cameretten",
+     "uitzending": "2026-12-18T19:40:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:01"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-19T23:00:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Ongekend grappig: 60 jaar Cameretten",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|leiden|ongekend grappig 60 jaar cameretten",
+   "omroep": "west",
+   "gemeente": "Leiden",
+   "plaats": "Leidse",
+   "persoon": null,
+   "programma": "Ongekend grappig: 60 jaar Cameretten",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-19T00:54:26.576Z",
+   "bijgewerkt": "2026-12-19T00:54:26.576Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-19T00:54:26.576Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "e Vliegende Panters, die zaten bij ons op school. Bij haar in de klas. Die hadden net het Leidse Cabaret of het Amsterdamse... Amsterdams. Hadden ze net gewonnen. Dus zij zei: Wij zijn ook met z'n…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/ongekend-grappig-60-jaar-cameretten/seizoen-1/ongekend-grappig-60-jaar-cameretten",
+     "titel": "Ongekend grappig: 60 jaar Cameretten",
+     "uitzending": "2026-12-18T19:40:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:01"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-19T23:00:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Ongekend grappig: 60 jaar Cameretten",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|ongekend grappig 60 jaar cameretten",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Ongekend grappig: 60 jaar Cameretten",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-19T00:54:26.576Z",
+   "bijgewerkt": "2026-12-19T00:54:26.576Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-19T00:54:26.576Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "n: Is het nou een Turk? (gelach) En toen gingen we met die finalisten in Pepijn spelen in Den Haag. En toen dacht ik: Als ik zo nerveus blijf de hele dag... en zo totaal in een soort obsessie.. met…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/ongekend-grappig-60-jaar-cameretten/seizoen-1/ongekend-grappig-60-jaar-cameretten",
+     "titel": "Ongekend grappig: 60 jaar Cameretten",
+     "uitzending": "2026-12-18T19:40:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:01"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-19T23:00:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Ongekend grappig: 60 jaar Cameretten",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|ongekend grappig 60 jaar cameretten",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Ongekend grappig: 60 jaar Cameretten",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-19T00:54:26.576Z",
+   "bijgewerkt": "2026-12-19T00:54:26.576Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-19T00:54:26.576Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "e jaar daarvoor in een soort experimenteel toneelstuk gezien. In de bibliotheektheater in Rotterdam. Waarin ik een hele grote vrouw moest verkrachten op een parkbankje. Met hele vulgaire teksten.…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/ongekend-grappig-60-jaar-cameretten/seizoen-1/ongekend-grappig-60-jaar-cameretten",
+     "titel": "Ongekend grappig: 60 jaar Cameretten",
+     "uitzending": "2026-12-18T19:40:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:01"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-19T23:00:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Ongekend grappig: 60 jaar Cameretten",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|westland|ongekend grappig 60 jaar cameretten",
+   "omroep": "west",
+   "gemeente": "Westland",
+   "plaats": "Naaldwijk",
+   "persoon": null,
+   "programma": "Ongekend grappig: 60 jaar Cameretten",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-19T00:54:26.576Z",
+   "bijgewerkt": "2026-12-19T00:54:26.576Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-19T00:54:26.576Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": ", maar dan weet je ook eens hoe dat voelt. Dan weet ik ook nog goed, een klein zaaltje in Naaldwijk. Toen zat ik in de kleedkamer... met een of andere idioot in een judopak met een hoofdband om...…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/ongekend-grappig-60-jaar-cameretten/seizoen-1/ongekend-grappig-60-jaar-cameretten",
+     "titel": "Ongekend grappig: 60 jaar Cameretten",
+     "uitzending": "2026-12-18T19:40:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:01"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-19T23:00:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Ongekend grappig: 60 jaar Cameretten",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|wassenaar|stand van nederland aangehaakt",
+   "omroep": "west",
+   "gemeente": "Wassenaar",
+   "plaats": "Wassenaar",
+   "persoon": null,
+   "programma": "Stand van Nederland: Aangehaakt",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-19T00:54:26.576Z",
+   "bijgewerkt": "2026-12-19T00:54:26.576Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-19T00:54:26.576Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "isinstellingen... hier natuurlijk dat Mediapark, en waar een station zit. Maar ga je naar Wassenaar of naar Blaricum... dan is het toch nog wel echt heel traditioneel, heel rechts VVD. Wat meer de…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/stand-van-nederland-aangehaakt/seizoen-4/stand-van-nederland-aangehaakt_15",
+     "titel": "Stand van Nederland: Aangehaakt",
+     "uitzending": "2026-12-18T21:35:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "7:12"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|golden earring one last night",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Ahoy",
+   "persoon": null,
+   "programma": "Golden Earring - One Last Night",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-19T00:54:26.576Z",
+   "bijgewerkt": "2026-12-19T00:54:26.576Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-19T00:54:26.576Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "rengen ze al hun grote klassiekers en unieke samenwerkingen ten gehore in een uitverkocht Ahoy.",
+     "citaat": "",
+     "bron": "NPO-gids NPO 1",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Golden Earring - One Last Night",
+     "uitzending": "2026-12-26T21:25:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-26T21:25:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Golden Earring - One last night",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "rijnmond|rotterdam|het klokhuis",
    "omroep": "rijnmond",
@@ -445,7 +749,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-18T20:45:00.000Z",
+    "start": "2026-12-21T20:35:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -512,7 +816,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-18T23:50:00.000Z",
+    "start": "2026-12-19T23:10:00.000Z",
     "zender": "NPO 2",
     "titel": "De nachtzoen",
     "herhaling": true
@@ -819,7 +1123,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-18T20:58:00.000Z",
+    "start": "2026-12-21T21:00:00.000Z",
     "zender": "RTL 4",
     "titel": "Renze",
     "herhaling": false
@@ -1275,12 +1579,7 @@
      "tijdcode": "15:41"
     }
    ],
-   "volgende": {
-    "start": "2026-12-18T19:25:00.000Z",
-    "zender": "NPO 2",
-    "titel": "BinnensteBuiten",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -1608,12 +1907,7 @@
      "tijdcode": "1:12"
     }
    ],
-   "volgende": {
-    "start": "2026-12-18T19:25:00.000Z",
-    "zender": "NPO 2",
-    "titel": "BinnensteBuiten",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -1675,12 +1969,7 @@
      "tijdcode": "1:12"
     }
    ],
-   "volgende": {
-    "start": "2026-12-18T19:25:00.000Z",
-    "zender": "NPO 2",
-    "titel": "BinnensteBuiten",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -1711,12 +2000,7 @@
      "tijdcode": "1:12"
     }
    ],
-   "volgende": {
-    "start": "2026-12-18T19:25:00.000Z",
-    "zender": "NPO 2",
-    "titel": "BinnensteBuiten",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -1859,55 +2143,6 @@
     }
    ],
    "volgende": null,
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "west|leiden|binnenstebuiten",
-   "omroep": "west",
-   "gemeente": "Leiden",
-   "plaats": "Leiden",
-   "persoon": null,
-   "programma": "BinnensteBuiten",
-   "zender": "NPO 2",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-14T22:31:41.645Z",
-   "bijgewerkt": "2026-12-16T01:07:52.952Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-14T22:31:41.645Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "e is er al! De feestdagen komen eraan. Duurzame lifestyle-expert Marieke Eyskoot zoekt in Leiden een geschikte outfit. Goeiemorgen. Hee Dieuwertje. Hee Lot. Hallo. Wat een mooie winkel is dit. Ja,…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/binnenstebuiten/seizoen-12/binnenstebuiten_3746",
-     "titel": "BinnensteBuiten",
-     "uitzending": "2026-12-14T18:05:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "9:09"
-    },
-    {
-     "gezien": "2026-12-16T01:07:52.952Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "t ruikt al heerlijk. Tot welke bijzondere smaken dit allemaal leidt, dat zie je zo. In de Leidse Hortus groeit een bijzondere plant... die onlosmakelijk is verbonden met kerst. Rogier van Vugt…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/binnenstebuiten/seizoen-12/binnenstebuiten_3747",
-     "titel": "BinnensteBuiten",
-     "uitzending": "2026-12-15T18:10:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "0:44"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-18T19:25:00.000Z",
-    "zender": "NPO 2",
-    "titel": "BinnensteBuiten",
-    "herhaling": false
-   },
    "status": "genoemd"
   },
   {
@@ -2441,12 +2676,7 @@
      "tijdcode": "9:09"
     }
    ],
-   "volgende": {
-    "start": "2026-12-18T19:25:00.000Z",
-    "zender": "NPO 2",
-    "titel": "BinnensteBuiten",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -2996,7 +3226,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-18T20:58:00.000Z",
+    "start": "2026-12-21T21:00:00.000Z",
     "zender": "RTL 4",
     "titel": "Renze",
     "herhaling": false
@@ -3139,12 +3369,7 @@
      "tijdcode": "14:57"
     }
    ],
-   "volgende": {
-    "start": "2026-12-18T19:25:00.000Z",
-    "zender": "NPO 2",
-    "titel": "BinnensteBuiten",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -3393,7 +3618,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-18T20:45:00.000Z",
+    "start": "2026-12-21T20:35:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -3429,7 +3654,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-18T20:45:00.000Z",
+    "start": "2026-12-21T20:35:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -5602,12 +5827,7 @@
      "tijdcode": null
     }
    ],
-   "volgende": {
-    "start": "2026-12-18T19:25:00.000Z",
-    "zender": "NPO 2",
-    "titel": "BinnensteBuiten",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -5795,12 +6015,7 @@
      "tijdcode": null
     }
    ],
-   "volgende": {
-    "start": "2026-12-18T19:25:00.000Z",
-    "zender": "NPO 2",
-    "titel": "BinnensteBuiten",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
