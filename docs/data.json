@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-19T10:44:43.935Z",
+ "gemaakt": "2026-12-19T19:06:30.818Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 7,
-   "melding": "4 van 4 bronnen bereikbaar, 7 nieuwe artikelen gelezen",
-   "op": "2026-12-19T10:44:43.935Z"
+   "aantal": 3,
+   "melding": "4 van 4 bronnen bereikbaar, 3 nieuwe artikelen gelezen",
+   "op": "2026-12-19T19:06:30.818Z"
   },
   {
    "id": "deelnemers",
@@ -55,15 +55,15 @@
    "ok": true,
    "aantal": 30,
    "melding": "30 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-19T10:44:43.935Z"
+   "op": "2026-12-19T19:06:30.818Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 13,
-   "melding": "13 nieuwe uitzendingen doorzocht, bij 44 is er (nog) geen ondertitel",
-   "op": "2026-12-19T10:44:43.935Z"
+   "aantal": 24,
+   "melding": "24 nieuwe uitzendingen doorzocht, bij 27 is er (nog) geen ondertitel",
+   "op": "2026-12-19T19:06:30.818Z"
   },
   {
    "id": "gids",
@@ -71,18 +71,152 @@
    "ok": true,
    "aantal": 2611,
    "melding": "2611 uitzendingen gelezen",
-   "op": "2026-12-19T10:44:43.935Z"
+   "op": "2026-12-19T19:06:30.818Z"
   }
  ],
  "telling": {
-  "beoordeeld": 2,
-  "nieuw": 1,
+  "beoordeeld": 5,
+  "nieuw": 4,
   "moment": 0,
-  "dubbel": 2,
+  "dubbel": 1,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "rijnmond|rotterdam|martine van os vermoedt verjonging bij max wilde zelf aanblijven",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Maasstad Ziekenhuis",
+   "persoon": null,
+   "programma": null,
+   "zender": null,
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-19T19:06:30.818Z",
+   "bijgewerkt": "2026-12-19T19:06:30.818Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-19T19:06:30.818Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "rtine overigens nog lang niet. Ze gaat voor Omroep MAX een nieuw programma maken over het Maasstad Ziekenhuis. “Ik heb zin om weer aan de wieg te staan van iets nieuws.” Hoe lang denkt ze nog actief…",
+     "citaat": "",
+     "bron": "Mediacourant",
+     "soort": "nieuws",
+     "url": "https://www.mediacourant.nl/2026/12/martine-van-os-vermoedt-verjonging-bij-max-wilde-zelf-aanblijven/",
+     "titel": "Martine van Os vermoedt verjonging bij MAX, wilde zelf aanblijven",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|3fm serious request update",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "3FM Serious Request Update",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-19T19:06:30.818Z",
+   "bijgewerkt": "2026-12-19T19:06:30.818Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-19T19:06:30.818Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "et om je vrouw en kind achter te moeten laten? Super lastig. In het brandwondencentrum in Rotterdam... moet je door twee glazen puien. En dan staat zij daar achter te zwaaien en dan moet je nog naar…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/3fm-serious-request_1/seizoen-4/3fm-serious-request-update_139",
+     "titel": "3FM Serious Request Update",
+     "uitzending": "2026-12-19T14:25:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "11:31"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-19T18:48:00.000Z",
+    "zender": "NPO 1",
+    "titel": "3FM Serious Request update",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|zappsport",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Zappsport",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-19T19:06:30.818Z",
+   "bijgewerkt": "2026-12-19T19:06:30.818Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-19T19:06:30.818Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "te stewardess van Nederland. Ze werd dit jaar Nederlands kampioen tijdens de marathon van Rotterdam. En ze won de marathon van Vancouver. Ik had nooit verwacht dat zoiets erin zou zitten. Ik zeg…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/zappsport_1/seizoen-1/zappsport_1373",
+     "titel": "Zappsport",
+     "uitzending": "2026-12-19T17:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "0:32"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-26T17:10:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Zappsport",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|zapp recordbrekers",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Haagse",
+   "persoon": null,
+   "programma": "Zapp Recordbrekers",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-19T19:06:30.818Z",
+   "bijgewerkt": "2026-12-19T19:06:30.818Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-19T19:06:30.818Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "is tien jaar, en verdedigt al zeven jaar met hand en tand... de kleuren van haar HRC, de Haagse Rugby Club. Maar nu is hij hier om het extreem zware record Tackle Attack te verbreken. Vorig jaar…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/zapp-recordbrekers/seizoen-4/zapp-recordbrekers_28",
+     "titel": "Zapp Recordbrekers",
+     "uitzending": "2026-12-19T17:35:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "13:48"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
   {
    "sleutel": "west|gouda|3fm serious request update",
    "omroep": "west",
@@ -112,7 +246,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-19T12:10:00.000Z",
+    "start": "2026-12-19T18:48:00.000Z",
     "zender": "NPO 1",
     "titel": "3FM Serious Request update",
     "herhaling": false
@@ -1159,7 +1293,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T21:00:00.000Z",
+    "start": "2026-12-21T21:02:00.000Z",
     "zender": "RTL 4",
     "titel": "Renze",
     "herhaling": false
@@ -2486,7 +2620,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T19:30:00.000Z",
+    "start": "2026-12-21T19:31:00.000Z",
     "zender": "RTL 4",
     "titel": "De moeite waard?!",
     "herhaling": false
@@ -3262,7 +3396,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T21:00:00.000Z",
+    "start": "2026-12-21T21:02:00.000Z",
     "zender": "RTL 4",
     "titel": "Renze",
     "herhaling": false
@@ -5125,12 +5259,7 @@
      "tijdcode": "24:10"
     }
    ],
-   "volgende": {
-    "start": "2026-12-19T13:31:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Het Kerst Muziekgala 2026",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -5161,12 +5290,7 @@
      "tijdcode": "24:10"
     }
    ],
-   "volgende": {
-    "start": "2026-12-19T13:31:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Het Kerst Muziekgala 2026",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -5197,12 +5321,7 @@
      "tijdcode": "24:10"
     }
    ],
-   "volgende": {
-    "start": "2026-12-19T13:31:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Het Kerst Muziekgala 2026",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -5574,12 +5693,7 @@
      "tijdcode": "1:03"
     }
    ],
-   "volgende": {
-    "start": "2026-12-19T17:35:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Zapp recordbrekers",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -5610,12 +5724,7 @@
      "tijdcode": "1:03"
     }
    ],
-   "volgende": {
-    "start": "2026-12-19T17:35:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Zapp recordbrekers",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -5647,7 +5756,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-19T16:35:00.000Z",
+    "start": "2026-12-26T16:30:00.000Z",
     "zender": "NPO 2",
     "titel": "Klaas kan alles winterspecial",
     "herhaling": true
@@ -5908,7 +6017,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-19T18:05:00.000Z",
+    "start": "2026-12-26T17:15:00.000Z",
     "zender": "NPO 1",
     "titel": "Meer dan verwacht",
     "herhaling": false
@@ -6016,7 +6125,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-19T18:05:00.000Z",
+    "start": "2026-12-26T17:15:00.000Z",
     "zender": "NPO 1",
     "titel": "Meer dan verwacht",
     "herhaling": false
