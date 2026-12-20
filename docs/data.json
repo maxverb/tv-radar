@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-20T00:01:48.384Z",
+ "gemaakt": "2026-12-20T10:47:18.899Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 1,
-   "melding": "4 van 4 bronnen bereikbaar, 1 nieuwe artikelen gelezen",
-   "op": "2026-12-20T00:01:48.384Z"
+   "aantal": 7,
+   "melding": "4 van 4 bronnen bereikbaar, 7 nieuwe artikelen gelezen",
+   "op": "2026-12-20T10:47:18.899Z"
   },
   {
    "id": "deelnemers",
@@ -55,15 +55,15 @@
    "ok": true,
    "aantal": 30,
    "melding": "30 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-20T00:01:48.384Z"
+   "op": "2026-12-20T10:47:18.899Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 11,
-   "melding": "11 nieuwe uitzendingen doorzocht, bij 26 is er (nog) geen ondertitel",
-   "op": "2026-12-20T00:01:48.384Z"
+   "aantal": 18,
+   "melding": "18 nieuwe uitzendingen doorzocht, bij 43 is er (nog) geen ondertitel",
+   "op": "2026-12-20T10:47:18.899Z"
   },
   {
    "id": "gids",
@@ -71,14 +71,14 @@
    "ok": true,
    "aantal": 2600,
    "melding": "2600 uitzendingen gelezen",
-   "op": "2026-12-20T00:01:48.384Z"
+   "op": "2026-12-20T10:47:18.899Z"
   }
  ],
  "telling": {
-  "beoordeeld": 10,
-  "nieuw": 8,
-  "moment": 3,
-  "dubbel": 3,
+  "beoordeeld": 0,
+  "nieuw": 0,
+  "moment": 0,
+  "dubbel": 0,
   "uitgesteld": 0,
   "aanroepen": 0
  },
@@ -615,7 +615,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-20T07:45:00.000Z",
+    "start": "2026-12-20T12:10:00.000Z",
     "zender": "NPO 1",
     "titel": "3FM Serious Request update",
     "herhaling": false
@@ -718,7 +718,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-20T07:45:00.000Z",
+    "start": "2026-12-20T12:10:00.000Z",
     "zender": "NPO 1",
     "titel": "3FM Serious Request update",
     "herhaling": false
@@ -1438,7 +1438,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-19T23:10:00.000Z",
+    "start": "2026-12-21T23:20:00.000Z",
     "zender": "NPO 2",
     "titel": "De nachtzoen",
     "herhaling": true
