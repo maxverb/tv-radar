@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-20T10:47:18.899Z",
+ "gemaakt": "2026-12-20T19:18:51.081Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 7,
-   "melding": "4 van 4 bronnen bereikbaar, 7 nieuwe artikelen gelezen",
-   "op": "2026-12-20T10:47:18.899Z"
+   "aantal": 5,
+   "melding": "4 van 4 bronnen bereikbaar, 5 nieuwe artikelen gelezen",
+   "op": "2026-12-20T19:18:51.081Z"
   },
   {
    "id": "deelnemers",
@@ -55,15 +55,15 @@
    "ok": true,
    "aantal": 30,
    "melding": "30 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-20T10:47:18.899Z"
+   "op": "2026-12-20T19:18:51.081Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 18,
-   "melding": "18 nieuwe uitzendingen doorzocht, bij 43 is er (nog) geen ondertitel",
-   "op": "2026-12-20T10:47:18.899Z"
+   "aantal": 24,
+   "melding": "24 nieuwe uitzendingen doorzocht, bij 26 is er (nog) geen ondertitel",
+   "op": "2026-12-20T19:18:51.081Z"
   },
   {
    "id": "gids",
@@ -71,18 +71,90 @@
    "ok": true,
    "aantal": 2600,
    "melding": "2600 uitzendingen gelezen",
-   "op": "2026-12-20T10:47:18.899Z"
+   "op": "2026-12-20T19:18:51.081Z"
   }
  ],
  "telling": {
-  "beoordeeld": 0,
-  "nieuw": 0,
+  "beoordeeld": 5,
+  "nieuw": 2,
   "moment": 0,
-  "dubbel": 0,
+  "dubbel": 4,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "rijnmond|rotterdam|hein",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rozenburg",
+   "persoon": null,
+   "programma": "Hein",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-20T19:18:51.081Z",
+   "bijgewerkt": "2026-12-20T19:18:51.081Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-20T19:18:51.081Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "doen. Gevonden. Jonkheer Lodewijk van Stierum. Koopman. Overleden 17 maart 1723. Landgoed Rozenburg. Whoo. Zo te zien hebben ze geld genoeg. Hallo. Wij komen voor mevrouw Van Stierum. Jullie gaan…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/hein/seizoen-1/een-doodshemd-zonder-zakken",
+     "titel": "Hein",
+     "uitzending": "2026-12-20T16:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "6:53"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-27T16:25:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Hein",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|westland|taarten van babel",
+   "omroep": "west",
+   "gemeente": "Westland",
+   "plaats": "Wateringen",
+   "persoon": null,
+   "programma": "Taarten van Babel",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-20T19:18:51.081Z",
+   "bijgewerkt": "2026-12-20T19:18:51.081Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-20T19:18:51.081Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Zal ik het maar voorlezen? Ja. 'Beste Nick, ik ben Amir en ik ben elf jaar en ik woon in Wateringen. Ik zit bij de KinderKeuken. Daar leer ik koken en hoe ik veilig en netjes moet snijden. En dat…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/taarten-van-babel/seizoen-2/taarten-van-babel_13",
+     "titel": "Taarten van Babel",
+     "uitzending": "2026-12-20T16:45:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "1:07"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-23T15:25:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Taarten van Babel",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "west|den haag|scheveningen dag nacht",
    "omroep": "west",
@@ -213,7 +285,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-20T13:50:00.000Z",
+    "start": "2026-12-27T13:45:00.000Z",
     "zender": "NPO 2",
     "titel": "Het grote Junior Songfestival concert",
     "herhaling": true
@@ -548,7 +620,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-20T13:50:00.000Z",
+    "start": "2026-12-27T13:45:00.000Z",
     "zender": "NPO 2",
     "titel": "Het grote Junior Songfestival concert",
     "herhaling": true
@@ -615,7 +687,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-20T12:10:00.000Z",
+    "start": "2026-12-20T18:48:00.000Z",
     "zender": "NPO 1",
     "titel": "3FM Serious Request update",
     "herhaling": false
@@ -718,7 +790,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-20T12:10:00.000Z",
+    "start": "2026-12-20T18:48:00.000Z",
     "zender": "NPO 1",
     "titel": "3FM Serious Request update",
     "herhaling": false
@@ -2667,7 +2739,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-20T16:45:00.000Z",
+    "start": "2026-12-23T15:25:00.000Z",
     "zender": "NPO 2",
     "titel": "Taarten van Babel",
     "herhaling": true
@@ -4263,7 +4335,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-20T17:35:00.000Z",
+    "start": "2026-12-27T17:40:00.000Z",
     "zender": "NPO 2",
     "titel": "Rachel valt binnen",
     "herhaling": false
@@ -6556,7 +6628,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-20T13:50:00.000Z",
+    "start": "2026-12-27T13:45:00.000Z",
     "zender": "NPO 2",
     "titel": "Het grote Junior Songfestival concert",
     "herhaling": true
