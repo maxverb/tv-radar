@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-20T19:18:51.081Z",
+ "gemaakt": "2026-12-21T00:44:50.476Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 5,
-   "melding": "4 van 4 bronnen bereikbaar, 5 nieuwe artikelen gelezen",
-   "op": "2026-12-20T19:18:51.081Z"
+   "aantal": 0,
+   "melding": "4 van 4 bronnen bereikbaar, 0 nieuwe artikelen gelezen",
+   "op": "2026-12-21T00:44:50.476Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,235 @@
    "ok": true,
    "aantal": 30,
    "melding": "30 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-20T19:18:51.081Z"
+   "op": "2026-12-21T00:44:50.476Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 24,
-   "melding": "24 nieuwe uitzendingen doorzocht, bij 26 is er (nog) geen ondertitel",
-   "op": "2026-12-20T19:18:51.081Z"
+   "aantal": 8,
+   "melding": "8 nieuwe uitzendingen doorzocht, bij 23 is er (nog) geen ondertitel",
+   "op": "2026-12-21T00:44:50.476Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2600,
-   "melding": "2600 uitzendingen gelezen",
-   "op": "2026-12-20T19:18:51.081Z"
+   "aantal": 2622,
+   "melding": "2622 uitzendingen gelezen",
+   "op": "2026-12-21T00:44:50.476Z"
   }
  ],
  "telling": {
   "beoordeeld": 5,
-  "nieuw": 2,
+  "nieuw": 6,
   "moment": 0,
-  "dubbel": 4,
+  "dubbel": 0,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "rijnmond|rotterdam|scrooge live",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdammers",
+   "persoon": null,
+   "programma": "Scrooge Live",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T00:44:50.476Z",
+   "bijgewerkt": "2026-12-21T00:44:50.476Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T00:44:50.476Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "laatste keer dat we Scrooge zagen... liet ze wanhopig het hoofd hangen. Een beetje zoals Rotterdammers bij het zien de laatste uitslagen van Feynoord. Scrooge, Scrooge! Van alle kwartjes die ze…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/scrooge-live_1/seizoen-7_1/scrooge-live_6",
+     "titel": "Scrooge Live",
+     "uitzending": "2026-12-20T19:25:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "1:10:46"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-26T09:50:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Scrooge live",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|the connection",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "The Connection",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T00:44:50.476Z",
+   "bijgewerkt": "2026-12-21T00:44:50.476Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T00:44:50.476Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "erland... speelt zich sinds 2007 af in Maastricht. In 2016 kreeg de serie een spin-off in Rotterdam. Welke titel delen deze twee series? Flikken. Heel goed. Je hebt Flikken Maastricht en Flikken…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/the-connection/seizoen-6/team-literatuur",
+     "titel": "The Connection",
+     "uitzending": "2026-12-20T20:50:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "34:25"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|argos",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Argos",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T00:44:50.476Z",
+   "bijgewerkt": "2026-12-21T00:44:50.476Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T00:44:50.476Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ik echt buikpijn van gehad. Het is vrijdag 13 november. Goedemiddag, heren. De rechtbank Den Haag doet uitspraak in de zaak van Mohamed L. Verdachte wordt vier feiten verweten. Het lijkt een…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/argos/seizoen-5/argos_27",
+     "titel": "Argos",
+     "uitzending": "2026-12-20T20:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "0:40"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|npo doc dubbele schaar",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "NPO Doc: Dubbele schaar",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T00:44:50.476Z",
+   "bijgewerkt": "2026-12-21T00:44:50.476Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T00:44:50.476Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "[0:00] 888 Suriname. Mijn geboorteakte zegt Rotterdam. Mijn beste herinneringen zijn van jou. In 1973 brachten mijn ouders me naar je toe. Suriname, het land waarvan zij hiel",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/npo-doc_1/seizoen-1/npo-doc-dubbele-schaar",
+     "titel": "NPO Doc: Dubbele schaar",
+     "uitzending": "2026-12-20T21:40:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "0:27"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|overtreders",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Overtreders",
+   "zender": "SBS6",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T00:44:50.476Z",
+   "bijgewerkt": "2026-12-21T00:44:50.476Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T00:44:50.476Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2026-12-28T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-28T18:00:00.000Z",
+    "zender": "SBS6",
+    "titel": "Overtreders",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|katwijk|overtreders",
+   "omroep": "west",
+   "gemeente": "Katwijk",
+   "plaats": "Katwijk",
+   "persoon": null,
+   "programma": "Overtreders",
+   "zender": "SBS6",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T00:44:50.476Z",
+   "bijgewerkt": "2026-12-21T00:44:50.476Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T00:44:50.476Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2026-12-28T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-28T18:00:00.000Z",
+    "zender": "SBS6",
+    "titel": "Overtreders",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "rijnmond|rotterdam|hein",
    "omroep": "rijnmond",
@@ -236,7 +437,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-20T22:00:00.000Z",
+    "start": "2026-12-27T22:00:00.000Z",
     "zender": "RTL 5",
     "titel": "Scheveningen: Dag & nacht",
     "herhaling": true
@@ -687,7 +888,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-20T18:48:00.000Z",
+    "start": "2026-12-21T09:10:00.000Z",
     "zender": "NPO 1",
     "titel": "3FM Serious Request update",
     "herhaling": false
@@ -790,7 +991,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-20T18:48:00.000Z",
+    "start": "2026-12-21T09:10:00.000Z",
     "zender": "NPO 1",
     "titel": "3FM Serious Request update",
     "herhaling": false
@@ -3906,12 +4107,7 @@
      "tijdcode": "26:31"
     }
    ],
-   "volgende": {
-    "start": "2026-12-20T20:50:00.000Z",
-    "zender": "NPO 1",
-    "titel": "The connection",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
