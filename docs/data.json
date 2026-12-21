@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-21T00:44:50.476Z",
+ "gemaakt": "2026-12-21T12:56:00.718Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,25 +45,25 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 0,
-   "melding": "4 van 4 bronnen bereikbaar, 0 nieuwe artikelen gelezen",
-   "op": "2026-12-21T00:44:50.476Z"
+   "aantal": 11,
+   "melding": "4 van 4 bronnen bereikbaar, 11 nieuwe artikelen gelezen",
+   "op": "2026-12-21T12:56:00.718Z"
   },
   {
    "id": "deelnemers",
    "naam": "Deelnemerspagina's (Ziggo)",
    "ok": true,
-   "aantal": 30,
-   "melding": "30 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-21T00:44:50.476Z"
+   "aantal": 31,
+   "melding": "31 pagina's met iemand uit de regio in beeld",
+   "op": "2026-12-21T12:56:00.718Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 8,
-   "melding": "8 nieuwe uitzendingen doorzocht, bij 23 is er (nog) geen ondertitel",
-   "op": "2026-12-21T00:44:50.476Z"
+   "aantal": 21,
+   "melding": "21 nieuwe uitzendingen doorzocht, bij 48 is er (nog) geen ondertitel",
+   "op": "2026-12-21T12:56:00.718Z"
   },
   {
    "id": "gids",
@@ -71,18 +71,129 @@
    "ok": true,
    "aantal": 2622,
    "melding": "2622 uitzendingen gelezen",
-   "op": "2026-12-21T00:44:50.476Z"
+   "op": "2026-12-21T12:56:00.718Z"
   }
  ],
  "telling": {
   "beoordeeld": 5,
-  "nieuw": 6,
-  "moment": 0,
-  "dubbel": 0,
+  "nieuw": 2,
+  "moment": 1,
+  "dubbel": 7,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "rijnmond|rotterdam|3fm serious request update",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "3FM Serious Request Update",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-19T19:06:30.818Z",
+   "bijgewerkt": "2026-12-21T12:56:00.718Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-19T19:06:30.818Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "et om je vrouw en kind achter te moeten laten? Super lastig. In het brandwondencentrum in Rotterdam... moet je door twee glazen puien. En dan staat zij daar achter te zwaaien en dan moet je nog naar…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/3fm-serious-request_1/seizoen-4/3fm-serious-request-update_139",
+     "titel": "3FM Serious Request Update",
+     "uitzending": "2026-12-19T14:25:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "11:31"
+    },
+    {
+     "gezien": "2026-12-21T12:56:00.718Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Naast ons Kees van der Vlies. Trauma- én brandwondenchirurg in het brandwondencentrum in Rotterdam. Kees, Jij houdt je bezig met een bijzondere medische ontwikkeling. Volgens mij echt een doorbraak…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/3fm-serious-request_1/seizoen-4/3fm-serious-request-update_146",
+     "titel": "3FM Serious Request Update",
+     "uitzending": "2026-12-21T12:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "3:06"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-21T12:15:00.000Z",
+    "zender": "NPO 1",
+    "titel": "3FM Serious Request update",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|https www ziggo nl entertainment series the winner takes it all de mooiste liedjes van nederland",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": null,
+   "zender": "SBS6",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T12:56:00.718Z",
+   "bijgewerkt": "2026-12-21T12:56:00.718Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T12:56:00.718Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "rs van Nederland en was ze een van de presentatoren van het Eurovisiesongfestival 2021 in Rotterdam. Ook is ze lid van Ladies of Soul. Jamie Westland Jamie Westland is drummer van DI-RECT, de Haagse…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/the-winner-takes-it-all/de-mooiste-liedjes-van-nederland",
+     "titel": "https://www.ziggo.nl/entertainment/series/the-winner-takes-it-all/de-mooiste-liedjes-van-nederland",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|https www ziggo nl entertainment series the winner takes it all de mooiste liedjes van nederland",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Haagse",
+   "persoon": null,
+   "programma": null,
+   "zender": "SBS6",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T12:56:00.718Z",
+   "bijgewerkt": "2026-12-21T12:56:00.718Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T12:56:00.718Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ok is ze lid van Ladies of Soul. Jamie Westland Jamie Westland is drummer van DI-RECT, de Haagse band die hij in 1999 op vijftienjarige leeftijd mede oprichtte. Daarnaast is hij actief als dj en…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/the-winner-takes-it-all/de-mooiste-liedjes-van-nederland",
+     "titel": "https://www.ziggo.nl/entertainment/series/the-winner-takes-it-all/de-mooiste-liedjes-van-nederland",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
   {
    "sleutel": "rijnmond|rotterdam|scrooge live",
    "omroep": "rijnmond",
@@ -860,42 +971,6 @@
    "status": "genoemd"
   },
   {
-   "sleutel": "rijnmond|rotterdam|3fm serious request update",
-   "omroep": "rijnmond",
-   "gemeente": "Rotterdam",
-   "plaats": "Rotterdam",
-   "persoon": null,
-   "programma": "3FM Serious Request Update",
-   "zender": "NPO 1",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-19T19:06:30.818Z",
-   "bijgewerkt": "2026-12-19T19:06:30.818Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-19T19:06:30.818Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "et om je vrouw en kind achter te moeten laten? Super lastig. In het brandwondencentrum in Rotterdam... moet je door twee glazen puien. En dan staat zij daar achter te zwaaien en dan moet je nog naar…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/3fm-serious-request_1/seizoen-4/3fm-serious-request-update_139",
-     "titel": "3FM Serious Request Update",
-     "uitzending": "2026-12-19T14:25:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "11:31"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-21T09:10:00.000Z",
-    "zender": "NPO 1",
-    "titel": "3FM Serious Request update",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
    "sleutel": "rijnmond|rotterdam|zappsport",
    "omroep": "rijnmond",
    "gemeente": "Rotterdam",
@@ -991,7 +1066,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T09:10:00.000Z",
+    "start": "2026-12-21T12:15:00.000Z",
     "zender": "NPO 1",
     "titel": "3FM Serious Request update",
     "herhaling": false
@@ -1564,7 +1639,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T05:10:00.000Z",
+    "start": "2026-12-22T05:10:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
     "herhaling": true
@@ -1795,12 +1870,7 @@
      "tijdcode": "31:48"
     }
    ],
-   "volgende": {
-    "start": "2026-12-21T10:15:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Tijd voor MAX",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -2754,7 +2824,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T09:46:00.000Z",
+    "start": "2026-12-22T09:45:00.000Z",
     "zender": "NPO 2",
     "titel": "Sesamstraat: 10 voor ...",
     "herhaling": true
@@ -2988,12 +3058,7 @@
      "tijdcode": "2:10"
     }
    ],
-   "volgende": {
-    "start": "2026-12-21T10:15:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Tijd voor MAX",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -3647,7 +3712,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T05:10:00.000Z",
+    "start": "2026-12-22T05:10:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
     "herhaling": true
@@ -4175,7 +4240,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T05:10:00.000Z",
+    "start": "2026-12-22T05:10:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
     "herhaling": true
