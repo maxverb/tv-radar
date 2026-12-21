@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-21T12:56:00.718Z",
+ "gemaakt": "2026-12-21T22:36:59.505Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,44 +45,862 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 11,
-   "melding": "4 van 4 bronnen bereikbaar, 11 nieuwe artikelen gelezen",
-   "op": "2026-12-21T12:56:00.718Z"
+   "aantal": 8,
+   "melding": "4 van 4 bronnen bereikbaar, 8 nieuwe artikelen gelezen",
+   "op": "2026-12-21T22:36:59.505Z"
   },
   {
    "id": "deelnemers",
    "naam": "Deelnemerspagina's (Ziggo)",
    "ok": true,
-   "aantal": 31,
-   "melding": "31 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-21T12:56:00.718Z"
+   "aantal": 41,
+   "melding": "41 pagina's met iemand uit de regio in beeld",
+   "op": "2026-12-21T22:36:59.505Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 21,
-   "melding": "21 nieuwe uitzendingen doorzocht, bij 48 is er (nog) geen ondertitel",
-   "op": "2026-12-21T12:56:00.718Z"
+   "aantal": 25,
+   "melding": "25 nieuwe uitzendingen doorzocht, bij 27 is er (nog) geen ondertitel",
+   "op": "2026-12-21T22:36:59.505Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2622,
-   "melding": "2622 uitzendingen gelezen",
-   "op": "2026-12-21T12:56:00.718Z"
+   "aantal": 2623,
+   "melding": "2623 uitzendingen gelezen",
+   "op": "2026-12-21T22:36:59.505Z"
   }
  ],
  "telling": {
-  "beoordeeld": 5,
-  "nieuw": 2,
-  "moment": 1,
-  "dubbel": 7,
+  "beoordeeld": 18,
+  "nieuw": 21,
+  "moment": 3,
+  "dubbel": 4,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "rijnmond|rotterdam|opsporing verzocht",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Opsporing Verzocht",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-14T22:31:41.645Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-14T22:31:41.645Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "herkend. En dankzij die gouden tip is die 23-jarige Duitse man... onlangs aangehouden op Rotterdam Airport. Grote dank aan die anonieme tipgever. En nog meer goed nieuws. Door de uitzending weet de…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/opsporing-verzocht/seizoen-2026_1/opsporing-verzocht_967",
+     "titel": "Opsporing Verzocht",
+     "uitzending": "2026-12-14T20:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "0:48"
+    },
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "or uw tips worden zij aangehouden. Het onderzoek is nog in volle gang. Deze verdachte uit Rotterdam zit vast. Het uitleveringsverzoek aan de Emiraten... voor de andere aangehouden man loopt nog. In…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/opsporing-verzocht/seizoen-2026_1/opsporing-verzocht_968",
+     "titel": "Opsporing Verzocht",
+     "uitzending": "2026-12-21T20:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "12:06"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-22T10:15:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Opsporing verzocht",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|opsporing verzocht",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Opsporing Verzocht",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-14T22:31:41.645Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-14T22:31:41.645Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "vermoedelijk... nog vrij jonge daders zijn? Komen ze soms uit de omgeving van Voorburg en Den Haag? Eén van hen droeg deze jas van Moncler... die in de winkel al gauw 1600 euro kost. Die draagt hij…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/opsporing-verzocht/seizoen-2026_1/opsporing-verzocht_967",
+     "titel": "Opsporing Verzocht",
+     "uitzending": "2026-12-14T20:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "0:48"
+    },
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ten. Aanhoudingen afgelopen jaar, door u. In maart aandacht voor een woningoverval aan de Haagse Meloenstraat. Door een nep-pakketbezorger en een handlanger met een wapen. Dankzij een oproep meldt…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/opsporing-verzocht/seizoen-2026_1/opsporing-verzocht_968",
+     "titel": "Opsporing Verzocht",
+     "uitzending": "2026-12-21T20:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "12:06"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-22T10:15:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Opsporing verzocht",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|tv monument",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Haagse",
+   "persoon": null,
+   "programma": "TV Monument",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-18T19:44:44.693Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-18T19:44:44.693Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "jken. 'Een van je grootste succes.' Je houdt er niet van om zo te praten. Opeens kwam dat Haagse weer een beetje omhoog. Nee, dat is toch bijzonder leuk? Binnenkort 30 jaar, hè? Daarom. Wat een…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/tv-monument/seizoen-18/harm-edens_5",
+     "titel": "TV Monument",
+     "uitzending": "2026-12-18T11:10:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "25:52"
+    },
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "l van drie-, vierhonderdduizend... was natuurlijk niet te vergelijken met grote steden en Den Haag en Amsterdam. Maar je had daar dezelfde juridische problematiek. Tussen burgers onderling en tussen…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/tv-monument/seizoen-18/gerard-spong_12",
+     "titel": "TV Monument",
+     "uitzending": "2026-12-21T13:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "8:29"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-22T13:15:00.000Z",
+    "zender": "NPO 1",
+    "titel": "TV monument",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|https www ziggo nl entertainment series toppers in concert toppers christmas party of the year",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": null,
+   "zender": "NPO 3",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Joling, Jeroen van der Boom en Jan Smit optreden tijdens de kerstshows die ze in 2025 in Rotterdam Ahoy gaven voor het twintigjarig jubileum van De Toppers. Ze zingen kerstklassiekers en meezingers…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/toppers-in-concert/toppers-christmas-party-of-the-year",
+     "titel": "https://www.ziggo.nl/entertainment/series/toppers-in-concert/toppers-christmas-party-of-the-year",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|https www ziggo nl entertainment series toppers in concert toppers christmas party of the year",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": null,
+   "zender": "NPO 3",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "tie van De Toppers, in 2016, traden ze ook op. John West John West is een volkszanger uit Den Haag. Hij bracht zijn eerste single uit in 2007 en scoorde later een hit met het nummer Jouw Blik.…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/toppers-in-concert/toppers-christmas-party-of-the-year",
+     "titel": "https://www.ziggo.nl/entertainment/series/toppers-in-concert/toppers-christmas-party-of-the-year",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|https www ziggo nl entertainment series oh oh kerst",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": null,
+   "zender": "SBS6",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "nt/series/oh-oh-kerst\"}]} In de kerstspecial Oh Oh Kerst organiseren deelnemers uit Oh Oh Den Haag, De Hanslers en De Bogaartjes een feestelijk diner voor Nederlanders die anders alleen kerst zouden…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/oh-oh-kerst",
+     "titel": "https://www.ziggo.nl/entertainment/series/oh-oh-kerst",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|leidschendam voorburg|https www ziggo nl entertainment series oh oh kerst",
+   "omroep": "west",
+   "gemeente": "Leidschendam-Voorburg",
+   "plaats": "Leidschendam",
+   "persoon": null,
+   "programma": null,
+   "zender": "SBS6",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Oh Kerst op SBS6 met Ziggo Laatste update: 20 december 2026 Locatie: Restaurant Minies in Leidschendam In de hoofdrol: Bekende gezichten uit Oh Oh Den Haag, De Hanslers en De Bogaartjes Genre:…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/oh-oh-kerst",
+     "titel": "https://www.ziggo.nl/entertainment/series/oh-oh-kerst",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|leiden|https www ziggo nl entertainment series oh oh kerst",
+   "omroep": "west",
+   "gemeente": "Leiden",
+   "plaats": "Leiden",
+   "persoon": null,
+   "programma": null,
+   "zender": "SBS6",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "eerde daarna verschillende werkzaamheden op de werkvloer. Hij geeft leiding aan Pavarotti Leiden en combineert zijn werk met een strak sportregime. Op termijn wil hij graag een eigen zaak beginnen.…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/oh-oh-kerst",
+     "titel": "https://www.ziggo.nl/entertainment/series/oh-oh-kerst",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|https www ziggo nl entertainment series het familiediner het kerstfamiliediner",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": null,
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "resentatie ligt weer in handen van Bert van Leeuwen. Bert is een televisiepresentator uit Den Haag. Hij begon zijn carrière als omroeper bij de Evangelische Omroep (EO). In de jaren daarna…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/het-familiediner/het-kerstfamiliediner",
+     "titel": "https://www.ziggo.nl/entertainment/series/het-familiediner/het-kerstfamiliediner",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|https www ziggo nl entertainment series francis en de christmas carols",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Scheveningen",
+   "persoon": null,
+   "programma": null,
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "is kunsthistoricus, auteur en hoofd Collecties en Onderzoek bij Museum Beelden aan Zee in Scheveningen. Hij studeerde en promoveerde aan de Universiteit Leiden en schreef verschillende boeken over…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/francis-en-de-christmas-carols",
+     "titel": "https://www.ziggo.nl/entertainment/series/francis-en-de-christmas-carols",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|https www ziggo nl entertainment series yves berendse ziggo dome 2026 kijken",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdamse",
+   "persoon": null,
+   "programma": null,
+   "zender": "RTL 4",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "et Philips Stadion. In 2022 ontving hij de Edison Oeuvreprijs. Zoë Livay Zoë Livay is een Rotterdamse zangeres en actrice. In 2019 deed ze mee aan The Voice of Holland. Ze bracht de ep’s Openhartig…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/yves-berendse-ziggo-dome-2026-kijken",
+     "titel": "https://www.ziggo.nl/entertainment/series/yves-berendse-ziggo-dome-2026-kijken",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|bodegraven reeuwijk|https www ziggo nl entertainment series een huis vol een huis vol 2027",
+   "omroep": "west",
+   "gemeente": "Bodegraven-Reeuwijk",
+   "plaats": "Bodegraven",
+   "persoon": null,
+   "programma": null,
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "thon, Koningsdag en een uitstapje naar een kasteel voorbij. De familie Blom verhuisde van Bodegraven naar Waddinxveen. De verhuizing bracht de nodige drukte met zich mee, maar het gezin vierde ook…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/een-huis-vol/een-huis-vol-2027",
+     "titel": "https://www.ziggo.nl/entertainment/series/een-huis-vol/een-huis-vol-2027",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|waddinxveen|https www ziggo nl entertainment series een huis vol een huis vol 2027",
+   "omroep": "west",
+   "gemeente": "Waddinxveen",
+   "plaats": "Waddinxveen",
+   "persoon": null,
+   "programma": null,
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "en een uitstapje naar een kasteel voorbij. De familie Blom verhuisde van Bodegraven naar Waddinxveen. De verhuizing bracht de nodige drukte met zich mee, maar het gezin vierde ook een housewarming…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/een-huis-vol/een-huis-vol-2027",
+     "titel": "https://www.ziggo.nl/entertainment/series/een-huis-vol/een-huis-vol-2027",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|molenlanden|https www ziggo nl entertainment series een huis vol een huis vol 2027",
+   "omroep": "rijnmond",
+   "gemeente": "Molenlanden",
+   "plaats": "Streefkerk",
+   "persoon": null,
+   "programma": null,
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ijkse bloemencorso. De familie Kooiman werkt samen aan de verbouwing van hun boerderij in Streefkerk. Bij de familie Vianen zien we hoe René en Latoya hun drukke huishouden combineren met werk,…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/een-huis-vol/een-huis-vol-2027",
+     "titel": "https://www.ziggo.nl/entertainment/series/een-huis-vol/een-huis-vol-2027",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|molenlanden|https www ziggo nl entertainment series een huis vol deelnemers",
+   "omroep": "rijnmond",
+   "gemeente": "Molenlanden",
+   "plaats": "Streefkerk",
+   "persoon": null,
+   "programma": null,
+   "zender": null,
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "er Kooiman wonen met hun twaalf kinderen, van wie er elf thuis wonen, op een boerderij in Streefkerk. Het christelijke gezin is onlangs verhuisd en volop aan het verbouwen. Iedereen helpt mee met…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/een-huis-vol/deelnemers",
+     "titel": "https://www.ziggo.nl/entertainment/series/een-huis-vol/deelnemers",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|https www ziggo nl entertainment series een huis vol deelnemers",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": null,
+   "zender": null,
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "e achtertuin is al snel een favoriete speelplek. Familie Vianen René en Latoya Vianen uit Rotterdam maken met hun zeven kinderen hun debuut in Een huis vol. Latoya is basisschooljuf en René werkt in…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/een-huis-vol/deelnemers",
+     "titel": "https://www.ziggo.nl/entertainment/series/een-huis-vol/deelnemers",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|https www ziggo nl entertainment series nos de oranjes de oranjes in 2026",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": null,
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "de reizen naar Cyprus, Kenia en Tsjechië aan bod. Ook was er aandacht voor de NAVO-top in Den Haag en de mijlpalen van prinsessen Amalia en Ariane. In NOS De Oranjes in 2026 bespreken presentatrice…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/nos-de-oranjes/de-oranjes-in-2026",
+     "titel": "https://www.ziggo.nl/entertainment/series/nos-de-oranjes/de-oranjes-in-2026",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|leiden|https www ziggo nl entertainment series oudejaarsconference de traditie van de oudejaarsconference",
+   "omroep": "west",
+   "gemeente": "Leiden",
+   "plaats": "Leids",
+   "persoon": null,
+   "programma": null,
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "retduo van Hans Sibbel, bekend als Lebbis, en Dolf Jansen. Ze braken in 1989 door met het Leids Cabaret Festival, waar ze zowel de juryprijs als de publieksprijs wonnen. Het duo maakte samen veel…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/oudejaarsconference/de-traditie-van-de-oudejaarsconference",
+     "titel": "https://www.ziggo.nl/entertainment/series/oudejaarsconference/de-traditie-van-de-oudejaarsconference",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|https www ziggo nl entertainment series ahoy zing de nijs op tv",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Ahoy",
+   "persoon": null,
+   "programma": null,
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "em\":\"https://www.ziggo.nl/entertainment/series\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Ahoy-zing-de-nijs-op-tv\",\"item\":\"https://www.ziggo.nl/entertainment/series/ahoy-zing-de-nijs-op-tv\"}]}…",
+     "citaat": "",
+     "bron": "Deelnemerspagina Ziggo",
+     "soort": "deelnemers",
+     "url": "https://www.ziggo.nl/entertainment/series/ahoy-zing-de-nijs-op-tv",
+     "titel": "https://www.ziggo.nl/entertainment/series/ahoy-zing-de-nijs-op-tv",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|barendrecht|expeditie nederland",
+   "omroep": "rijnmond",
+   "gemeente": "Barendrecht",
+   "plaats": "Barendrecht",
+   "persoon": null,
+   "programma": "Expeditie Nederland",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "t platteland. In de regio wordt flink uitgepakt voor de feestdagen. Bij Henk en Hennie in Barendrecht begint kerst met het verschuiven van de meubels. In hun woonkamer verrijst ieder jaar een…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/expeditie-nederland/seizoen-5/kerst-in-de-regio",
+     "titel": "Expeditie Nederland",
+     "uitzending": "2026-12-21T14:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "0:46"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|leiden|de faker feestmaand",
+   "omroep": "west",
+   "gemeente": "Leiden",
+   "plaats": "Leiden",
+   "persoon": null,
+   "programma": "De Faker Feestmaand",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "en mooi hoe jullie elkaar hebben ontmoet. Want hoe ging dat nou? Waar was dat? Dat was in Leiden. O, en waarom daar? Er was een lezing over posttraumatische stressstoornis. En toen zag je hem en…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/de-faker/seizoen-19/de-faker-feestmaand_62",
+     "titel": "De Faker Feestmaand",
+     "uitzending": "2026-12-21T17:25:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "1:13"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-22T17:25:00.000Z",
+    "zender": "NPO 2",
+    "titel": "De faker feestmaand",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|waku waku",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Waku Waku",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "leuk om hier te zijn. Hartstikke leuk dat je er weer bent. Je speelt voor Dierenambulance Rotterdam. Ben je er klaar voor? Ja, je mag op de knop drukken. Ga je gang. Oké, daar gaat-ie.…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/waku-waku_1/seizoen-5/waku-waku_172",
+     "titel": "Waku Waku",
+     "uitzending": "2026-12-21T18:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "4:03"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-22T18:15:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Waku waku",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|capelle aan den ijssel|opsporing verzocht",
+   "omroep": "rijnmond",
+   "gemeente": "Capelle aan den IJssel",
+   "plaats": "Capelle aan den IJssel",
+   "persoon": null,
+   "programma": "Opsporing Verzocht",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "nden cel. Veel overvallen op juweliers dit jaar helaas. Zoals deze in 'n winkelcentrum in Capelle aan den IJssel. Twee jonge mannen sloegen de boel kort en klein. Een traumatische ervaring. Maar dat…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/opsporing-verzocht/seizoen-2026_1/opsporing-verzocht_968",
+     "titel": "Opsporing Verzocht",
+     "uitzending": "2026-12-21T20:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "12:06"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-22T10:15:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Opsporing verzocht",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|haaglanden|opsporing verzocht",
+   "omroep": "west",
+   "gemeente": "Haaglanden",
+   "plaats": "Haaglanden",
+   "persoon": null,
+   "programma": "Opsporing Verzocht",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T22:36:59.505Z",
+   "bijgewerkt": "2026-12-21T22:36:59.505Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T22:36:59.505Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "psporing Verzocht... en alle regionale opsporingsprogramma's, zoals Team West in de regio Haaglanden... om het helpen van slachtoffers. Nou, één van die slachtoffers die we graag wilden helpen... is…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/opsporing-verzocht/seizoen-2026_1/opsporing-verzocht_968",
+     "titel": "Opsporing Verzocht",
+     "uitzending": "2026-12-21T20:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "12:06"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-22T10:15:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Opsporing verzocht",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "rijnmond|rotterdam|3fm serious request update",
    "omroep": "rijnmond",
@@ -125,7 +943,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T12:15:00.000Z",
+    "start": "2026-12-22T09:10:00.000Z",
     "zender": "NPO 1",
     "titel": "3FM Serious Request update",
     "herhaling": false
@@ -659,7 +1477,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-22T19:30:00.000Z",
+    "start": "2026-12-22T19:27:00.000Z",
     "zender": "RTL 5",
     "titel": "P.I. Haaglanden",
     "herhaling": true
@@ -999,10 +1817,10 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-26T17:10:00.000Z",
+    "start": "2026-12-26T17:20:00.000Z",
     "zender": "NPO 2",
     "titel": "Zappsport",
-    "herhaling": false
+    "herhaling": true
    },
    "status": "genoemd"
   },
@@ -1066,7 +1884,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T12:15:00.000Z",
+    "start": "2026-12-22T09:10:00.000Z",
     "zender": "NPO 1",
     "titel": "3FM Serious Request update",
     "herhaling": false
@@ -1420,7 +2238,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T17:45:00.000Z",
+    "start": "2026-12-22T17:45:00.000Z",
     "zender": "NPO 2",
     "titel": "Het klokhuis",
     "herhaling": false
@@ -1487,43 +2305,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T13:15:00.000Z",
-    "zender": "NPO 1",
-    "titel": "TV monument",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "west|den haag|tv monument",
-   "omroep": "west",
-   "gemeente": "Den Haag",
-   "plaats": "Haagse",
-   "persoon": null,
-   "programma": "TV Monument",
-   "zender": "NPO 1",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-18T19:44:44.693Z",
-   "bijgewerkt": "2026-12-18T19:44:44.693Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-18T19:44:44.693Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "jken. 'Een van je grootste succes.' Je houdt er niet van om zo te praten. Opeens kwam dat Haagse weer een beetje omhoog. Nee, dat is toch bijzonder leuk? Binnenkort 30 jaar, hè? Daarom. Wat een…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/tv-monument/seizoen-18/harm-edens_5",
-     "titel": "TV Monument",
-     "uitzending": "2026-12-18T11:10:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "25:52"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-21T13:15:00.000Z",
+    "start": "2026-12-22T13:15:00.000Z",
     "zender": "NPO 1",
     "titel": "TV monument",
     "herhaling": false
@@ -1639,7 +2421,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-22T05:10:00.000Z",
+    "start": "2026-12-22T05:05:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
     "herhaling": true
@@ -1714,7 +2496,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T20:35:00.000Z",
+    "start": "2026-12-22T20:35:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -2088,7 +2870,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T21:02:00.000Z",
+    "start": "2026-12-22T21:07:00.000Z",
     "zender": "RTL 4",
     "titel": "Renze",
     "herhaling": false
@@ -2478,7 +3260,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T13:15:00.000Z",
+    "start": "2026-12-22T13:15:00.000Z",
     "zender": "NPO 1",
     "titel": "TV monument",
     "herhaling": false
@@ -3361,7 +4143,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T19:31:00.000Z",
+    "start": "2026-12-28T19:30:00.000Z",
     "zender": "RTL 4",
     "titel": "De moeite waard?!",
     "herhaling": false
@@ -3490,7 +4272,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T17:25:00.000Z",
+    "start": "2026-12-22T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": false
@@ -3712,7 +4494,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-22T05:10:00.000Z",
+    "start": "2026-12-22T05:05:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
     "herhaling": true
@@ -3778,12 +4560,7 @@
      "tijdcode": "20:01"
     }
    ],
-   "volgende": {
-    "start": "2026-12-21T14:20:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Expeditie Nederland",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -3814,48 +4591,7 @@
      "tijdcode": "20:01"
     }
    ],
-   "volgende": {
-    "start": "2026-12-21T14:20:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Expeditie Nederland",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "rijnmond|rotterdam|opsporing verzocht",
-   "omroep": "rijnmond",
-   "gemeente": "Rotterdam",
-   "plaats": "Rotterdam",
-   "persoon": null,
-   "programma": "Opsporing Verzocht",
-   "zender": "NPO 2",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-14T22:31:41.645Z",
-   "bijgewerkt": "2026-12-14T22:31:41.645Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-14T22:31:41.645Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "herkend. En dankzij die gouden tip is die 23-jarige Duitse man... onlangs aangehouden op Rotterdam Airport. Grote dank aan die anonieme tipgever. En nog meer goed nieuws. Door de uitzending weet de…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/opsporing-verzocht/seizoen-2026_1/opsporing-verzocht_967",
-     "titel": "Opsporing Verzocht",
-     "uitzending": "2026-12-14T20:15:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "0:48"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-21T20:15:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Opsporing verzocht",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -3887,10 +4623,10 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T20:15:00.000Z",
-    "zender": "NPO 2",
+    "start": "2026-12-22T10:15:00.000Z",
+    "zender": "NPO 1",
     "titel": "Opsporing verzocht",
-    "herhaling": false
+    "herhaling": true
    },
    "status": "genoemd"
   },
@@ -3923,10 +4659,10 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T20:15:00.000Z",
-    "zender": "NPO 2",
+    "start": "2026-12-22T10:15:00.000Z",
+    "zender": "NPO 1",
     "titel": "Opsporing verzocht",
-    "herhaling": false
+    "herhaling": true
    },
    "status": "genoemd"
   },
@@ -3959,46 +4695,10 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T20:15:00.000Z",
-    "zender": "NPO 2",
+    "start": "2026-12-22T10:15:00.000Z",
+    "zender": "NPO 1",
     "titel": "Opsporing verzocht",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "west|den haag|opsporing verzocht",
-   "omroep": "west",
-   "gemeente": "Den Haag",
-   "plaats": "Den Haag",
-   "persoon": null,
-   "programma": "Opsporing Verzocht",
-   "zender": "NPO 2",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-14T22:31:41.645Z",
-   "bijgewerkt": "2026-12-14T22:31:41.645Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-14T22:31:41.645Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "vermoedelijk... nog vrij jonge daders zijn? Komen ze soms uit de omgeving van Voorburg en Den Haag? Eén van hen droeg deze jas van Moncler... die in de winkel al gauw 1600 euro kost. Die draagt hij…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/opsporing-verzocht/seizoen-2026_1/opsporing-verzocht_967",
-     "titel": "Opsporing Verzocht",
-     "uitzending": "2026-12-14T20:15:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "0:48"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-21T20:15:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Opsporing verzocht",
-    "herhaling": false
+    "herhaling": true
    },
    "status": "genoemd"
   },
@@ -4137,7 +4837,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T21:02:00.000Z",
+    "start": "2026-12-22T21:07:00.000Z",
     "zender": "RTL 4",
     "titel": "Renze",
     "herhaling": false
@@ -4240,7 +4940,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-22T05:10:00.000Z",
+    "start": "2026-12-22T05:05:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
     "herhaling": true
@@ -4307,7 +5007,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T17:25:00.000Z",
+    "start": "2026-12-22T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": false
@@ -4524,7 +5224,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T20:35:00.000Z",
+    "start": "2026-12-22T20:35:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -4560,7 +5260,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T20:35:00.000Z",
+    "start": "2026-12-22T20:35:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -6492,7 +7192,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-26T16:30:00.000Z",
+    "start": "2026-12-26T16:40:00.000Z",
     "zender": "NPO 2",
     "titel": "Klaas kan alles winterspecial",
     "herhaling": true
@@ -6817,7 +7517,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T17:25:00.000Z",
+    "start": "2026-12-22T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": false
@@ -6853,7 +7553,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-21T17:45:00.000Z",
+    "start": "2026-12-22T17:45:00.000Z",
     "zender": "NPO 2",
     "titel": "Het klokhuis",
     "herhaling": false
