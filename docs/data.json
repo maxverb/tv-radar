@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-23T01:45:28.417Z",
+ "gemaakt": "2026-12-23T12:16:24.765Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 0,
-   "melding": "4 van 4 bronnen bereikbaar, 0 nieuwe artikelen gelezen",
-   "op": "2026-12-23T01:45:28.417Z"
+   "aantal": 9,
+   "melding": "4 van 4 bronnen bereikbaar, 9 nieuwe artikelen gelezen",
+   "op": "2026-12-23T12:16:24.765Z"
   },
   {
    "id": "deelnemers",
@@ -55,15 +55,15 @@
    "ok": true,
    "aantal": 41,
    "melding": "41 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-23T01:45:28.417Z"
+   "op": "2026-12-23T12:16:24.765Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 4,
-   "melding": "4 nieuwe uitzendingen doorzocht, bij 28 is er (nog) geen ondertitel",
-   "op": "2026-12-23T01:45:28.417Z"
+   "aantal": 24,
+   "melding": "24 nieuwe uitzendingen doorzocht, bij 43 is er (nog) geen ondertitel",
+   "op": "2026-12-23T12:16:24.765Z"
   },
   {
    "id": "gids",
@@ -71,18 +71,111 @@
    "ok": true,
    "aantal": 2623,
    "melding": "2623 uitzendingen gelezen",
-   "op": "2026-12-23T01:45:28.417Z"
+   "op": "2026-12-23T12:16:24.765Z"
   }
  ],
  "telling": {
-  "beoordeeld": 5,
+  "beoordeeld": 2,
   "nieuw": 1,
-  "moment": 3,
-  "dubbel": 2,
+  "moment": 1,
+  "dubbel": 0,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "west|den haag|max geheugentrainer",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "MAX Geheugentrainer",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-14T09:42:17.619Z",
+   "bijgewerkt": "2026-12-23T12:16:24.765Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-14T09:42:17.619Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "welke stad ontving zij dit geschenk? Kreeg ze dit van A, de stad Amsterdam? Of B, de stad Den Haag? A, Amsterdam. Van de stad Amsterdam, ja. En hoe heet de beeldhouwer die de bronzen uil heeft…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/max-geheugentrainer/seizoen-2026/max-geheugentrainer_4207",
+     "titel": "MAX Geheugentrainer",
+     "uitzending": "2026-12-14T05:10:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "6:21"
+    },
+    {
+     "gezien": "2026-12-18T11:16:05.641Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "en overzichtstentoonstelling waren beroemde werken van hem te zien. In het Mauritshuis in Den Haag wordt tot en met 13 september... een expositie gehouden met werken van Francisco José de Goya y…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/max-geheugentrainer/seizoen-2026/max-geheugentrainer_4214",
+     "titel": "MAX Geheugentrainer",
+     "uitzending": "2026-12-18T09:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "6:12"
+    },
+    {
+     "gezien": "2026-12-23T12:16:24.765Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "e Vonk... wellicht niet zo heel veel maar onze oudere kijkers zeker wel. In Diligentia in Den Haag kregen Wim Kan en Corrie Vonk... veel belangstelling bij de première van hun 25e cabaretprogramma.…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/max-geheugentrainer/seizoen-2026/max-geheugentrainer_4064",
+     "titel": "MAX Geheugentrainer",
+     "uitzending": "2026-12-23T09:40:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "5:05"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-24T05:10:00.000Z",
+    "zender": "NPO 1",
+    "titel": "MAX geheugentrainer",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|monique hansler baalt van gehalveerde kijkcijfers beeld klopt niet",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": null,
+   "zender": null,
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-23T12:16:24.765Z",
+   "bijgewerkt": "2026-12-23T12:16:24.765Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-23T12:16:24.765Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "n de kerstspecial van SBS 6, waarin ze samen met de familie Boogaart en de cast van Oh Oh Den Haag een kerstdiner verzorgt voor eenzame mensen. “Ik haalde bijvoorbeeld een oudere vrouw op die haar…",
+     "citaat": "",
+     "bron": "Mediacourant",
+     "soort": "nieuws",
+     "url": "https://www.mediacourant.nl/2026/12/monique-hansler-baalt-van-gehalveerde-kijkcijfers-beeld-klopt-niet/",
+     "titel": "Monique Hansler baalt van gehalveerde kijkcijfers: ‘Beeld klopt niet’",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
   {
    "sleutel": "west|haaglanden|p i haaglanden",
    "omroep": "west",
@@ -598,7 +691,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-23T09:10:00.000Z",
+    "start": "2026-12-23T12:15:00.000Z",
     "zender": "NPO 1",
     "titel": "3FM Serious Request update",
     "herhaling": false
@@ -2430,7 +2523,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-23T09:10:00.000Z",
+    "start": "2026-12-23T12:15:00.000Z",
     "zender": "NPO 1",
     "titel": "3FM Serious Request update",
     "herhaling": false
@@ -2926,55 +3019,6 @@
    "status": "genoemd"
   },
   {
-   "sleutel": "west|den haag|max geheugentrainer",
-   "omroep": "west",
-   "gemeente": "Den Haag",
-   "plaats": "Den Haag",
-   "persoon": null,
-   "programma": "MAX Geheugentrainer",
-   "zender": "NPO 1",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-14T09:42:17.619Z",
-   "bijgewerkt": "2026-12-18T11:16:05.641Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-14T09:42:17.619Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "welke stad ontving zij dit geschenk? Kreeg ze dit van A, de stad Amsterdam? Of B, de stad Den Haag? A, Amsterdam. Van de stad Amsterdam, ja. En hoe heet de beeldhouwer die de bronzen uil heeft…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/max-geheugentrainer/seizoen-2026/max-geheugentrainer_4207",
-     "titel": "MAX Geheugentrainer",
-     "uitzending": "2026-12-14T05:10:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "6:21"
-    },
-    {
-     "gezien": "2026-12-18T11:16:05.641Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "en overzichtstentoonstelling waren beroemde werken van hem te zien. In het Mauritshuis in Den Haag wordt tot en met 13 september... een expositie gehouden met werken van Francisco José de Goya y…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/max-geheugentrainer/seizoen-2026/max-geheugentrainer_4214",
-     "titel": "MAX Geheugentrainer",
-     "uitzending": "2026-12-18T09:30:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "6:12"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-23T05:10:00.000Z",
-    "zender": "NPO 1",
-    "titel": "MAX geheugentrainer",
-    "herhaling": true
-   },
-   "status": "genoemd"
-  },
-  {
    "sleutel": "west|den haag|de grote top 2000 quiz",
    "omroep": "west",
    "gemeente": "Den Haag",
@@ -3042,7 +3086,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-23T20:30:00.000Z",
+    "start": "2026-12-23T20:35:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -4116,7 +4160,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-23T09:45:00.000Z",
+    "start": "2026-12-24T09:45:00.000Z",
     "zender": "NPO 2",
     "titel": "Sesamstraat: 10 voor ...",
     "herhaling": true
@@ -4829,7 +4873,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-23T05:10:00.000Z",
+    "start": "2026-12-24T05:10:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
     "herhaling": true
@@ -5224,7 +5268,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-24T19:05:00.000Z",
+    "start": "2026-12-24T19:10:00.000Z",
     "zender": "NPO 3",
     "titel": "Boerderij Van Dorst kerstspecial",
     "herhaling": false
@@ -5260,7 +5304,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-23T05:10:00.000Z",
+    "start": "2026-12-24T05:10:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
     "herhaling": true
@@ -5544,7 +5588,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-23T20:30:00.000Z",
+    "start": "2026-12-23T20:35:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -5580,7 +5624,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-23T20:30:00.000Z",
+    "start": "2026-12-23T20:35:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
