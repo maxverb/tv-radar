@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-24T12:24:57.458Z",
+ "gemaakt": "2026-12-24T20:38:22.474Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 10,
-   "melding": "4 van 4 bronnen bereikbaar, 10 nieuwe artikelen gelezen",
-   "op": "2026-12-24T12:24:57.458Z"
+   "aantal": 2,
+   "melding": "4 van 4 bronnen bereikbaar, 2 nieuwe artikelen gelezen",
+   "op": "2026-12-24T20:38:22.474Z"
   },
   {
    "id": "deelnemers",
@@ -55,30 +55,30 @@
    "ok": true,
    "aantal": 47,
    "melding": "47 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-24T12:24:57.458Z"
+   "op": "2026-12-24T20:38:22.474Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 21,
-   "melding": "21 nieuwe uitzendingen doorzocht, bij 42 is er (nog) geen ondertitel",
-   "op": "2026-12-24T12:24:57.458Z"
+   "aantal": 24,
+   "melding": "24 nieuwe uitzendingen doorzocht, bij 27 is er (nog) geen ondertitel",
+   "op": "2026-12-24T20:38:22.474Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2605,
-   "melding": "2605 uitzendingen gelezen",
-   "op": "2026-12-24T12:24:57.458Z"
+   "aantal": 2556,
+   "melding": "2556 uitzendingen gelezen, 1 pagina's mislukt",
+   "op": "2026-12-24T20:38:22.474Z"
   }
  ],
  "telling": {
-  "beoordeeld": 6,
-  "nieuw": 2,
-  "moment": 1,
-  "dubbel": 5,
+  "beoordeeld": 3,
+  "nieuw": 0,
+  "moment": 0,
+  "dubbel": 3,
   "uitgesteld": 0,
   "aanroepen": 0
  },
@@ -409,7 +409,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-24T14:20:00.000Z",
+    "start": "2026-12-25T15:20:00.000Z",
     "zender": "NPO 1",
     "titel": "Noord-Zuid-Oost-West",
     "herhaling": false
@@ -483,12 +483,7 @@
      "tijdcode": "4:46"
     }
    ],
-   "volgende": {
-    "start": "2026-12-24T12:10:00.000Z",
-    "zender": "NPO 1",
-    "titel": "3FM Serious Request update",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -546,7 +541,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-24T18:15:00.000Z",
+    "start": "2026-12-25T18:15:00.000Z",
     "zender": "NPO 2",
     "titel": "Waku waku",
     "herhaling": false
@@ -1187,7 +1182,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-24T14:20:00.000Z",
+    "start": "2026-12-25T15:20:00.000Z",
     "zender": "NPO 1",
     "titel": "Noord-Zuid-Oost-West",
     "herhaling": false
@@ -1236,7 +1231,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-24T14:20:00.000Z",
+    "start": "2026-12-25T15:20:00.000Z",
     "zender": "NPO 1",
     "titel": "Noord-Zuid-Oost-West",
     "herhaling": false
@@ -1650,12 +1645,7 @@
      "tijdcode": "8:29"
     }
    ],
-   "volgende": {
-    "start": "2026-12-24T13:15:00.000Z",
-    "zender": "NPO 1",
-    "titel": "TV monument",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -2214,7 +2204,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-24T17:25:00.000Z",
+    "start": "2026-12-25T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": false
@@ -2707,7 +2697,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-26T17:15:00.000Z",
+    "start": "2026-12-26T17:10:00.000Z",
     "zender": "NPO 1",
     "titel": "Meer dan verwacht",
     "herhaling": false
@@ -3067,12 +3057,7 @@
      "tijdcode": "8:14"
     }
    ],
-   "volgende": {
-    "start": "2026-12-24T12:10:00.000Z",
-    "zender": "NPO 1",
-    "titel": "3FM Serious Request update",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -3347,7 +3332,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-26T21:25:00.000Z",
+    "start": "2026-12-26T21:30:00.000Z",
     "zender": "NPO 1",
     "titel": "Golden Earring - One last night",
     "herhaling": true
@@ -3422,7 +3407,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-24T17:45:00.000Z",
+    "start": "2026-12-28T17:45:00.000Z",
     "zender": "NPO 2",
     "titel": "Het klokhuis",
     "herhaling": false
@@ -3488,12 +3473,7 @@
      "tijdcode": "25:52"
     }
    ],
-   "volgende": {
-    "start": "2026-12-24T13:15:00.000Z",
-    "zender": "NPO 1",
-    "titel": "TV monument",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -3631,7 +3611,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-24T20:50:00.000Z",
+    "start": "2026-12-25T20:35:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -3703,10 +3683,10 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-24T19:28:00.000Z",
+    "start": "2026-12-25T16:08:00.000Z",
     "zender": "SBS6",
     "titel": "Oh oh Kerst",
-    "herhaling": false
+    "herhaling": true
    },
    "status": "genoemd"
   },
@@ -3924,12 +3904,7 @@
      "tijdcode": null
     }
    ],
-   "volgende": {
-    "start": "2026-12-24T13:59:00.000Z",
-    "zender": "RTL 4",
-    "titel": "Renze",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -4314,12 +4289,7 @@
      "tijdcode": "1:34"
     }
    ],
-   "volgende": {
-    "start": "2026-12-24T13:15:00.000Z",
-    "zender": "NPO 1",
-    "titel": "TV monument",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -5182,7 +5152,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-24T17:25:00.000Z",
+    "start": "2026-12-25T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": false
@@ -5726,12 +5696,7 @@
      "tijdcode": null
     }
    ],
-   "volgende": {
-    "start": "2026-12-24T13:59:00.000Z",
-    "zender": "RTL 4",
-    "titel": "Renze",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -5793,12 +5758,7 @@
      "tijdcode": "3:38"
     }
    ],
-   "volgende": {
-    "start": "2026-12-24T19:10:00.000Z",
-    "zender": "NPO 3",
-    "titel": "Boerderij Van Dorst kerstspecial",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -5897,7 +5857,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-24T17:25:00.000Z",
+    "start": "2026-12-25T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": false
@@ -6114,7 +6074,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-24T20:50:00.000Z",
+    "start": "2026-12-25T20:35:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -6150,7 +6110,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-24T20:50:00.000Z",
+    "start": "2026-12-25T20:35:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -8273,7 +8233,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-26T17:15:00.000Z",
+    "start": "2026-12-26T17:10:00.000Z",
     "zender": "NPO 1",
     "titel": "Meer dan verwacht",
     "herhaling": false
@@ -8345,7 +8305,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-26T17:15:00.000Z",
+    "start": "2026-12-26T17:10:00.000Z",
     "zender": "NPO 1",
     "titel": "Meer dan verwacht",
     "herhaling": false
@@ -8412,7 +8372,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-24T17:25:00.000Z",
+    "start": "2026-12-25T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": false
@@ -8448,7 +8408,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-24T17:45:00.000Z",
+    "start": "2026-12-28T17:45:00.000Z",
     "zender": "NPO 2",
     "titel": "Het klokhuis",
     "herhaling": false
