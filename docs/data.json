@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-23T20:39:47.201Z",
+ "gemaakt": "2026-12-24T01:55:27.986Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 6,
-   "melding": "4 van 4 bronnen bereikbaar, 6 nieuwe artikelen gelezen",
-   "op": "2026-12-23T20:39:47.201Z"
+   "aantal": 2,
+   "melding": "4 van 4 bronnen bereikbaar, 2 nieuwe artikelen gelezen",
+   "op": "2026-12-24T01:55:27.986Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,168 @@
    "ok": true,
    "aantal": 47,
    "melding": "47 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-23T20:39:47.201Z"
+   "op": "2026-12-24T01:55:27.986Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 25,
-   "melding": "25 nieuwe uitzendingen doorzocht, bij 28 is er (nog) geen ondertitel",
-   "op": "2026-12-23T20:39:47.201Z"
+   "aantal": 6,
+   "melding": "6 nieuwe uitzendingen doorzocht, bij 29 is er (nog) geen ondertitel",
+   "op": "2026-12-24T01:55:27.986Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2627,
-   "melding": "2627 uitzendingen gelezen",
-   "op": "2026-12-23T20:39:47.201Z"
+   "aantal": 2605,
+   "melding": "2605 uitzendingen gelezen",
+   "op": "2026-12-24T01:55:27.986Z"
   }
  ],
  "telling": {
-  "beoordeeld": 11,
-  "nieuw": 8,
-  "moment": 3,
+  "beoordeeld": 4,
+  "nieuw": 4,
+  "moment": 0,
   "dubbel": 1,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "rijnmond|rotterdam|de verwondering",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "De verwondering",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-24T01:55:27.986Z",
+   "bijgewerkt": "2026-12-24T01:55:27.986Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-24T01:55:27.986Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "rwerken. Maar ik had wel meteen, toen ik in de auto terug naar huis zat... want dit is in Rotterdam, daar zit een specialistisch centrum... dat ik dacht: Oké, maar dit gaat niet betekenen dat ik nu…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/de-verwondering/seizoen-12_1/de-verwondering_126",
+     "titel": "De verwondering",
+     "uitzending": "2026-12-23T21:40:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "2:09"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-30T21:40:00.000Z",
+    "zender": "NPO 2",
+    "titel": "De verwondering",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|npo doc gebroken hart",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Sophia Kinderziekenhuis",
+   "persoon": null,
+   "programma": "NPO Doc: Gebroken Hart",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-24T01:55:27.986Z",
+   "bijgewerkt": "2026-12-24T01:55:27.986Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-24T01:55:27.986Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "30 moet ik, eh... Moet ik het gedaan hebben. (ze zucht) Oké, guys, we gaan weer mee naar Sophia Kinderziekenhuis vanaf Almelo. Nu even twee uurtjes in de trein zitten. Overgestapt in Gouda, en dit…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/npo-doc_1/seizoen-1/npo-doc-gebroken-hart",
+     "titel": "NPO Doc: Gebroken Hart",
+     "uitzending": "2026-12-23T22:10:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "4:11"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|gouda|npo doc gebroken hart",
+   "omroep": "west",
+   "gemeente": "Gouda",
+   "plaats": "Gouda",
+   "persoon": null,
+   "programma": "NPO Doc: Gebroken Hart",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-24T01:55:27.986Z",
+   "bijgewerkt": "2026-12-24T01:55:27.986Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-24T01:55:27.986Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ia Kinderziekenhuis vanaf Almelo. Nu even twee uurtjes in de trein zitten. Overgestapt in Gouda, en dit is het prachtige uitzicht vanuit de trein. Dan ben je om 7 uur 40 op Rotterdam Centraal en…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/npo-doc_1/seizoen-1/npo-doc-gebroken-hart",
+     "titel": "NPO Doc: Gebroken Hart",
+     "uitzending": "2026-12-23T22:10:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "4:11"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|ahoy zingt de nijs",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Ahoy",
+   "persoon": null,
+   "programma": "Ahoy zingt De Nijs",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-24T01:55:27.986Z",
+   "bijgewerkt": "2026-12-24T01:55:27.986Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-24T01:55:27.986Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Ahoy zingt De Nijs. In een uitverkocht Ahoy Rotterdam brengen tal van Nederlandse artiesten een eerbetoon aan Rob de Nijs en zijn.",
+     "citaat": "",
+     "bron": "Tv-gids NPO 2",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/npo2",
+     "titel": "Ahoy zingt De Nijs",
+     "uitzending": "2026-12-31T21:45:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-31T21:45:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Ahoy zingt De Nijs",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "west|den haag|noord zuid oost west",
    "omroep": "west",
@@ -753,7 +887,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-23T23:10:00.000Z",
+    "start": "2026-12-25T00:30:00.000Z",
     "zender": "NPO 2",
     "titel": "De nachtzoen",
     "herhaling": true
@@ -3422,7 +3556,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-23T20:35:00.000Z",
+    "start": "2026-12-24T20:50:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -3542,7 +3676,12 @@
      "tijdcode": "31:48"
     }
    ],
-   "volgende": null,
+   "volgende": {
+    "start": "2026-12-31T15:40:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Tijd voor MAX oudejaarsshow",
+    "herhaling": false
+   },
    "status": "genoemd"
   },
   {
@@ -3711,7 +3850,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-23T21:07:00.000Z",
+    "start": "2026-12-24T13:59:00.000Z",
     "zender": "RTL 4",
     "titel": "Renze",
     "herhaling": true
@@ -4198,7 +4337,12 @@
      "tijdcode": "1:04"
     }
    ],
-   "volgende": null,
+   "volgende": {
+    "start": "2026-12-31T18:50:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Met het mes op tafel",
+    "herhaling": false
+   },
    "status": "genoemd"
   },
   {
@@ -4229,7 +4373,12 @@
      "tijdcode": "1:04"
     }
    ],
-   "volgende": null,
+   "volgende": {
+    "start": "2026-12-31T18:50:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Met het mes op tafel",
+    "herhaling": false
+   },
    "status": "genoemd"
   },
   {
@@ -4260,7 +4409,12 @@
      "tijdcode": "1:04"
     }
    ],
-   "volgende": null,
+   "volgende": {
+    "start": "2026-12-31T18:50:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Met het mes op tafel",
+    "herhaling": false
+   },
    "status": "genoemd"
   },
   {
@@ -4291,7 +4445,12 @@
      "tijdcode": "1:04"
     }
    ],
-   "volgende": null,
+   "volgende": {
+    "start": "2026-12-31T18:50:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Met het mes op tafel",
+    "herhaling": false
+   },
    "status": "genoemd"
   },
   {
@@ -4681,7 +4840,12 @@
      "tijdcode": "2:10"
     }
    ],
-   "volgende": null,
+   "volgende": {
+    "start": "2026-12-31T15:40:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Tijd voor MAX oudejaarsshow",
+    "herhaling": false
+   },
    "status": "genoemd"
   },
   {
@@ -5488,7 +5652,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-23T21:07:00.000Z",
+    "start": "2026-12-24T13:59:00.000Z",
     "zender": "RTL 4",
     "titel": "Renze",
     "herhaling": true
@@ -5875,7 +6039,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-23T20:35:00.000Z",
+    "start": "2026-12-24T20:50:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -5911,7 +6075,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-23T20:35:00.000Z",
+    "start": "2026-12-24T20:50:00.000Z",
     "zender": "NPO 1",
     "titel": "De grote Top 2000 quiz",
     "herhaling": false
@@ -7470,7 +7634,12 @@
      "tijdcode": "0:38"
     }
    ],
-   "volgende": null,
+   "volgende": {
+    "start": "2026-12-31T20:15:00.000Z",
+    "zender": "NPO 2",
+    "titel": "2 voor 12 oudejaarsspecial",
+    "herhaling": false
+   },
    "status": "genoemd"
   },
   {
