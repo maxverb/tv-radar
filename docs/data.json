@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-26T11:39:04.451Z",
+ "gemaakt": "2026-12-26T19:24:19.518Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 8,
-   "melding": "4 van 4 bronnen bereikbaar, 8 nieuwe artikelen gelezen",
-   "op": "2026-12-26T11:39:04.451Z"
+   "aantal": 2,
+   "melding": "4 van 4 bronnen bereikbaar, 2 nieuwe artikelen gelezen",
+   "op": "2026-12-26T19:24:19.518Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,256 @@
    "ok": true,
    "aantal": 47,
    "melding": "47 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-26T11:39:04.451Z"
+   "op": "2026-12-26T19:24:19.518Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 7,
-   "melding": "7 nieuwe uitzendingen doorzocht, bij 39 is er (nog) geen ondertitel",
-   "op": "2026-12-26T11:39:04.451Z"
+   "aantal": 17,
+   "melding": "17 nieuwe uitzendingen doorzocht, bij 26 is er (nog) geen ondertitel",
+   "op": "2026-12-26T19:24:19.518Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2539,
-   "melding": "2539 uitzendingen gelezen",
-   "op": "2026-12-26T11:39:04.451Z"
+   "aantal": 2538,
+   "melding": "2538 uitzendingen gelezen",
+   "op": "2026-12-26T19:24:19.518Z"
   }
  ],
  "telling": {
-  "beoordeeld": 1,
-  "nieuw": 0,
-  "moment": 0,
-  "dubbel": 2,
+  "beoordeeld": 3,
+  "nieuw": 2,
+  "moment": 3,
+  "dubbel": 0,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "rijnmond|voorne aan zee|meer dan verwacht",
+   "omroep": "rijnmond",
+   "gemeente": "Voorne aan Zee",
+   "plaats": "Hellevoetsluis",
+   "persoon": null,
+   "programma": "Meer dan verwacht",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-13T00:40:02.060Z",
+   "bijgewerkt": "2026-12-26T19:24:19.518Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-13T00:40:02.060Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Meer dan verwacht. In Hellevoetsluis is het feest, want Hope, Faith en Charity worden 4 jaar.",
+     "citaat": "",
+     "bron": "Tv-gids NPO 1",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/npo1",
+     "titel": "Meer dan verwacht",
+     "uitzending": "2026-12-19T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-13T00:40:02.060Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Meer dan verwacht. In Hellevoetsluis is het feest, want Hope, Faith en Charity worden 4 jaar.",
+     "citaat": "",
+     "bron": "Tv-gids NPO 1",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/npo1",
+     "titel": "Meer dan verwacht",
+     "uitzending": "2026-12-20T06:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-26T19:24:19.518Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ang. Ik neem je tas mee. Ja, goed. En dan omhoog. En omhoog. Woehoe! Goed zo, Charity! In Hellevoetsluis zijn de cadeaus uitgepakt... de verjaardagsliedjes gezongen en is het dus nu tijd voor taart.…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/meer-dan-verwacht/seizoen-3/nieuwe-hoofdstukken",
+     "titel": "Meer dan verwacht",
+     "uitzending": "2026-12-26T17:10:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "8:21"
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-01T06:15:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Meer dan verwacht",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|lisse|meer dan verwacht",
+   "omroep": "west",
+   "gemeente": "Lisse",
+   "plaats": "Lisse",
+   "persoon": null,
+   "programma": "Meer dan verwacht",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-13T00:40:02.060Z",
+   "bijgewerkt": "2026-12-26T19:24:19.518Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-13T00:40:02.060Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Meer dan verwacht. Decemberdrukte. De feestdagen zijn begonnen. In Lisse kunnen Ivy, Mae en Nova hun enthousiasme nauwelijks bedwingen, want ze gaan op bezoek bij de stoomboot van Sinterklaas.",
+     "citaat": "",
+     "bron": "NPO-gids NPO 1",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Meer dan verwacht",
+     "uitzending": "2026-12-13T05:35:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-26T19:24:19.518Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ed verdeeld. Melissa zorgt voor de meisjes en Ben voor de vracht. Amai, nee! Let's go! In Lisse is het moment eindelijk daar. Tijdens haar privézwemles... zwemt Ivy als laatste van de drie meisjes…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/meer-dan-verwacht/seizoen-3/nieuwe-hoofdstukken",
+     "titel": "Meer dan verwacht",
+     "uitzending": "2026-12-26T17:10:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "8:21"
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-01T06:15:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Meer dan verwacht",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|zappsport",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Zappsport",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-19T19:06:30.818Z",
+   "bijgewerkt": "2026-12-26T19:24:19.518Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-19T19:06:30.818Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "te stewardess van Nederland. Ze werd dit jaar Nederlands kampioen tijdens de marathon van Rotterdam. En ze won de marathon van Vancouver. Ik had nooit verwacht dat zoiets erin zou zitten. Ik zeg…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/zappsport_1/seizoen-1/zappsport_1373",
+     "titel": "Zappsport",
+     "uitzending": "2026-12-19T17:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "0:32"
+    },
+    {
+     "gezien": "2026-12-26T19:24:19.518Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ngen zien? Zeker. Zetten wij muziek eronder. Succes. Is goed. Live vanuit topsportcentrum Rotterdam is hier Sanna, whoe! Let's go. Let's go. Wauw. (gejoel) Yeah! Woehoe! Gefeliciteerd! Een van mijn…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/zappsport_1/seizoen-1/zappsport_1374",
+     "titel": "Zappsport",
+     "uitzending": "2026-12-26T17:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "7:42"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-27T12:20:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Zappsport",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|pokerface",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Haagse",
+   "persoon": null,
+   "programma": "Pokerface",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-26T19:24:19.518Z",
+   "bijgewerkt": "2026-12-26T19:24:19.518Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-26T19:24:19.518Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ahaa. Nick, jouw smaakpapillen zijn helemaal in orde. Hoe zit het met jouw bluf-papillen? Haagse bluf. Dat is een toetje, toch? Ja, dat ook. Maar ook net doen alsof je het weet. Aha. Met heel veel…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/pokerface_1/seizoen-3/niek-toet-lotte-van-eijk",
+     "titel": "Pokerface",
+     "uitzending": "2026-12-26T18:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "1:02"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|pokerface",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Pokerface",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-26T19:24:19.518Z",
+   "bijgewerkt": "2026-12-26T19:24:19.518Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-26T19:24:19.518Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ezellig. Waar hebben jullie een ijsje gehaald? Ik weet niet hoe de ijssalon heet, maar in Rotterdam. Oh, in Rotterdam. Oké, gezellig. En wat voor smaak ijs heb je gegeten? (zoemer) Kokos. Kokosijs.…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/pokerface_1/seizoen-3/niek-toet-lotte-van-eijk",
+     "titel": "Pokerface",
+     "uitzending": "2026-12-26T18:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "1:02"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
   {
    "sleutel": "rijnmond|rotterdam|de grote top 2000 quiz",
    "omroep": "rijnmond",
@@ -3128,10 +3350,10 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-26T17:10:00.000Z",
+    "start": "2027-01-01T06:15:00.000Z",
     "zender": "NPO 1",
     "titel": "Meer dan verwacht",
-    "herhaling": false
+    "herhaling": true
    },
    "status": "genoemd"
   },
@@ -3355,42 +3577,6 @@
     }
    ],
    "volgende": null,
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "rijnmond|rotterdam|zappsport",
-   "omroep": "rijnmond",
-   "gemeente": "Rotterdam",
-   "plaats": "Rotterdam",
-   "persoon": null,
-   "programma": "Zappsport",
-   "zender": "NPO 2",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-19T19:06:30.818Z",
-   "bijgewerkt": "2026-12-19T19:06:30.818Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-19T19:06:30.818Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "te stewardess van Nederland. Ze werd dit jaar Nederlands kampioen tijdens de marathon van Rotterdam. En ze won de marathon van Vancouver. Ik had nooit verwacht dat zoiets erin zou zitten. Ik zeg…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/zappsport_1/seizoen-1/zappsport_1373",
-     "titel": "Zappsport",
-     "uitzending": "2026-12-19T17:15:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "0:32"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-26T17:20:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Zappsport",
-    "herhaling": true
-   },
    "status": "genoemd"
   },
   {
@@ -8541,55 +8727,6 @@
    "status": "genoemd"
   },
   {
-   "sleutel": "rijnmond|voorne aan zee|meer dan verwacht",
-   "omroep": "rijnmond",
-   "gemeente": "Voorne aan Zee",
-   "plaats": "Hellevoetsluis",
-   "persoon": null,
-   "programma": "Meer dan verwacht",
-   "zender": "NPO 1",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-13T00:40:02.060Z",
-   "bijgewerkt": "2026-12-13T00:40:02.060Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-13T00:40:02.060Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Meer dan verwacht. In Hellevoetsluis is het feest, want Hope, Faith en Charity worden 4 jaar.",
-     "citaat": "",
-     "bron": "Tv-gids NPO 1",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/npo1",
-     "titel": "Meer dan verwacht",
-     "uitzending": "2026-12-19T18:05:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-13T00:40:02.060Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Meer dan verwacht. In Hellevoetsluis is het feest, want Hope, Faith en Charity worden 4 jaar.",
-     "citaat": "",
-     "bron": "Tv-gids NPO 1",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/npo1",
-     "titel": "Meer dan verwacht",
-     "uitzending": "2026-12-20T06:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-26T17:10:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Meer dan verwacht",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
    "sleutel": "rijnmond|gorinchem|nederland zingt",
    "omroep": "rijnmond",
    "gemeente": "Gorinchem",
@@ -8621,42 +8758,6 @@
     "start": "2026-12-26T21:30:00.000Z",
     "zender": "NPO 2",
     "titel": "Nederland zingt",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "west|lisse|meer dan verwacht",
-   "omroep": "west",
-   "gemeente": "Lisse",
-   "plaats": "Lisse",
-   "persoon": null,
-   "programma": "Meer dan verwacht",
-   "zender": "NPO 1",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-13T00:40:02.060Z",
-   "bijgewerkt": "2026-12-13T00:40:02.060Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-13T00:40:02.060Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Meer dan verwacht. Decemberdrukte. De feestdagen zijn begonnen. In Lisse kunnen Ivy, Mae en Nova hun enthousiasme nauwelijks bedwingen, want ze gaan op bezoek bij de stoomboot van Sinterklaas.",
-     "citaat": "",
-     "bron": "NPO-gids NPO 1",
-     "soort": "gids",
-     "url": "https://npo.nl/start/gids",
-     "titel": "Meer dan verwacht",
-     "uitzending": "2026-12-13T05:35:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-26T17:10:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Meer dan verwacht",
     "herhaling": false
    },
    "status": "genoemd"
