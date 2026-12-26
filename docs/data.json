@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-26T01:46:42.315Z",
+ "gemaakt": "2026-12-26T11:39:04.451Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 1,
-   "melding": "4 van 4 bronnen bereikbaar, 1 nieuwe artikelen gelezen",
-   "op": "2026-12-26T01:46:42.315Z"
+   "aantal": 8,
+   "melding": "4 van 4 bronnen bereikbaar, 8 nieuwe artikelen gelezen",
+   "op": "2026-12-26T11:39:04.451Z"
   },
   {
    "id": "deelnemers",
@@ -55,15 +55,15 @@
    "ok": true,
    "aantal": 47,
    "melding": "47 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-26T01:46:42.315Z"
+   "op": "2026-12-26T11:39:04.451Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 5,
-   "melding": "5 nieuwe uitzendingen doorzocht, bij 28 is er (nog) geen ondertitel",
-   "op": "2026-12-26T01:46:42.315Z"
+   "aantal": 7,
+   "melding": "7 nieuwe uitzendingen doorzocht, bij 39 is er (nog) geen ondertitel",
+   "op": "2026-12-26T11:39:04.451Z"
   },
   {
    "id": "gids",
@@ -71,14 +71,14 @@
    "ok": true,
    "aantal": 2539,
    "melding": "2539 uitzendingen gelezen",
-   "op": "2026-12-26T01:46:42.315Z"
+   "op": "2026-12-26T11:39:04.451Z"
   }
  ],
  "telling": {
-  "beoordeeld": 6,
-  "nieuw": 5,
-  "moment": 1,
-  "dubbel": 1,
+  "beoordeeld": 1,
+  "nieuw": 0,
+  "moment": 0,
+  "dubbel": 2,
   "uitgesteld": 0,
   "aanroepen": 0
  },
@@ -155,12 +155,7 @@
      "tijdcode": "13:03"
     }
    ],
-   "volgende": {
-    "start": "2026-12-26T08:40:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Het kerstfamiliediner",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -191,12 +186,7 @@
      "tijdcode": "13:03"
     }
    ],
-   "volgende": {
-    "start": "2026-12-26T08:40:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Het kerstfamiliediner",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -335,12 +325,7 @@
      "tijdcode": "0:55"
     }
    ],
-   "volgende": {
-    "start": "2026-12-26T07:30:00.000Z",
-    "zender": "NPO 1",
-    "titel": "MAX Kerstconcert",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -2863,12 +2848,7 @@
      "tijdcode": "1:10:46"
     }
    ],
-   "volgende": {
-    "start": "2026-12-26T09:50:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Scrooge live",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
