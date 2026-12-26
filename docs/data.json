@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-25T20:32:25.832Z",
+ "gemaakt": "2026-12-26T01:46:42.315Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 2,
-   "melding": "4 van 4 bronnen bereikbaar, 2 nieuwe artikelen gelezen",
-   "op": "2026-12-25T20:32:25.832Z"
+   "aantal": 1,
+   "melding": "4 van 4 bronnen bereikbaar, 1 nieuwe artikelen gelezen",
+   "op": "2026-12-26T01:46:42.315Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,258 @@
    "ok": true,
    "aantal": 47,
    "melding": "47 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-25T20:32:25.832Z"
+   "op": "2026-12-26T01:46:42.315Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 20,
-   "melding": "20 nieuwe uitzendingen doorzocht, bij 30 is er (nog) geen ondertitel",
-   "op": "2026-12-25T20:32:25.832Z"
+   "aantal": 5,
+   "melding": "5 nieuwe uitzendingen doorzocht, bij 28 is er (nog) geen ondertitel",
+   "op": "2026-12-26T01:46:42.315Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2561,
-   "melding": "2561 uitzendingen gelezen",
-   "op": "2026-12-25T20:32:25.832Z"
+   "aantal": 2539,
+   "melding": "2539 uitzendingen gelezen",
+   "op": "2026-12-26T01:46:42.315Z"
   }
  ],
  "telling": {
-  "beoordeeld": 1,
-  "nieuw": 1,
-  "moment": 0,
-  "dubbel": 0,
+  "beoordeeld": 6,
+  "nieuw": 5,
+  "moment": 1,
+  "dubbel": 1,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "rijnmond|rotterdam|de grote top 2000 quiz",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "De Grote Top 2000 quiz",
+   "zender": "NPO 3",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-13T19:54:24.000Z",
+   "bijgewerkt": "2026-12-26T01:46:42.315Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-13T19:54:24.000Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "an het Songfestival. In welke stad werd dat gehouden? Misschien was het wel in Nederland. Rotterdam, toch? Dat is goed. Ze werd tweede. Een andere act waar we in 2021 muzikaal mee kennis maakten...…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/top-2000-quiz/seizoen-85_1/de-grote-top-2000-quiz_2",
+     "titel": "De Grote Top 2000 quiz",
+     "uitzending": "2026-12-13T00:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "43:20"
+    },
+    {
+     "gezien": "2026-12-26T01:46:42.315Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "*17 miljoen mensen Wie zong dit samen met Snelle... in de eerste coronamaand in een lege Ahoy? Ik dacht 15 miljoen, dat had ik wel geweten. Dit... Nu zeggen. Wanneer was het, 2020? Nu zeggen. Maan.…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/top-2000-quiz/seizoen-85_1/de-grote-top-2000-quiz_19",
+     "titel": "De Grote Top 2000 quiz",
+     "uitzending": "2026-12-25T20:35:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "44:18"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|het kerstfamiliediner",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Het Kerstfamiliediner",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-26T01:46:42.315Z",
+   "bijgewerkt": "2026-12-26T01:46:42.315Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-26T01:46:42.315Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ons... om ons zoontje van drie jaar te verzorgen. En die rest heen en weer voor ons. Van? Den Haag naar Haarlem. Ik woon in Haarlem. Ja. En die is echt de derde opvoeder van m'n zoon. Oké, dat…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/het-kerstfamliediner/seizoen-2/het-kerstfamiliediner",
+     "titel": "Het Kerstfamiliediner",
+     "uitzending": "2026-12-25T19:25:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "13:03"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-26T08:40:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Het kerstfamiliediner",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|het kerstfamiliediner",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Het Kerstfamiliediner",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-26T01:46:42.315Z",
+   "bijgewerkt": "2026-12-26T01:46:42.315Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-26T01:46:42.315Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "lijk gesteund? Ja, eigenlijk in alles, in heel mijn ziek zijn. Ze is me komen bezoeken in Rotterdam in het ziekenhuis. In de revalidatiekliniek, ze heeft voor m'n hond gezorgd... ze hield thuis de…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/het-kerstfamliediner/seizoen-2/het-kerstfamiliediner",
+     "titel": "Het Kerstfamiliediner",
+     "uitzending": "2026-12-25T19:25:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "13:03"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-26T08:40:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Het kerstfamiliediner",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|het roer om",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdamse",
+   "persoon": null,
+   "programma": "Het roer om",
+   "zender": "SBS6",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-26T01:46:42.315Z",
+   "bijgewerkt": "2026-12-26T01:46:42.315Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-26T01:46:42.315Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Het roer om. De Rotterdamse Pauline en John verhuizen met hun 24 huisdieren naar een afgelegen huisje zonder stroom, water en...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Het roer om",
+     "uitzending": "2027-01-02T11:35:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-02T11:35:00.000Z",
+    "zender": "SBS6",
+    "titel": "Het roer om",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|het echte leven in de dierentuin",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Het echte leven in de dierentuin",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-26T01:46:42.315Z",
+   "bijgewerkt": "2026-12-26T01:46:42.315Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-26T01:46:42.315Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "n in de dierentuin. Er komen drie koala's naar de dierentuin van Rhenen. Bij de bizons in Rotterdam is er een geboortegolf.",
+     "citaat": "",
+     "bron": "NPO-gids NPO 1",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Het echte leven in de dierentuin",
+     "uitzending": "2027-01-02T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-02T12:10:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Het echte leven in de dierentuin",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|blauw",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Scheveningen",
+   "persoon": null,
+   "programma": "Blauw",
+   "zender": "NPO 3",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-26T01:46:42.315Z",
+   "bijgewerkt": "2026-12-26T01:46:42.315Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-26T01:46:42.315Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "nne op de proef gesteld tijdens een chaotische Koningsnacht. David laat zijn werk zien op Scheveningen.",
+     "citaat": "",
+     "bron": "NPO-gids NPO 3",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Blauw",
+     "uitzending": "2027-01-02T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-02T18:05:00.000Z",
+    "zender": "NPO 3",
+    "titel": "Blauw",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "west|den haag|max kerstconcert 2026",
    "omroep": "west",
@@ -112,7 +336,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-26T00:45:00.000Z",
+    "start": "2026-12-26T07:30:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX Kerstconcert",
     "herhaling": true
@@ -285,7 +509,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-25T23:40:00.000Z",
+    "start": "2026-12-27T00:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De nachtzoen",
     "herhaling": true
@@ -1233,7 +1457,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-27T17:30:00.000Z",
+    "start": "2026-12-27T17:38:00.000Z",
     "zender": "RTL 5",
     "titel": "P.I. Haaglanden",
     "herhaling": true
@@ -3801,12 +4025,7 @@
      "tijdcode": "12:47"
     }
    ],
-   "volgende": {
-    "start": "2026-12-25T20:35:00.000Z",
-    "zender": "NPO 1",
-    "titel": "De grote Top 2000 quiz",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -6237,42 +6456,6 @@
    "status": "genoemd"
   },
   {
-   "sleutel": "rijnmond|rotterdam|de grote top 2000 quiz",
-   "omroep": "rijnmond",
-   "gemeente": "Rotterdam",
-   "plaats": "Rotterdam",
-   "persoon": null,
-   "programma": "De Grote Top 2000 quiz",
-   "zender": "NPO 3",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-13T19:54:24.000Z",
-   "bijgewerkt": "2026-12-13T19:54:24.000Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-13T19:54:24.000Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "an het Songfestival. In welke stad werd dat gehouden? Misschien was het wel in Nederland. Rotterdam, toch? Dat is goed. Ze werd tweede. Een andere act waar we in 2021 muzikaal mee kennis maakten...…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/top-2000-quiz/seizoen-85_1/de-grote-top-2000-quiz_2",
-     "titel": "De Grote Top 2000 quiz",
-     "uitzending": "2026-12-13T00:00:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "43:20"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-25T20:35:00.000Z",
-    "zender": "NPO 1",
-    "titel": "De grote Top 2000 quiz",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
    "sleutel": "rijnmond|hendrik ido ambacht|de grote top 2000 quiz",
    "omroep": "rijnmond",
    "gemeente": "Hendrik-Ido-Ambacht",
@@ -6300,12 +6483,7 @@
      "tijdcode": "27:15"
     }
    ],
-   "volgende": {
-    "start": "2026-12-25T20:35:00.000Z",
-    "zender": "NPO 1",
-    "titel": "De grote Top 2000 quiz",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -8238,9 +8416,9 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-26T16:40:00.000Z",
+    "start": "2027-01-02T17:05:00.000Z",
     "zender": "NPO 2",
-    "titel": "Klaas kan alles winterspecial",
+    "titel": "Klaas kan alles",
     "herhaling": true
    },
    "status": "genoemd"
