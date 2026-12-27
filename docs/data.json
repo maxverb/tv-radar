@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-27T11:45:52.066Z",
+ "gemaakt": "2026-12-27T19:43:13.070Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 8,
-   "melding": "4 van 4 bronnen bereikbaar, 8 nieuwe artikelen gelezen",
-   "op": "2026-12-27T11:45:52.066Z"
+   "aantal": 2,
+   "melding": "4 van 4 bronnen bereikbaar, 2 nieuwe artikelen gelezen",
+   "op": "2026-12-27T19:43:13.070Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,194 @@
    "ok": true,
    "aantal": 47,
    "melding": "47 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-27T11:45:52.066Z"
+   "op": "2026-12-27T19:43:13.070Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 23,
-   "melding": "23 nieuwe uitzendingen doorzocht, bij 41 is er (nog) geen ondertitel",
-   "op": "2026-12-27T11:45:52.066Z"
+   "aantal": 17,
+   "melding": "17 nieuwe uitzendingen doorzocht, bij 22 is er (nog) geen ondertitel",
+   "op": "2026-12-27T19:43:13.070Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2563,
-   "melding": "2563 uitzendingen gelezen",
-   "op": "2026-12-27T11:45:52.066Z"
+   "aantal": 2562,
+   "melding": "2562 uitzendingen gelezen",
+   "op": "2026-12-27T19:43:13.070Z"
   }
  ],
  "telling": {
-  "beoordeeld": 3,
+  "beoordeeld": 5,
   "nieuw": 3,
-  "moment": 0,
-  "dubbel": 0,
+  "moment": 1,
+  "dubbel": 1,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "west|den haag|taarten van babel",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Taarten van Babel",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-13T00:40:02.060Z",
+   "bijgewerkt": "2026-12-27T19:43:13.070Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-13T00:40:02.060Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Babel. Amir maakt een winterwonderlandtaart voor de vrijwilligers van de kinderkeuken in Den Haag.",
+     "citaat": "",
+     "bron": "Tv-gids NPO 2",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/npo2",
+     "titel": "Taarten van Babel",
+     "uitzending": "2026-12-20T16:45:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-16T01:07:52.952Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Babel. Amir maakt een winterwonderlandtaart voor de vrijwilligers van de kinderkeuken in Den Haag.",
+     "citaat": "",
+     "bron": "Tv-gids NPO 2",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/npo2",
+     "titel": "Taarten van Babel",
+     "uitzending": "2026-12-23T15:25:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-27T19:43:13.070Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ot. Ik heb hele grote klauwen. Nou, niet zo, hè. Grote handen, moet ik zeggen. Ik kom uit Den Haag, mevrouw. Dat is duidelijk te horen. Nou, bedankt. Dat is een compliment, toch? Weet ik niet. We…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/taarten-van-babel/seizoen-2/taarten-van-babel_14",
+     "titel": "Taarten van Babel",
+     "uitzending": "2026-12-27T16:50:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "15:58"
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-03T17:00:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Taarten van Babel",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|kipimperium jandino asporaat ligt plat waar blijft john williams",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": null,
+   "zender": null,
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-27T19:43:13.070Z",
+   "bijgewerkt": "2026-12-27T19:43:13.070Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-27T19:43:13.070Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "g toen Jandino Asporaat eind 2023 zijn eerste FC Kip-restaurant opende in het centrum van Rotterdam. De komediant vertelde al na een paar dagen dat er franchiseaanvragen waren binnengekomen uit…",
+     "citaat": "",
+     "bron": "Mediacourant",
+     "soort": "nieuws",
+     "url": "https://www.mediacourant.nl/2026/12/kipimperium-jandino-asporaat-ligt-plat-waar-blijft-john-williams/",
+     "titel": "Kipimperium Jandino Asporaat ligt plat: waar blijft John Williams?",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|nos sportjaar 2026",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "NOS Sportjaar 2026",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-27T19:43:13.070Z",
+   "bijgewerkt": "2026-12-27T19:43:13.070Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-27T19:43:13.070Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "al. Cabraaa! Ja, het is een doelpunt! Het is 2-2. Wat een goal van Sidny Lopes Cabral uit Rotterdam. Messi. En daar gaat-ie er wel in. Kopbal, het is een goal. 3-2.",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/nos-jaaroverzichten/seizoen-58/nos-sportjaar-2026",
+     "titel": "NOS Sportjaar 2026",
+     "uitzending": "2026-12-27T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "18:47"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|jeugdjournaal",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Scheveningen",
+   "persoon": null,
+   "programma": "Jeugdjournaal",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-27T19:43:13.070Z",
+   "bijgewerkt": "2026-12-27T19:43:13.070Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-27T19:43:13.070Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Jeugdjournaal. Met in deze uitzending: * Vreugdevuur Scheveningen * Brand in botenloods...",
+     "citaat": "",
+     "bron": "Tv-gids NPO 2",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/npo2",
+     "titel": "Jeugdjournaal",
+     "uitzending": "2026-12-27T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-28T18:00:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Jeugdjournaal",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "west|leiden|drama voor rolf sanchez zanger heeft erfelijke stollingsafwijking",
    "omroep": "west",
@@ -371,7 +531,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-27T17:38:00.000Z",
+    "start": "2026-12-29T19:30:00.000Z",
     "zender": "RTL 5",
     "titel": "P.I. Haaglanden",
     "herhaling": true
@@ -523,7 +683,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-27T15:30:00.000Z",
+    "start": "2027-01-03T15:00:00.000Z",
     "zender": "SBS6",
     "titel": "Nederland in beeld",
     "herhaling": false
@@ -683,7 +843,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-27T12:20:00.000Z",
+    "start": "2027-01-02T16:40:00.000Z",
     "zender": "NPO 2",
     "titel": "Zappsport",
     "herhaling": true
@@ -1052,7 +1212,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-27T13:45:00.000Z",
+    "start": "2027-01-01T16:05:00.000Z",
     "zender": "NPO 2",
     "titel": "Het grote Junior Songfestival concert",
     "herhaling": true
@@ -1101,7 +1261,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-27T13:45:00.000Z",
+    "start": "2027-01-01T16:05:00.000Z",
     "zender": "NPO 2",
     "titel": "Het grote Junior Songfestival concert",
     "herhaling": true
@@ -1212,7 +1372,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-27T13:45:00.000Z",
+    "start": "2027-01-01T16:05:00.000Z",
     "zender": "NPO 2",
     "titel": "Het grote Junior Songfestival concert",
     "herhaling": true
@@ -3559,7 +3719,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-27T16:25:00.000Z",
+    "start": "2027-01-03T16:35:00.000Z",
     "zender": "NPO 2",
     "titel": "Hein",
     "herhaling": true
@@ -5637,55 +5797,6 @@
    "status": "genoemd"
   },
   {
-   "sleutel": "west|den haag|taarten van babel",
-   "omroep": "west",
-   "gemeente": "Den Haag",
-   "plaats": "Den Haag",
-   "persoon": null,
-   "programma": "Taarten van Babel",
-   "zender": "NPO 2",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-13T00:40:02.060Z",
-   "bijgewerkt": "2026-12-16T01:07:52.952Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-13T00:40:02.060Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Babel. Amir maakt een winterwonderlandtaart voor de vrijwilligers van de kinderkeuken in Den Haag.",
-     "citaat": "",
-     "bron": "Tv-gids NPO 2",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/npo2",
-     "titel": "Taarten van Babel",
-     "uitzending": "2026-12-20T16:45:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-16T01:07:52.952Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Babel. Amir maakt een winterwonderlandtaart voor de vrijwilligers van de kinderkeuken in Den Haag.",
-     "citaat": "",
-     "bron": "Tv-gids NPO 2",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/npo2",
-     "titel": "Taarten van Babel",
-     "uitzending": "2026-12-23T15:25:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2027-01-03T17:00:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Taarten van Babel",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
    "sleutel": "west|den haag|tijd voor max",
    "omroep": "west",
    "gemeente": "Den Haag",
@@ -6950,12 +7061,7 @@
      "tijdcode": "7:23"
     }
    ],
-   "volgende": {
-    "start": "2026-12-27T17:40:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Rachel valt binnen",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
