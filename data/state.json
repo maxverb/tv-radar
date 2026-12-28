@@ -478,20 +478,20 @@
    "op": "2026-12-21T12:56:00.718Z"
   },
   "dn:https://www.ziggo.nl/entertainment/series/dutchie-shore/deelnemers": {
-   "hash": "zonder-ai:e9b26edc5222ae83",
-   "op": "2026-12-13T00:40:02.060Z"
+   "hash": "zonder-ai:a4b40428c1eb2bd9",
+   "op": "2026-12-28T14:12:33.043Z"
   },
   "dn:https://www.ziggo.nl/entertainment/series/guido-weijers/guido-weijers-de-oudejaarsconference-2026": {
-   "hash": "zonder-ai:e2812a6751fba3a8",
-   "op": "2026-12-13T00:40:02.060Z"
+   "hash": "zonder-ai:31078937940c8d5d",
+   "op": "2026-12-28T14:12:33.043Z"
   },
   "dn:https://www.ziggo.nl/entertainment/series/seks-zweet-en-tranen": {
    "hash": "zonder-ai:3096134d0d487ed3",
    "op": "2026-12-13T00:40:02.060Z"
   },
   "dn:https://www.ziggo.nl/entertainment/series/heel-holland-bakt/deelnemers": {
-   "hash": "zonder-ai:01caee64a2ec7b2d",
-   "op": "2026-12-14T22:31:41.645Z"
+   "hash": "zonder-ai:7bdfec6f86571017",
+   "op": "2026-12-28T14:12:33.043Z"
   },
   "dn:https://www.ziggo.nl/entertainment/series/het-sinterklaasjournaal/sinterklaasjournaal-2026": {
    "hash": "zonder-ai:0dbe344f0d27d594",
@@ -4550,8 +4550,8 @@
    "op": "2026-12-21T12:56:00.718Z"
   },
   "dn:https://www.ziggo.nl/entertainment/series/the-winner-takes-it-all/de-mooiste-liedjes-van-nederland": {
-   "hash": "zonder-ai:87fbe1aa84b07010",
-   "op": "2026-12-22T20:50:39.856Z"
+   "hash": "zonder-ai:42197e74369dd710",
+   "op": "2026-12-28T14:12:33.043Z"
   },
   "ot:f3361a4c-aa55-4dcd-aec7-2558403957cf": {
    "hash": "zonder-ai:fd0252ef918bb206",
@@ -4670,40 +4670,40 @@
    "op": "2026-12-21T22:36:59.505Z"
   },
   "dn:https://www.ziggo.nl/entertainment/series/toppers-in-concert/toppers-christmas-party-of-the-year": {
-   "hash": "zonder-ai:e1d6c031764be4b4",
-   "op": "2026-12-21T22:36:59.505Z"
+   "hash": "zonder-ai:a5e8da0d0450d180",
+   "op": "2026-12-28T14:12:33.043Z"
   },
   "dn:https://www.ziggo.nl/entertainment/series/oh-oh-kerst": {
-   "hash": "zonder-ai:200d510e7dc0743d",
-   "op": "2026-12-21T22:36:59.505Z"
+   "hash": "zonder-ai:6c5d59c5cb158627",
+   "op": "2026-12-28T14:12:33.043Z"
   },
   "dn:https://www.ziggo.nl/entertainment/series/het-familiediner/het-kerstfamiliediner": {
-   "hash": "zonder-ai:f971f642c9e079b0",
-   "op": "2026-12-21T22:36:59.505Z"
+   "hash": "zonder-ai:ce0972601625fafb",
+   "op": "2026-12-28T14:12:33.043Z"
   },
   "dn:https://www.ziggo.nl/entertainment/series/francis-en-de-christmas-carols": {
-   "hash": "zonder-ai:0078ef21a2e1062c",
-   "op": "2026-12-21T22:36:59.505Z"
+   "hash": "zonder-ai:4470fc4999a4b9b0",
+   "op": "2026-12-28T14:12:33.043Z"
   },
   "dn:https://www.ziggo.nl/entertainment/series/yves-berendse-ziggo-dome-2026-kijken": {
-   "hash": "zonder-ai:1f0330eedad053de",
-   "op": "2026-12-21T22:36:59.505Z"
+   "hash": "zonder-ai:68edb45a33de2ab1",
+   "op": "2026-12-28T14:12:33.043Z"
   },
   "dn:https://www.ziggo.nl/entertainment/series/een-huis-vol/een-huis-vol-2027": {
-   "hash": "zonder-ai:731400eba4bdb9e1",
-   "op": "2026-12-21T22:36:59.505Z"
+   "hash": "zonder-ai:747cddd8fcdca643",
+   "op": "2026-12-28T14:12:33.043Z"
   },
   "dn:https://www.ziggo.nl/entertainment/series/een-huis-vol/deelnemers": {
-   "hash": "zonder-ai:839b06442a834a97",
-   "op": "2026-12-21T22:36:59.505Z"
+   "hash": "zonder-ai:f37c5fafb7d974d5",
+   "op": "2026-12-28T14:12:33.043Z"
   },
   "dn:https://www.ziggo.nl/entertainment/series/nos-de-oranjes/de-oranjes-in-2026": {
    "hash": "zonder-ai:4b8a24652c15719b",
    "op": "2026-12-21T22:36:59.505Z"
   },
   "dn:https://www.ziggo.nl/entertainment/series/oudejaarsconference/de-traditie-van-de-oudejaarsconference": {
-   "hash": "zonder-ai:c40988890d892916",
-   "op": "2026-12-21T22:36:59.505Z"
+   "hash": "zonder-ai:13c7af8c7c36ffe3",
+   "op": "2026-12-28T14:12:33.043Z"
   },
   "dn:https://www.ziggo.nl/entertainment/series/ahoy-zing-de-nijs-op-tv": {
    "hash": "zonder-ai:dc5b8875dbc00198",
@@ -6896,6 +6896,214 @@
   "npogids:NPO 3:2027-01-03T23:40:00.000Z:meer dan verwacht": {
    "hash": "zonder-ai:d825fd821c40613c",
    "op": "2026-12-28T01:43:07.338Z"
+  },
+  "nw:https://www.mediacourant.nl/2026/12/erica-meiland-wil-nog-een-bioscoopfilm-maar-wil-nederland-dat-ook/": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "nw:https://www.mediacourant.nl/2026/12/ferri-somogyi-luidt-noodklok-over-jonge-talentjes-in-the-voice-kids/": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "nw:https://www.mediacourant.nl/2026/12/fidan-ekiz-50-sluit-zwangerschap-niet-uit-zou-het-mooi-vinden/": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "nw:https://www.mediacourant.nl/2026/12/bizar-jan-smit-denkt-dat-evert-santegoeds-zijn-ex-vrouw-betaalt/": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "nw:https://www.mediacourant.nl/2026/12/bb-vol-liefde-els-afgemaakt-op-sbs-6-ze-heeft-iets-goedkoops/": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "nw:https://www.mediacourant.nl/2026/12/monique-hansler-grijpt-keihard-in-ontslaat-producent-naar-huis/": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "nw:https://www.tvgids.nl/nieuws/reality/geen-liefde-wel-een-nieuw-avontuur-voor-suus-en-doete-uit-b-b-vol-liefde": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "nw:https://www.tvgids.nl/nieuws/reality/zware-tijd-voor-familie-buddenbruck-uit-een-huis-vol-dochter-lag-twee-weken-in-coma": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "nw:https://www.tvgids.nl/nieuws/actueel/geen-liefdesgeluk-voor-perry-en-julie-uit-boer-zoekt-vrouw-we-gunnen-elkaar-een-mooie-toekomst-in-de-liefde": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "nw:https://www.tvgids.nl/nieuws/actueel/pauw-de-wit-toch-nog-een-keer-op-televisie-dit-jaar": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "nw:https://www.tvgids.nl/nieuws/amusement/wie-is-de-mol-app-poule-tvgidsnl-meedoen": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:16937c9f-26a9-4571-b708-e6b966b46d8e": {
+   "hash": "geen-ondertitel",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:6e481835-b801-4085-9041-37e5947d653d": {
+   "hash": "geen-ondertitel",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:1c85ee97-04b7-4b7b-8a15-8387972f7106": {
+   "hash": "geen-ondertitel",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:b3fe951e-8d07-4760-a6aa-7bcbb1e75b3c": {
+   "hash": "geen-ondertitel",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:dda68c98-aae0-4d5e-8d4b-eb4fe24eda4b": {
+   "hash": "geen-ondertitel",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:2f737d9f-4667-404f-9e11-1adf99de0a62": {
+   "hash": "geen-ondertitel",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:92523346-dd82-4607-bcf2-e58d74c21bf0": {
+   "hash": "geen-ondertitel",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:693bb74d-21bc-440d-9b60-1b32f5dca2a8": {
+   "hash": "geen-ondertitel",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:9733f937-d552-4e8a-843d-6e06fde18263": {
+   "hash": "geen-ondertitel",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:4a1490f8-8604-4ede-a4b1-246bcf2f1b7c": {
+   "hash": "geen-ondertitel",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:5d591df1-7d7a-492d-905c-f72cf52ddcfe": {
+   "hash": "geen-ondertitel",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:d0c04ba4-32d0-4746-bfc0-4cc51622b0bc": {
+   "hash": "geen-ondertitel",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:2eb1bfef-36dc-48ad-a2ef-cabd51f7683f": {
+   "hash": "geen-ondertitel",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:73997a1c-4053-4fe0-81fa-4d09cc3aac7d": {
+   "hash": "geen-ondertitel",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:1b9fea6e-a7fa-4147-b418-846b5212e251": {
+   "hash": "geen-ondertitel",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:cc791406-d04f-4d0c-aefc-0321794cfa60": {
+   "hash": "geen-ondertitel",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:392b89ba-77e7-4a8b-93c3-9a1e6c305f44": {
+   "hash": "geen-ondertitel",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:6861d704-fb2e-44ff-9633-66958cbd7ec2": {
+   "hash": "geen-ondertitel",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:24b65dc4-09a2-432c-bce2-6cbade6ce7f6": {
+   "hash": "geen-ondertitel",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:6b39d23a-3e77-488e-b9db-02fea2c6a980": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:408af264-da8c-4c23-81e3-905d9583ab50": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:9b4e8b73-c497-4225-a6d9-255014e326d5": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:6f6e52bc-0342-4a39-93ef-334697c44fc2": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:aad910c2-dc38-410e-86ae-6a4384074e40": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:61003825-3e9c-4294-b036-3439f45180f9": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:659c30ae-484f-46ff-b961-642fb18267ed": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:d0dcfb6e-51b3-410c-a23f-298e562c7d75": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:6e0b9675-691d-42b1-ba33-b2ba31eb10af": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:977bfc5f-dd2f-47ae-b6f1-c03feeedda97": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:149b5909-0b5c-4c1b-a406-ce6a2f908579": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:333834bb-bfde-4b82-ade1-cab9656e09d6": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:d3fbd17e-e643-4929-835d-34b2c8e3f6e8": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:b5768586-56fe-4067-85c2-3d7dbf767b13": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:276bf082-d45e-4796-b751-c163ffe36231": {
+   "hash": "-",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "nw:https://www.mediacourant.nl/2026/12/overdreven-manager-gerard-joling-grijpt-in-na-vraag-over-toppers/": {
+   "hash": "zonder-ai:e211a2d74183d59a",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:edd4a590-4952-4df2-991b-08376a1c3492": {
+   "hash": "zonder-ai:cb5f3b3f01fd0619",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "ot:b243bbfc-96dd-4c98-aea6-348ee0173e08": {
+   "hash": "zonder-ai:7b7598e53c931406",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "gids:SBS6:2026-12-28T17:58:00.000Z:overtreders": {
+   "hash": "zonder-ai:4d2096d4e3954112",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "gids:SBS6:2026-12-29T11:27:00.000Z:overtreders": {
+   "hash": "zonder-ai:4d2096d4e3954112",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "gids:SBS6:2026-12-29T17:58:00.000Z:overtreders": {
+   "hash": "zonder-ai:ecfdbf5e13e1907b",
+   "op": "2026-12-28T14:12:33.043Z"
+  },
+  "gids:SBS6:2026-12-30T11:30:00.000Z:overtreders": {
+   "hash": "zonder-ai:ecfdbf5e13e1907b",
+   "op": "2026-12-28T14:12:33.043Z"
   }
  },
  "oordelen": {},
@@ -9990,7 +10198,7 @@
    "zekerheid": 1,
    "onbevestigd": true,
    "eerstGezien": "2026-12-14T09:42:17.619Z",
-   "bijgewerkt": "2026-12-14T09:42:17.619Z",
+   "bijgewerkt": "2026-12-28T14:12:33.043Z",
    "momenten": [
     {
      "gezien": "2026-12-14T09:42:17.619Z",
@@ -10004,6 +10212,19 @@
      "uitzending": "2026-12-14T05:10:00.000Z",
      "heeftTijd": true,
      "tijdcode": "6:21"
+    },
+    {
+     "gezien": "2026-12-28T14:12:33.043Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "8 MAX brengt mensen samen. Samen MAX. Goedemorgen. Vandaag is mijn gast Kas Meershoek uit Wassenaar. Kas is 28, hij werkt in de hoogspanningstechniek... en zijn hobby's zijn onder andere hardlopen…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/max-geheugentrainer/seizoen-2026/max-geheugentrainer_4071",
+     "titel": "MAX Geheugentrainer",
+     "uitzending": "2026-12-28T08:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "0:07"
     }
    ],
    "volgende": {
@@ -10025,7 +10246,7 @@
    "zekerheid": 1,
    "onbevestigd": true,
    "eerstGezien": "2026-12-14T09:42:17.619Z",
-   "bijgewerkt": "2026-12-24T12:24:57.458Z",
+   "bijgewerkt": "2026-12-28T14:12:33.043Z",
    "momenten": [
     {
      "gezien": "2026-12-14T09:42:17.619Z",
@@ -10078,6 +10299,19 @@
      "uitzending": "2026-12-24T09:40:00.000Z",
      "heeftTijd": true,
      "tijdcode": "11:49"
+    },
+    {
+     "gezien": "2026-12-28T14:12:33.043Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "officieel overgedragen... en heeft inmiddels ligplaats gekozen in zijn vaste standplaats Scheveningen. Ja, dan heb ik voor u en voor Arnold de vragen die hierbij komen. In welke haven werd de…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/max-geheugentrainer/seizoen-2026/max-geheugentrainer_4068",
+     "titel": "MAX Geheugentrainer",
+     "uitzending": "2026-12-28T05:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "6:23"
     }
    ],
    "volgende": {
@@ -11650,7 +11884,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-28T09:45:00.000Z",
+    "start": "2026-12-29T09:50:00.000Z",
     "zender": "NPO 2",
     "titel": "Sesamstraat: 10 voor ...",
     "herhaling": true
@@ -13767,7 +14001,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-28T18:00:00.000Z",
+    "start": "2026-12-28T17:58:00.000Z",
     "zender": "SBS6",
     "titel": "Overtreders",
     "herhaling": false
@@ -13828,7 +14062,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-28T18:00:00.000Z",
+    "start": "2026-12-28T17:58:00.000Z",
     "zender": "SBS6",
     "titel": "Overtreders",
     "herhaling": false
@@ -15954,25 +16188,90 @@
     }
    ],
    "volgende": null
+  },
+  "rijnmond|rotterdam|overdreven manager gerard joling grijpt in na vraag over toppers": {
+   "sleutel": "rijnmond|rotterdam|overdreven manager gerard joling grijpt in na vraag over toppers",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Ahoy",
+   "persoon": null,
+   "programma": null,
+   "zender": null,
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-28T14:12:33.043Z",
+   "bijgewerkt": "2026-12-28T14:12:33.043Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-28T14:12:33.043Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "oen? Dan moet er wel iets zijn waar je naartoe werkt, vind ik, en in dit geval is het dan Ahoy.” ‘Aan de kant geduwd’ De deskundigen van Shownieuws herkennen de werkwijze van Gerards manager Wino…",
+     "citaat": "",
+     "bron": "Mediacourant",
+     "soort": "nieuws",
+     "url": "https://www.mediacourant.nl/2026/12/overdreven-manager-gerard-joling-grijpt-in-na-vraag-over-toppers/",
+     "titel": "Overdreven: manager Gerard Joling grijpt in na vraag over Toppers",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null
+  },
+  "rijnmond|rotterdam|max geheugentrainer": {
+   "sleutel": "rijnmond|rotterdam|max geheugentrainer",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Hoek van Holland",
+   "persoon": null,
+   "programma": "MAX Geheugentrainer",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-28T14:12:33.043Z",
+   "bijgewerkt": "2026-12-28T14:12:33.043Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-28T14:12:33.043Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "eer. Wat zou de vaste standplaats van de Bernhard van Leer worden? Werd het thuishaven A. Hoek van Holland of B. Scheveningen? Scheveningen. Gaan we even terugluisteren. De Bernhard van Leer, die…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/max-geheugentrainer/seizoen-2026/max-geheugentrainer_4068",
+     "titel": "MAX Geheugentrainer",
+     "uitzending": "2026-12-28T05:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "6:23"
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-04T09:30:00.000Z",
+    "zender": "NPO 1",
+    "titel": "MAX geheugentrainer",
+    "herhaling": false
+   }
   }
  },
  "deelnemers": {
   "https://www.ziggo.nl/entertainment/series/married-at-first-sight/deelnemers": {
    "status": "ok",
    "hash": "b2bdd2a636aa821a",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/bestemming-x/deelnemers": {
    "status": "ok",
    "hash": "59e516d349f680aa",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/de-bachelorette/deelnemers": {
    "status": "ok",
    "hash": "ecc2389aa2323a03",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/het-diner/deelnemers": {
@@ -15996,13 +16295,13 @@
   "https://www.ziggo.nl/entertainment/series/top-2000/top-2000-quiz/deelnemers": {
    "status": "ok",
    "hash": "496e5fcc161c6d8a",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/top-4000/top-4000-muziekquiz/deelnemers": {
    "status": "ok",
    "hash": "07db1edc80c8d7ae",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/volle-zalen/deelnemers": {
@@ -16070,7 +16369,7 @@
   "https://www.ziggo.nl/entertainment/series/volle-zalen/volle-zalen-2026": {
    "status": "ok",
    "hash": "87c3c4e4d5c0f0c5",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/volle-zalen/volle-zalen-2026/deelnemers": {
@@ -16142,7 +16441,7 @@
   "https://www.ziggo.nl/entertainment/series/grand-hotel-aan-zee": {
    "status": "ok",
    "hash": "e86f5d0e97ee011a",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/grand-hotel-aan-zee/deelnemers": {
@@ -16176,7 +16475,7 @@
   "https://www.ziggo.nl/entertainment/series/appeltjes-van-oranje": {
    "status": "ok",
    "hash": "3d535bf1ca8448a5",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/appeltjes-van-oranje/deelnemers": {
@@ -16298,7 +16597,7 @@
   "https://www.ziggo.nl/entertainment/series/battle-of-the-bands/deelnemers": {
    "status": "ok",
    "hash": "552e90cfb3162efa",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/battle-of-the-bands/battle-of-the-bands-2027/deelnemers": {
@@ -16332,7 +16631,7 @@
   "https://www.ziggo.nl/entertainment/series/wat-mannen-niet-vertellen": {
    "status": "ok",
    "hash": "827d48d473278c1a",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/wat-mannen-niet-vertellen/deelnemers": {
@@ -16480,7 +16779,7 @@
   "https://www.ziggo.nl/entertainment/series/bb-vol-liefde/deelnemers": {
    "status": "ok",
    "hash": "9e64af6147408c98",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/bb-vol-liefde/bb-vol-liefde-de-aftrap/deelnemers": {
@@ -16518,7 +16817,7 @@
   "https://www.ziggo.nl/entertainment/series/scrooge-live/scrooge-live-2026-op-tv": {
    "status": "ok",
    "hash": "bacd7c6266426136",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/scrooge-live/deelnemers": {
@@ -16617,8 +16916,8 @@
   },
   "https://www.ziggo.nl/entertainment/series/dutchie-shore/deelnemers": {
    "status": "ok",
-   "hash": "e9b26edc5222ae83",
-   "op": "2026-12-28T01:43:07.338Z",
+   "hash": "a4b40428c1eb2bd9",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/oudejaarsconference/oudejaarsconference-2026": {
@@ -16637,8 +16936,8 @@
   },
   "https://www.ziggo.nl/entertainment/series/guido-weijers/guido-weijers-de-oudejaarsconference-2026": {
    "status": "ok",
-   "hash": "e2812a6751fba3a8",
-   "op": "2026-12-28T01:43:07.338Z",
+   "hash": "31078937940c8d5d",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/guido-weijers/deelnemers": {
@@ -16738,7 +17037,7 @@
   "https://www.ziggo.nl/entertainment/series/seks-zweet-en-tranen": {
    "status": "ok",
    "hash": "3096134d0d487ed3",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/seks-zweet-en-tranen/deelnemers": {
@@ -16825,8 +17124,8 @@
   },
   "https://www.ziggo.nl/entertainment/series/heel-holland-bakt/deelnemers": {
    "status": "ok",
-   "hash": "01caee64a2ec7b2d",
-   "op": "2026-12-28T01:43:07.338Z",
+   "hash": "7bdfec6f86571017",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/heel-holland-bakt/heel-holland-bakt-2026/deelnemers": {
@@ -16850,7 +17149,7 @@
   "https://www.ziggo.nl/entertainment/series/het-sinterklaasjournaal/sinterklaasjournaal-2026": {
    "status": "ok",
    "hash": "0dbe344f0d27d594",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/het-sinterklaasjournaal/sinterklaasjournaal-2026/deelnemers": {
@@ -16932,7 +17231,7 @@
   "https://www.ziggo.nl/entertainment/series/de-frogers/de-frogers-2026": {
    "status": "ok",
    "hash": "c8ea0ad6d3ed1783",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/de-frogers/deelnemers": {
@@ -17022,7 +17321,7 @@
   "https://www.ziggo.nl/entertainment/series/de-moeite-waard/deelnemers": {
    "status": "ok",
    "hash": "b11a37263ccb61dc",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/de-moeite-waard/de-moeite-waard-seizoen-2/deelnemers": {
@@ -17070,7 +17369,7 @@
   "https://www.ziggo.nl/entertainment/series/het-perfecte-plaatje/het-perfecte-plaatje-2026": {
    "status": "ok",
    "hash": "703a708f389e266e",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/het-perfecte-plaatje/deelnemers": {
@@ -17134,13 +17433,13 @@
   "https://www.ziggo.nl/entertainment/series/beauty-and-the-geek/seizoen-2": {
    "status": "ok",
    "hash": "0913295d87f3d4d6",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/beauty-and-the-geek/deelnemers": {
    "status": "ok",
    "hash": "7b816941d1d140a7",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/beauty-and-the-geek/seizoen-2/deelnemers": {
@@ -17160,7 +17459,7 @@
   "https://www.ziggo.nl/entertainment/series/groepsdruk": {
    "status": "ok",
    "hash": "bc135af9ee774bc8",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/groepsdruk/deelnemers": {
@@ -17222,7 +17521,7 @@
   "https://www.ziggo.nl/entertainment/series/als-de-brandweer/als-de-brandweer-2026": {
    "status": "ok",
    "hash": "d15776a8d67830c3",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/als-de-brandweer/deelnemers": {
@@ -17236,7 +17535,7 @@
   "https://www.ziggo.nl/entertainment/series/room-for-change": {
    "status": "ok",
    "hash": "e9fd7c873bffdd61",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/room-for-change/deelnemers": {
@@ -17246,7 +17545,7 @@
   "https://www.ziggo.nl/entertainment/series/blade-runner-2099": {
    "status": "ok",
    "hash": "6f9f315a455cd810",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/blade-runner-2099/deelnemers": {
@@ -17256,7 +17555,7 @@
   "https://www.ziggo.nl/entertainment/series/missie-verhulst": {
    "status": "ok",
    "hash": "546f020add776b7b",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/missie-verhulst/deelnemers": {
@@ -17266,7 +17565,7 @@
   "https://www.ziggo.nl/entertainment/series/the-hunting-wives/the-hunting-wives-seizoen-2": {
    "status": "ok",
    "hash": "1113007d7c85e93e",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/the-hunting-wives/deelnemers": {
@@ -17280,7 +17579,7 @@
   "https://www.ziggo.nl/entertainment/series/toos": {
    "status": "ok",
    "hash": "d1c4c603ae6fa6cc",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/toos/deelnemers": {
@@ -17290,7 +17589,7 @@
   "https://www.ziggo.nl/entertainment/series/always-on-call": {
    "status": "ok",
    "hash": "5ae50e3b12557e70",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/always-on-call/deelnemers": {
@@ -17300,7 +17599,7 @@
   "https://www.ziggo.nl/entertainment/series/tyson-fury-docu": {
    "status": "ok",
    "hash": "c677bdd19d09b095",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/tyson-fury-docu/deelnemers": {
@@ -17310,7 +17609,7 @@
   "https://www.ziggo.nl/entertainment/series/top-4000": {
    "status": "ok",
    "hash": "5ce6899cda4b7743",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/top-4000/deelnemers": {
@@ -17320,7 +17619,7 @@
   "https://www.ziggo.nl/entertainment/series/patatje-hoop/patatje-hoop-2026": {
    "status": "ok",
    "hash": "232dfb15a8767349",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/patatje-hoop/deelnemers": {
@@ -17334,7 +17633,7 @@
   "https://www.ziggo.nl/entertainment/series/till-death-do-us-part": {
    "status": "ok",
    "hash": "7693ebc0f10c4c31",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/till-death-do-us-part/deelnemers": {
@@ -17344,13 +17643,13 @@
   "https://www.ziggo.nl/entertainment/series/boxing-gladiators/boxing-gladiators-2026": {
    "status": "ok",
    "hash": "99caf560ec9b6654",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/boxing-gladiators/deelnemers": {
    "status": "ok",
    "hash": "984e0743b5d103b3",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/boxing-gladiators/boxing-gladiators-2026/deelnemers": {
@@ -17360,13 +17659,13 @@
   "https://www.ziggo.nl/entertainment/series/top-4000/top-4000-muziekquiz": {
    "status": "ok",
    "hash": "840b8b31f7dd3c08",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/single-bells/single-bells-seizoen-3": {
    "status": "ok",
    "hash": "84626e23f4d9cb72",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/single-bells/deelnemers": {
@@ -17380,13 +17679,13 @@
   "https://www.ziggo.nl/entertainment/series/top-2000/top-2000-quiz": {
    "status": "ok",
    "hash": "5955524cdaa2b1f6",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/dirty-tony": {
    "status": "ok",
    "hash": "677ae8291520c0f6",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/dirty-tony/deelnemers": {
@@ -17396,7 +17695,7 @@
   "https://www.ziggo.nl/entertainment/series/draadstaal/draadstaal-eindejaarsspecial-2026": {
    "status": "ok",
    "hash": "f9c4776c25716949",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/draadstaal/deelnemers": {
@@ -17410,7 +17709,7 @@
   "https://www.ziggo.nl/entertainment/series/qmusic/q-escape-room-2026": {
    "status": "ok",
    "hash": "4d4deffdfd73a3e8",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/qmusic/deelnemers": {
@@ -17424,7 +17723,7 @@
   "https://www.ziggo.nl/entertainment/series/je-zal-het-maar-hebben/je-zal-het-maar-hebben-special": {
    "status": "ok",
    "hash": "074a881b28c718c5",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/je-zal-het-maar-hebben/deelnemers": {
@@ -17438,7 +17737,7 @@
   "https://www.ziggo.nl/entertainment/series/ongekend-grappig-60-jaar-cameretten": {
    "status": "ok",
    "hash": "2a9c4076b6b63dd9",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/ongekend-grappig-60-jaar-cameretten/deelnemers": {
@@ -17448,7 +17747,7 @@
   "https://www.ziggo.nl/entertainment/series/de-verhulstjes/de-verhulstjes-kerstspecial": {
    "status": "ok",
    "hash": "ffa6dcee6417e934",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/de-verhulstjes/deelnemers": {
@@ -17462,7 +17761,7 @@
   "https://www.ziggo.nl/entertainment/series/kerst-met-de-meilandjes": {
    "status": "ok",
    "hash": "41dc9d38b13dc345",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/kerst-met-de-meilandjes/deelnemers": {
@@ -17472,7 +17771,7 @@
   "https://www.ziggo.nl/entertainment/series/rail-away/rail-away-2026": {
    "status": "ok",
    "hash": "ba07c68e3e2d174a",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/rail-away/deelnemers": {
@@ -17486,7 +17785,7 @@
   "https://www.ziggo.nl/entertainment/series/nos-jaaroverzicht/olympische-winterspelen-2026": {
    "status": "ok",
    "hash": "5fb37dda376a83bb",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/nos-jaaroverzicht/deelnemers": {
@@ -17500,7 +17799,7 @@
   "https://www.ziggo.nl/entertainment/series/joris-kerstboom/joris-kerstboom-2026": {
    "status": "ok",
    "hash": "e4ce9e8f7d16e6d8",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/joris-kerstboom/deelnemers": {
@@ -17514,7 +17813,7 @@
   "https://www.ziggo.nl/entertainment/series/bokkers-leven-in-de-brouwerij": {
    "status": "ok",
    "hash": "3b1eb77304068320",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/bokkers-leven-in-de-brouwerij/deelnemers": {
@@ -17524,7 +17823,7 @@
   "https://www.ziggo.nl/entertainment/series/de-oranjewinter/de-oranjewinter-2026": {
    "status": "ok",
    "hash": "fc6d61ae861a251a",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/de-oranjewinter/deelnemers": {
@@ -17538,7 +17837,7 @@
   "https://www.ziggo.nl/entertainment/series/the-magic-of-andre-rieu": {
    "status": "ok",
    "hash": "4c8cc3b1929aa080",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/the-magic-of-andre-rieu/deelnemers": {
@@ -17548,7 +17847,7 @@
   "https://www.ziggo.nl/entertainment/series/wie-is-de-mol/wie-is-de-mol-2027": {
    "status": "ok",
    "hash": "900b54ee8b48ba82",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/wie-is-de-mol/wie-is-de-mol-2027/deelnemers": {
@@ -17558,13 +17857,13 @@
   "https://www.ziggo.nl/entertainment/series/winter-vol-liefde/winter-vol-liefde-2027": {
    "status": "ok",
    "hash": "6e95b114838b5915",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/winter-vol-liefde/deelnemers": {
    "status": "ok",
    "hash": "3a8084d3ed1488d2",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/winter-vol-liefde/winter-vol-liefde-2027/deelnemers": {
@@ -17574,7 +17873,7 @@
   "https://www.ziggo.nl/entertainment/series/de-bevers/de-bevers-seizoen-7": {
    "status": "ok",
    "hash": "dd2c481f34b8b79e",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/de-bevers/deelnemers": {
@@ -17588,19 +17887,19 @@
   "https://www.ziggo.nl/entertainment/series/project-rembrandt": {
    "status": "ok",
    "hash": "8d2fe9d91eed783f",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/project-rembrandt/deelnemers": {
    "status": "ok",
    "hash": "8d2fe9d91eed783f",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/bert-en-breakfast": {
    "status": "ok",
    "hash": "e3b22ccf40edc8bd",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/bert-en-breakfast/deelnemers": {
@@ -17609,8 +17908,8 @@
   },
   "https://www.ziggo.nl/entertainment/series/top-2000/top-2000-openingsshow": {
    "status": "ok",
-   "hash": "4460cd2b42a16eae",
-   "op": "2026-12-27T11:45:52.066Z",
+   "hash": "9f06b03cca68cea6",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/top-2000/top-2000-openingsshow/deelnemers": {
@@ -17619,8 +17918,8 @@
   },
   "https://www.ziggo.nl/entertainment/series/boerderij-van-dorst/boerderij-van-dorst-kerstspecial": {
    "status": "ok",
-   "hash": "09f79e55c8c0f002",
-   "op": "2026-12-27T11:45:52.066Z",
+   "hash": "22eb0a306d0b45ae",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/boerderij-van-dorst/deelnemers": {
@@ -17633,8 +17932,8 @@
   },
   "https://www.ziggo.nl/entertainment/series/andre-rieu-kerst-in-maastricht/2026": {
    "status": "ok",
-   "hash": "578dd5e9aea6d155",
-   "op": "2026-12-27T11:45:52.066Z",
+   "hash": "13953ec1d792bf81",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/andre-rieu-kerst-in-maastricht/deelnemers": {
@@ -17648,7 +17947,7 @@
   "https://www.ziggo.nl/entertainment/series/kloostergasten/kloostergasten-2026": {
    "status": "ok",
    "hash": "7472b1b9f2a00316",
-   "op": "2026-12-27T11:45:52.066Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/kloostergasten/deelnemers": {
@@ -17661,8 +17960,8 @@
   },
   "https://www.ziggo.nl/entertainment/series/the-winner-takes-it-all/de-mooiste-liedjes-van-nederland": {
    "status": "ok",
-   "hash": "87fbe1aa84b07010",
-   "op": "2026-12-28T01:43:07.338Z",
+   "hash": "42197e74369dd710",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/the-winner-takes-it-all/de-mooiste-liedjes-van-nederland/deelnemers": {
@@ -17671,8 +17970,8 @@
   },
   "https://www.ziggo.nl/entertainment/series/uit-het-leven/uit-het-leven-2026": {
    "status": "ok",
-   "hash": "0ee4e1442dc80e4f",
-   "op": "2026-12-27T11:45:52.066Z",
+   "hash": "28acba51ab52fddf",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": false
   },
   "https://www.ziggo.nl/entertainment/series/uit-het-leven/deelnemers": {
@@ -17721,8 +18020,8 @@
   },
   "https://www.ziggo.nl/entertainment/series/toppers-in-concert/toppers-christmas-party-of-the-year": {
    "status": "ok",
-   "hash": "e1d6c031764be4b4",
-   "op": "2026-12-28T01:43:07.338Z",
+   "hash": "a5e8da0d0450d180",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/toppers-in-concert/deelnemers": {
@@ -17745,8 +18044,8 @@
   },
   "https://www.ziggo.nl/entertainment/series/oh-oh-kerst": {
    "status": "ok",
-   "hash": "200d510e7dc0743d",
-   "op": "2026-12-28T01:43:07.338Z",
+   "hash": "6c5d59c5cb158627",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/oh-oh-kerst/deelnemers": {
@@ -17807,8 +18106,8 @@
   },
   "https://www.ziggo.nl/entertainment/series/het-familiediner/het-kerstfamiliediner": {
    "status": "ok",
-   "hash": "f971f642c9e079b0",
-   "op": "2026-12-28T01:43:07.338Z",
+   "hash": "ce0972601625fafb",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/het-familiediner/deelnemers": {
@@ -17821,8 +18120,8 @@
   },
   "https://www.ziggo.nl/entertainment/series/francis-en-de-christmas-carols": {
    "status": "ok",
-   "hash": "0078ef21a2e1062c",
-   "op": "2026-12-28T01:43:07.338Z",
+   "hash": "4470fc4999a4b9b0",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/francis-en-de-christmas-carols/deelnemers": {
@@ -17873,8 +18172,8 @@
   },
   "https://www.ziggo.nl/entertainment/series/yves-berendse-ziggo-dome-2026-kijken": {
    "status": "ok",
-   "hash": "1f0330eedad053de",
-   "op": "2026-12-28T01:43:07.338Z",
+   "hash": "68edb45a33de2ab1",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/yves-berendse-ziggo-dome-2026-kijken/deelnemers": {
@@ -17883,14 +18182,14 @@
   },
   "https://www.ziggo.nl/entertainment/series/een-huis-vol/een-huis-vol-2027": {
    "status": "ok",
-   "hash": "731400eba4bdb9e1",
-   "op": "2026-12-28T01:43:07.338Z",
+   "hash": "747cddd8fcdca643",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/een-huis-vol/deelnemers": {
    "status": "ok",
-   "hash": "839b06442a834a97",
-   "op": "2026-12-28T01:43:07.338Z",
+   "hash": "f37c5fafb7d974d5",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/een-huis-vol/een-huis-vol-2027/deelnemers": {
@@ -17900,7 +18199,7 @@
   "https://www.ziggo.nl/entertainment/series/nos-de-oranjes/de-oranjes-in-2026": {
    "status": "ok",
    "hash": "4b8a24652c15719b",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/nos-de-oranjes/deelnemers": {
@@ -17933,8 +18232,8 @@
   },
   "https://www.ziggo.nl/entertainment/series/oudejaarsconference/de-traditie-van-de-oudejaarsconference": {
    "status": "ok",
-   "hash": "c40988890d892916",
-   "op": "2026-12-28T01:43:07.338Z",
+   "hash": "13c7af8c7c36ffe3",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/oudejaarsconference/de-traditie-van-de-oudejaarsconference/deelnemers": {
@@ -17964,7 +18263,7 @@
   "https://www.ziggo.nl/entertainment/series/ahoy-zing-de-nijs-op-tv": {
    "status": "ok",
    "hash": "dc5b8875dbc00198",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/ahoy-zing-de-nijs-op-tv/deelnemers": {
@@ -18028,7 +18327,7 @@
   "https://www.ziggo.nl/entertainment/series/de-allesweter/deelnemers": {
    "status": "ok",
    "hash": "5d32bb070505b8cb",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/de-allesweter/de-allesweter-vips/deelnemers": {
@@ -18038,7 +18337,7 @@
   "https://www.ziggo.nl/entertainment/series/only-joling/only-joling-seizoen-3": {
    "status": "ok",
    "hash": "a83d53bf7e264b7f",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/only-joling/deelnemers": {
@@ -18086,7 +18385,7 @@
   "https://www.ziggo.nl/entertainment/series/met-het-mes-op-tafel/met-het-mes-op-tafel-oudjaar": {
    "status": "ok",
    "hash": "604dc7b2dc61638c",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/met-het-mes-op-tafel/met-het-mes-op-tafel-oudjaar/deelnemers": {
@@ -18126,7 +18425,7 @@
   "https://www.ziggo.nl/entertainment/series/tijd-voor-max/tijd-voor-max-oudejaarsshow": {
    "status": "ok",
    "hash": "2fb03e382b5c4b53",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/tijd-voor-max/deelnemers": {
@@ -18150,7 +18449,7 @@
   "https://www.ziggo.nl/entertainment/series/de-avond-van-de-filmmuziek": {
    "status": "ok",
    "hash": "fa202887dad6a3c4",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/de-avond-van-de-filmmuziek/deelnemers": {
@@ -18160,7 +18459,7 @@
   "https://www.ziggo.nl/entertainment/series/bij-van-boven-thuis/oudjaar-met-van-boven-in-ierland": {
    "status": "ok",
    "hash": "296a1ff2e3a44d07",
-   "op": "2026-12-28T01:43:07.338Z",
+   "op": "2026-12-28T14:12:33.043Z",
    "regio": true
   },
   "https://www.ziggo.nl/entertainment/series/bij-van-boven-thuis/deelnemers": {
@@ -18202,28 +18501,6 @@
  },
  "laatsteZoektocht": "2026-12-27T19:43:13.070Z",
  "ondertitelWacht": {
-  "ot:25c81ee6-4735-4fa5-8ce1-96c365d69be4": "2026-12-25T01:50:45.032Z",
-  "ot:e5d847a9-5604-4394-a883-5d4e7c699a59": "2026-12-25T01:50:45.032Z",
-  "ot:b7ab035d-a06b-4d3f-99ba-ed0ee1e6735e": "2026-12-25T01:50:45.032Z",
-  "ot:37d34ce5-294d-4c80-bf85-069b3d48eba1": "2026-12-25T01:50:45.032Z",
-  "ot:d7d2377f-62e6-4bab-9df5-d15bd627f872": "2026-12-25T01:50:45.032Z",
-  "ot:a9c8677c-7fdc-4115-9287-17ff4ec8b381": "2026-12-25T01:50:45.032Z",
-  "ot:eab19b79-0d33-4032-a7e4-420343e2c11c": "2026-12-25T01:50:45.032Z",
-  "ot:0669a889-7601-42ce-84b3-39a50c833e32": "2026-12-25T01:50:45.032Z",
-  "ot:2e761cbc-a655-4abc-a2a0-7f22a3719a8d": "2026-12-25T01:50:45.032Z",
-  "ot:26ee55d6-a133-451a-9323-54dd6bd82397": "2026-12-25T01:50:45.032Z",
-  "ot:d5437078-2731-4215-bd14-fc3fd81113f5": "2026-12-25T01:50:45.032Z",
-  "ot:040b3249-f175-421d-bdd6-4cf1075c5ec9": "2026-12-25T01:50:45.032Z",
-  "ot:964ede2f-3ba3-4a65-9346-024c411137fb": "2026-12-25T01:50:45.032Z",
-  "ot:f078ab93-1f9b-4210-a6a5-61de9ca6b08f": "2026-12-25T01:50:45.032Z",
-  "ot:d213dcb4-d6a2-491a-b4f6-b4328c5dd1bf": "2026-12-25T01:50:45.032Z",
-  "ot:96f48619-9011-4824-8474-9b22771ec389": "2026-12-25T01:50:45.032Z",
-  "ot:0b5b1216-2a2e-480e-b958-2b4705e90f4d": "2026-12-25T01:50:45.032Z",
-  "ot:b4c215c3-47b3-4f9b-9da9-7e44f6fe3bb0": "2026-12-25T01:50:45.032Z",
-  "ot:0ed36e91-4670-4736-a7c8-96f9c4871343": "2026-12-25T12:10:38.520Z",
-  "ot:ec758725-5f06-4913-afec-25bc20df4cab": "2026-12-25T12:10:38.520Z",
-  "ot:6cbe3f8f-4aae-411c-a990-99e1885c8ae6": "2026-12-25T12:10:38.520Z",
-  "ot:4879b5ae-7aad-4a6d-8ba3-2046c34113e4": "2026-12-25T12:10:38.520Z",
   "ot:b0ed5000-5671-40d3-87a7-e2e7ed6e6914": "2026-12-25T20:32:25.832Z",
   "ot:92c221b4-8d6a-4e29-9217-e091ea45f639": "2026-12-26T01:46:42.315Z",
   "ot:7922a118-21d1-4c1f-9b8b-5d6af0d05046": "2026-12-26T01:46:42.315Z",
@@ -18288,7 +18565,21 @@
   "ot:cc791406-d04f-4d0c-aefc-0321794cfa60": "2026-12-28T01:43:07.338Z",
   "ot:392b89ba-77e7-4a8b-93c3-9a1e6c305f44": "2026-12-28T01:43:07.338Z",
   "ot:6861d704-fb2e-44ff-9633-66958cbd7ec2": "2026-12-28T01:43:07.338Z",
-  "ot:24b65dc4-09a2-432c-bce2-6cbade6ce7f6": "2026-12-28T01:43:07.338Z"
+  "ot:24b65dc4-09a2-432c-bce2-6cbade6ce7f6": "2026-12-28T01:43:07.338Z",
+  "ot:647219aa-2f5a-4a7e-b3b8-385841ef1b45": "2026-12-28T14:12:33.043Z",
+  "ot:821a6374-013e-4c0b-b97a-2e9cf801bcf9": "2026-12-28T14:12:33.043Z",
+  "ot:c77c5081-8184-4238-9460-470339d5fcb4": "2026-12-28T14:12:33.043Z",
+  "ot:57db6e22-a31c-4707-8661-f1900fa6bfdf": "2026-12-28T14:12:33.043Z",
+  "ot:e060f7a6-d534-4cbc-9667-19c5ede1dd5e": "2026-12-28T14:12:33.043Z",
+  "ot:d361c686-04f9-4a26-abce-9deec3c79ece": "2026-12-28T14:12:33.043Z",
+  "ot:a24650b3-5085-4ee2-af01-0db73e5c9f72": "2026-12-28T14:12:33.043Z",
+  "ot:493dbcf5-fd27-4664-b1ee-40f821a919c9": "2026-12-28T14:12:33.043Z",
+  "ot:2a5d1edf-b870-4123-8789-989f97c0422f": "2026-12-28T14:12:33.043Z",
+  "ot:cc918b48-3acc-4c41-ae9e-580a722653dc": "2026-12-28T14:12:33.043Z",
+  "ot:7aa8a0ac-835a-4cc5-86f6-4adeb0cacdc3": "2026-12-28T14:12:33.043Z",
+  "ot:0cd7157e-1139-4733-b7fe-d0ab6eaed6f1": "2026-12-28T14:12:33.043Z",
+  "ot:1a499b87-8f94-4479-b587-a9b1cbbf579c": "2026-12-28T14:12:33.043Z",
+  "ot:700f5b40-b4f5-4a37-bf2c-f11fd92feee8": "2026-12-28T14:12:33.043Z"
  },
- "ondertitelsGelukt": "2026-12-28T01:43:07.338Z"
+ "ondertitelsGelukt": "2026-12-28T14:12:33.043Z"
 }
