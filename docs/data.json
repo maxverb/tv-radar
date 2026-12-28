@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-27T19:43:13.070Z",
+ "gemaakt": "2026-12-28T01:43:07.338Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 2,
-   "melding": "4 van 4 bronnen bereikbaar, 2 nieuwe artikelen gelezen",
-   "op": "2026-12-27T19:43:13.070Z"
+   "aantal": 0,
+   "melding": "4 van 4 bronnen bereikbaar, 0 nieuwe artikelen gelezen",
+   "op": "2026-12-28T01:43:07.338Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,220 @@
    "ok": true,
    "aantal": 47,
    "melding": "47 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-27T19:43:13.070Z"
+   "op": "2026-12-28T01:43:07.338Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 17,
-   "melding": "17 nieuwe uitzendingen doorzocht, bij 22 is er (nog) geen ondertitel",
-   "op": "2026-12-27T19:43:13.070Z"
+   "aantal": 7,
+   "melding": "7 nieuwe uitzendingen doorzocht, bij 21 is er (nog) geen ondertitel",
+   "op": "2026-12-28T01:43:07.338Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2562,
-   "melding": "2562 uitzendingen gelezen",
-   "op": "2026-12-27T19:43:13.070Z"
+   "aantal": 2602,
+   "melding": "2602 uitzendingen gelezen",
+   "op": "2026-12-28T01:43:07.338Z"
   }
  ],
  "telling": {
   "beoordeeld": 5,
-  "nieuw": 3,
+  "nieuw": 4,
   "moment": 1,
-  "dubbel": 1,
+  "dubbel": 2,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "west|den haag|overtreders",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Overtreders",
+   "zender": "SBS6",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T00:44:50.476Z",
+   "bijgewerkt": "2026-12-28T01:43:07.338Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T00:44:50.476Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2026-12-28T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-22T02:52:43.411Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2026-12-29T11:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-28T01:43:07.338Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. De akoestiek is vreselijk in Den Haag, Anil verstoort een dansvoorstelling en waarom vissen twee Duitse kinderen in...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-04T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-28T18:00:00.000Z",
+    "zender": "SBS6",
+    "titel": "Overtreders",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|gouda|nos uit het leven 2026",
+   "omroep": "west",
+   "gemeente": "Gouda",
+   "plaats": "Gouda",
+   "persoon": null,
+   "programma": "NOS Uit het leven 2026",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-28T01:43:07.338Z",
+   "bijgewerkt": "2026-12-28T01:43:07.338Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-28T01:43:07.338Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "natuurlijk. Marian Eisden viert elke dag alsof het kerstmis is. In buurthuis De Walvis in Gouda noemen ze haar Dushi. 'Lieverd', in het Papiaments. Omdat ze naar iedereen omkijkt, voor iedereen…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/nos-uit-het-leven/seizoen-26/nos-uit-het-leven-2026",
+     "titel": "NOS Uit het leven 2026",
+     "uitzending": "2026-12-27T21:35:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "12:49"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|nos uit het leven 2026",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Haagse",
+   "persoon": null,
+   "programma": "NOS Uit het leven 2026",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-28T01:43:07.338Z",
+   "bijgewerkt": "2026-12-28T01:43:07.338Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-28T01:43:07.338Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "enlijk is ze secretaresse, maar die carrière is snel voorbij... als ze gaat zingen bij de Haagse band Earth & Fire. Ik was een uitmonstering... die de mensen een beetje op een afstand hield. Sommige…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/nos-uit-het-leven/seizoen-26/nos-uit-het-leven-2026",
+     "titel": "NOS Uit het leven 2026",
+     "uitzending": "2026-12-27T21:35:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "12:49"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|nos uit het leven 2026",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdammer",
+   "persoon": null,
+   "programma": "NOS Uit het leven 2026",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-28T01:43:07.338Z",
+   "bijgewerkt": "2026-12-28T01:43:07.338Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-28T01:43:07.338Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "sel op kop. Op ruim tien minuten gevolgd door Jeen van den Berg. Koos is sportliefhebber, Rotterdammer, Feyenoord. Langs de lijn bij de NOS met Willem Ruys. En ach, de Olympische Spelen van 1984 met…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/nos-uit-het-leven/seizoen-26/nos-uit-het-leven-2026",
+     "titel": "NOS Uit het leven 2026",
+     "uitzending": "2026-12-27T21:35:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "12:49"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|rond de zwarte zee",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Rond de Zwarte Zee",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-28T01:43:07.338Z",
+   "bijgewerkt": "2026-12-28T01:43:07.338Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-28T01:43:07.338Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "beter hebben dan jezelf. Maar zij betaalden daar een hoge prijs voor. (vrouwelijk gezang) Den Haag. (geclaxonneer) Of je raki wil. Nee. (gelach) Slecht idee. Dit geloof je niet. Mm?",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/rond-de-zwarte-zee/seizoen-1/rond-de-zwarte-zee_5",
+     "titel": "Rond de Zwarte Zee",
+     "uitzending": "2026-12-27T19:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "10:05"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
   {
    "sleutel": "west|den haag|taarten van babel",
    "omroep": "west",
@@ -647,7 +833,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-27T20:20:00.000Z",
+    "start": "2026-12-28T20:35:00.000Z",
     "zender": "NPO 1",
     "titel": "Top 2000 a gogo",
     "herhaling": false
@@ -1514,10 +1700,10 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-28T05:10:00.000Z",
+    "start": "2027-01-04T09:30:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
-    "herhaling": true
+    "herhaling": false
    },
    "status": "genoemd"
   },
@@ -2658,55 +2844,6 @@
    "status": "genoemd"
   },
   {
-   "sleutel": "west|den haag|overtreders",
-   "omroep": "west",
-   "gemeente": "Den Haag",
-   "plaats": "Den Haag",
-   "persoon": null,
-   "programma": "Overtreders",
-   "zender": "SBS6",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-21T00:44:50.476Z",
-   "bijgewerkt": "2026-12-22T02:52:43.411Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-21T00:44:50.476Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2026-12-28T18:00:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-22T02:52:43.411Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2026-12-29T11:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-28T18:00:00.000Z",
-    "zender": "SBS6",
-    "titel": "Overtreders",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
    "sleutel": "west|den haag|het uur van de wolf sophie straat wie hoog vliegt",
    "omroep": "west",
    "gemeente": "Den Haag",
@@ -3403,7 +3540,12 @@
      "tijdcode": "0:46"
     }
    ],
-   "volgende": null,
+   "volgende": {
+    "start": "2027-01-04T14:20:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Expeditie Nederland",
+    "herhaling": false
+   },
    "status": "genoemd"
   },
   {
@@ -3945,12 +4087,7 @@
      "tijdcode": null
     }
    ],
-   "volgende": {
-    "start": "2026-12-27T21:40:00.000Z",
-    "zender": "NPO 2",
-    "titel": "NPO Doc: De burgemeester - Halsema en de hoofdstad",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -4728,9 +4865,9 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T15:40:00.000Z",
+    "start": "2027-01-04T15:45:00.000Z",
     "zender": "NPO 1",
-    "titel": "Tijd voor MAX oudejaarsshow",
+    "titel": "Tijd voor MAX",
     "herhaling": false
    },
    "status": "genoemd"
@@ -5838,9 +5975,9 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T15:40:00.000Z",
+    "start": "2027-01-04T15:45:00.000Z",
     "zender": "NPO 1",
-    "titel": "Tijd voor MAX oudejaarsshow",
+    "titel": "Tijd voor MAX",
     "herhaling": false
    },
    "status": "genoemd"
@@ -6321,10 +6458,10 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-28T05:10:00.000Z",
+    "start": "2027-01-04T09:30:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
-    "herhaling": true
+    "herhaling": false
    },
    "status": "genoemd"
   },
@@ -6387,7 +6524,12 @@
      "tijdcode": "20:01"
     }
    ],
-   "volgende": null,
+   "volgende": {
+    "start": "2027-01-04T14:20:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Expeditie Nederland",
+    "herhaling": false
+   },
    "status": "genoemd"
   },
   {
@@ -6418,7 +6560,12 @@
      "tijdcode": "20:01"
     }
    ],
-   "volgende": null,
+   "volgende": {
+    "start": "2027-01-04T14:20:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Expeditie Nederland",
+    "herhaling": false
+   },
    "status": "genoemd"
   },
   {
@@ -6747,10 +6894,10 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-28T05:10:00.000Z",
+    "start": "2027-01-04T09:30:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
-    "herhaling": true
+    "herhaling": false
    },
    "status": "genoemd"
   },
@@ -9029,7 +9176,12 @@
      "tijdcode": null
     }
    ],
-   "volgende": null,
+   "volgende": {
+    "start": "2027-01-04T15:10:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Soep, sores en soelaas",
+    "herhaling": true
+   },
    "status": "genoemd"
   },
   {
