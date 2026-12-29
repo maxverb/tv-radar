@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-28T14:12:33.043Z",
+ "gemaakt": "2026-12-29T00:10:58.354Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 12,
-   "melding": "4 van 4 bronnen bereikbaar, 12 nieuwe artikelen gelezen",
-   "op": "2026-12-28T14:12:33.043Z"
+   "aantal": 6,
+   "melding": "4 van 4 bronnen bereikbaar, 6 nieuwe artikelen gelezen",
+   "op": "2026-12-29T00:10:58.354Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,682 @@
    "ok": true,
    "aantal": 47,
    "melding": "47 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-28T14:12:33.043Z"
+   "op": "2026-12-29T00:10:58.354Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 17,
-   "melding": "17 nieuwe uitzendingen doorzocht, bij 33 is er (nog) geen ondertitel",
-   "op": "2026-12-28T14:12:33.043Z"
+   "aantal": 22,
+   "melding": "22 nieuwe uitzendingen doorzocht, bij 16 is er (nog) geen ondertitel",
+   "op": "2026-12-29T00:10:58.354Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2605,
-   "melding": "2605 uitzendingen gelezen",
-   "op": "2026-12-28T14:12:33.043Z"
+   "aantal": 2611,
+   "melding": "2611 uitzendingen gelezen",
+   "op": "2026-12-29T00:10:58.354Z"
   }
  ],
  "telling": {
-  "beoordeeld": 19,
-  "nieuw": 2,
-  "moment": 2,
-  "dubbel": 26,
+  "beoordeeld": 9,
+  "nieuw": 8,
+  "moment": 5,
+  "dubbel": 1,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "west|haaglanden|p i haaglanden",
+   "omroep": "west",
+   "gemeente": "Haaglanden",
+   "plaats": "Haaglanden",
+   "persoon": null,
+   "programma": "P.I. Haaglanden",
+   "zender": "RTL 5",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-15T15:44:11.392Z",
+   "bijgewerkt": "2026-12-29T00:10:58.354Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-15T15:44:11.392Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "P.I. Haaglanden. Beveiliger John gaat op een vechtpartij tussen twee gedetineerden af waarbij een collega betrokken is geraakt.",
+     "citaat": "",
+     "bron": "Tv-gids RTL 5",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl5",
+     "titel": "P.I. Haaglanden",
+     "uitzending": "2026-12-22T19:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-16T01:07:52.952Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "P.I. Haaglanden. Beveiliger John gaat op een vechtpartij tussen twee gedetineerden af waarbij een collega betrokken is geraakt.",
+     "citaat": "",
+     "bron": "Tv-gids RTL 5",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl5",
+     "titel": "P.I. Haaglanden",
+     "uitzending": "2026-12-23T16:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-20T00:01:48.384Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "P.I. Haaglanden. Beveiliger John gaat op een vechtpartij tussen twee gedetineerden af waarbij een collega betrokken is geraakt.",
+     "citaat": "",
+     "bron": "Tv-gids RTL 5",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl5",
+     "titel": "P.I. Haaglanden",
+     "uitzending": "2026-12-27T17:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-22T02:52:43.411Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "P.I. Haaglanden. Physician assistant Lotte is druk met een hongerstaker en een aan GHB-verslaafde gedetineerde die verplicht moet...",
+     "citaat": "",
+     "bron": "Tv-gids RTL 5",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl5",
+     "titel": "P.I. Haaglanden",
+     "uitzending": "2026-12-29T19:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-23T01:45:28.417Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "P.I. Haaglanden. Physician assistant Lotte is druk met een hongerstaker en een aan GHB-verslaafde gedetineerde die verplicht moet...",
+     "citaat": "",
+     "bron": "Tv-gids RTL 5",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl5",
+     "titel": "P.I. Haaglanden",
+     "uitzending": "2026-12-30T16:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-27T01:01:55.228Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "P.I. Haaglanden. Physician assistant Lotte is druk met een hongerstaker en een aan GHB-verslaafde gedetineerde die verplicht moet...",
+     "citaat": "",
+     "bron": "Tv-gids RTL 5",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl5",
+     "titel": "P.I. Haaglanden",
+     "uitzending": "2027-01-03T17:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "P.I. Haaglanden. Behandelcoördinator Reineke heeft haar handen vol aan een ernstig gestoorde gedetineerde die te gevaarlijk is om bij..",
+     "citaat": "",
+     "bron": "Tv-gids RTL 5",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl5",
+     "titel": "P.I. Haaglanden",
+     "uitzending": "2027-01-05T19:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-29T19:30:00.000Z",
+    "zender": "RTL 5",
+    "titel": "P.I. Haaglanden",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|noord zuid oost west",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Noord-Zuid-Oost-West",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-16T01:07:52.952Z",
+   "bijgewerkt": "2026-12-29T00:10:58.354Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-16T01:07:52.952Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "n. Ik vond het hartstikke leuk. Ik ook. De singels hier behoren tot de mooiste plekken in Rotterdam. Maar het staat wel in schril contrast met de reden waarom ze hier zo idyllisch bij liggen.…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_681",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-15T17:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:20"
+    },
+    {
+     "gezien": "2026-12-22T02:52:43.411Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "aars. In Droge Voeten, Natte Voeten kijkt presentator Florian Franken naar de link tussen Rotterdam en Vaticaanstad.",
+     "citaat": "",
+     "bron": "NPO-gids NPO 1",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-29T14:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-22T20:50:39.856Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "kig. Dank je wel voor alles. Graag gedaan. Het Berg- en Broekpark hier in het noorden van Rotterdam... is een mooi en rustig park, waar een speciaal veld is ingericht. Waar, en dat wist ik dus…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/natuurlijk-droge-voeten-natte-voeten",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-22T14:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:36"
+    },
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "!: schorzijdebijen en schorviltbijen. In Droge voeten, natte voeten: opslag regenwater in Rotterdam. In De Oosterse Collectie in Leiden: een reis naar het hedendaagse Midden-Oosten.",
+     "citaat": "",
+     "bron": "NPO-gids NPO 1",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2027-01-05T14:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-29T14:20:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Noord-Zuid-Oost-West",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|leiden|noord zuid oost west",
+   "omroep": "west",
+   "gemeente": "Leiden",
+   "plaats": "Leiden",
+   "persoon": null,
+   "programma": "Noord-Zuid-Oost-West",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-16T01:07:52.952Z",
+   "bijgewerkt": "2026-12-29T00:10:58.354Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-16T01:07:52.952Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "[9:03] Ik vind het een prachtig plekje. En heel leuk voor kinderen. Heb jij kinderen? Ja, ik heb twee kinderen. Hoe oud zijn ze? V",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_681",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-15T17:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:20"
+    },
+    {
+     "gezien": "2026-12-22T20:50:39.856Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "derlandse Laila al-Zwaini... door de oosterse collectie van de Universitaire Bibliotheken Leiden. Ze zwerft door de stad op zoek naar de overblijfselen... uit het Midden-Oosten en achterhaalt waarom…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/natuurlijk-droge-voeten-natte-voeten",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-22T14:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:36"
+    },
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Noord-Zuid-Oost-West. Natuurlijk! - Droge voeten, natte voeten - De Oosterse Collectie In Leiden. In Natuurlijk!: schorzijdebijen en schorviltbijen. In Droge voeten, natte voeten: opslag regenwater…",
+     "citaat": "",
+     "bron": "NPO-gids NPO 1",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2027-01-05T14:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-29T14:20:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Noord-Zuid-Oost-West",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|overtreders",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Overtreders",
+   "zender": "SBS6",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T00:44:50.476Z",
+   "bijgewerkt": "2026-12-29T00:10:58.354Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T00:44:50.476Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2026-12-28T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-22T02:52:43.411Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2026-12-29T11:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-28T01:43:07.338Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. De akoestiek is vreselijk in Den Haag, Anil verstoort een dansvoorstelling en waarom vissen twee Duitse kinderen in...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-04T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. De akoestiek is vreselijk in Den Haag, Anil verstoort een dansvoorstelling en waarom vissen twee Duitse kinderen in...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-05T11:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-29T17:58:00.000Z",
+    "zender": "SBS6",
+    "titel": "Overtreders",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|top 2000 a gogo",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Top 2000 a gogo",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-27T01:01:55.228Z",
+   "bijgewerkt": "2026-12-29T00:10:58.354Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-27T01:01:55.228Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ik... van het Dutch Pinball Museum. We hebben dus 'n flipperkastenmuseum in Nederland. In Rotterdam. Ik kom straks bij jou terecht, maar ik begin bij jou. Wat maakt popmuziek en flipperen zo…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/top-2000-quiz/seizoen-86_1/top-2000-a-gogo-2026_5",
+     "titel": "Top 2000 a gogo",
+     "uitzending": "2026-12-26T20:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "10:47"
+    },
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ezelf *Ben vanavond met mezelf* Kwijt is wel... Dat liedje voelt zo ver weg. Ik woonde in Rotterdam en ik ben daar best wel vroeg gaan wonen. Dus ik ben op m'n 16e uit huis gegaan en daar gaan…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/top-2000-quiz/seizoen-88_1/top-2000-a-gogo-2026",
+     "titel": "Top 2000 a gogo",
+     "uitzending": "2026-12-28T20:35:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "47:13"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-29T20:35:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Top 2000 a gogo",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|een huis vol",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Euromast",
+   "persoon": null,
+   "programma": "Een huis vol",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-29T00:10:58.354Z",
+   "bijgewerkt": "2026-12-29T00:10:58.354Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "op huwelijksreis. Proost. Fijne reis. Naar de romantische stad Parijs. Picknicken bij de Euromast. Euromast? Ik bedoel... En eenmaal thuis breekt er een nieuw tijdperk aan. Jaaaa, ik ga naar de…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/een-huis-vol/seizoen-23/een-huis-vol_268",
+     "titel": "Een huis vol",
+     "uitzending": "2026-12-28T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "0:41"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-29T18:05:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Een huis vol",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|molenlanden|een huis vol",
+   "omroep": "rijnmond",
+   "gemeente": "Molenlanden",
+   "plaats": "Streefkerk",
+   "persoon": null,
+   "programma": "Een huis vol",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-29T00:10:58.354Z",
+   "bijgewerkt": "2026-12-29T00:10:58.354Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "geen uur. Nou. Dat is toch heerlijk. Alle vijf weer gehad. (muziek) In het Zuid-Hollandse Streefkerk... woont de veertienkoppige familie Kooiman. Hier hebben Jasper en Esther Kooiman een enorme…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/een-huis-vol/seizoen-23/een-huis-vol_268",
+     "titel": "Een huis vol",
+     "uitzending": "2026-12-28T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "0:41"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-29T18:05:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Een huis vol",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|hendrik ido ambacht|een huis vol",
+   "omroep": "rijnmond",
+   "gemeente": "Hendrik-Ido-Ambacht",
+   "plaats": "Hendrik-Ido-Ambacht",
+   "persoon": null,
+   "programma": "Een huis vol",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-29T00:10:58.354Z",
+   "bijgewerkt": "2026-12-29T00:10:58.354Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "lk vrij moment besteedt aan de verbouwing van hun huis. De familie is recent verhuisd van Hendrik-Ido-Ambacht... naar het landelijke Streefkerk. Hun nieuwe onderkomen is nog volop in verbouwing. Dus…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/een-huis-vol/seizoen-23/een-huis-vol_268",
+     "titel": "Een huis vol",
+     "uitzending": "2026-12-28T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "0:41"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-29T18:05:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Een huis vol",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|katwijk|het klokhuis",
+   "omroep": "west",
+   "gemeente": "Katwijk",
+   "plaats": "Katwijk",
+   "persoon": null,
+   "programma": "Het Klokhuis",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-29T00:10:58.354Z",
+   "bijgewerkt": "2026-12-29T00:10:58.354Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "stad heeft ontworpen misschien? Wie is het? Charley, een meisje, wordt in 1891 geboren in Katwijk. En haar vader is de beroemde schilder Jan Toorop. Van jongs af aan gaat ze met hem mee op pad om te…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/het-klokhuis/seizoen-12/het-kantoor-390",
+     "titel": "Het Klokhuis",
+     "uitzending": "2026-12-28T17:45:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "5:45"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-29T17:45:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Het klokhuis",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|nos de oranjes in 2026",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "NOS De Oranjes in 2026",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-29T00:10:58.354Z",
+   "bijgewerkt": "2026-12-29T00:10:58.354Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ven aan de leden van het kabinet. Om te zien wat er gebeurt en wat het betekent als er in Den Haag dingen besloten worden... is het extreem nuttig om dat weer mee naar Den Haag te nemen. Als je met…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/nos-jaaroverzichten/seizoen-59/nos-de-oranjes-in-2026",
+     "titel": "NOS De Oranjes in 2026",
+     "uitzending": "2026-12-28T20:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "4:27"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|leiden|nos de oranjes in 2026",
+   "omroep": "west",
+   "gemeente": "Leiden",
+   "plaats": "Leiden",
+   "persoon": null,
+   "programma": "NOS De Oranjes in 2026",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-29T00:10:58.354Z",
+   "bijgewerkt": "2026-12-29T00:10:58.354Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "erleden van zijn eigen familie. En dit jaar werd dat onderzoek afgerond. (rustige muziek) Leiden. De presentatie van het rapport over de slavernijbetrokkenheid van de familie Oranje-Nassau. Drie…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/nos-jaaroverzichten/seizoen-59/nos-de-oranjes-in-2026",
+     "titel": "NOS De Oranjes in 2026",
+     "uitzending": "2026-12-28T20:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "4:27"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|delft|nos de oranjes in 2026",
+   "omroep": "west",
+   "gemeente": "Delft",
+   "plaats": "Delft",
+   "persoon": null,
+   "programma": "NOS De Oranjes in 2026",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-29T00:10:58.354Z",
+   "bijgewerkt": "2026-12-29T00:10:58.354Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "kunnen hebben zien, om hierbij te zijn, echt zo'n mooie ervaring. Ariane gaat studeren in Delft. Het Hof publiceert een filmpje, gemaakt op haar eerste studiedag. Ik ben heel blij dat ik ben…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/nos-jaaroverzichten/seizoen-59/nos-de-oranjes-in-2026",
+     "titel": "NOS De Oranjes in 2026",
+     "uitzending": "2026-12-28T20:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "4:27"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|kopen zonder kijken",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Kopen zonder kijken",
+   "zender": "RTL 8",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-29T00:10:58.354Z",
+   "bijgewerkt": "2026-12-29T00:10:58.354Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Kopen zonder kijken. Olivier verhuisde van Rotterdam naar Rosmalen voor zijn grote liefde, Leontine.",
+     "citaat": "",
+     "bron": "Tv-gids RTL 8",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl8",
+     "titel": "Kopen zonder kijken",
+     "uitzending": "2027-01-05T19:25:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-05T19:25:00.000Z",
+    "zender": "RTL 8",
+    "titel": "Kopen zonder kijken",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "west|wassenaar|max geheugentrainer",
    "omroep": "west",
@@ -283,68 +931,6 @@
     "start": "2027-01-04T09:30:00.000Z",
     "zender": "NPO 1",
     "titel": "MAX geheugentrainer",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "west|den haag|overtreders",
-   "omroep": "west",
-   "gemeente": "Den Haag",
-   "plaats": "Den Haag",
-   "persoon": null,
-   "programma": "Overtreders",
-   "zender": "SBS6",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-21T00:44:50.476Z",
-   "bijgewerkt": "2026-12-28T01:43:07.338Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-21T00:44:50.476Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2026-12-28T18:00:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-22T02:52:43.411Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2026-12-29T11:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-28T01:43:07.338Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. De akoestiek is vreselijk in Den Haag, Anil verstoort een dansvoorstelling en waarom vissen twee Duitse kinderen in...",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2027-01-04T18:00:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-28T17:58:00.000Z",
-    "zender": "SBS6",
-    "titel": "Overtreders",
     "herhaling": false
    },
    "status": "genoemd"
@@ -626,7 +1212,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-28T18:00:00.000Z",
+    "start": "2026-12-29T18:00:00.000Z",
     "zender": "NPO 2",
     "titel": "Jeugdjournaal",
     "herhaling": false
@@ -828,107 +1414,6 @@
    "status": "genoemd"
   },
   {
-   "sleutel": "west|haaglanden|p i haaglanden",
-   "omroep": "west",
-   "gemeente": "Haaglanden",
-   "plaats": "Haaglanden",
-   "persoon": null,
-   "programma": "P.I. Haaglanden",
-   "zender": "RTL 5",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-15T15:44:11.392Z",
-   "bijgewerkt": "2026-12-27T01:01:55.228Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-15T15:44:11.392Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "P.I. Haaglanden. Beveiliger John gaat op een vechtpartij tussen twee gedetineerden af waarbij een collega betrokken is geraakt.",
-     "citaat": "",
-     "bron": "Tv-gids RTL 5",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/rtl5",
-     "titel": "P.I. Haaglanden",
-     "uitzending": "2026-12-22T19:30:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-16T01:07:52.952Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "P.I. Haaglanden. Beveiliger John gaat op een vechtpartij tussen twee gedetineerden af waarbij een collega betrokken is geraakt.",
-     "citaat": "",
-     "bron": "Tv-gids RTL 5",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/rtl5",
-     "titel": "P.I. Haaglanden",
-     "uitzending": "2026-12-23T16:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-20T00:01:48.384Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "P.I. Haaglanden. Beveiliger John gaat op een vechtpartij tussen twee gedetineerden af waarbij een collega betrokken is geraakt.",
-     "citaat": "",
-     "bron": "Tv-gids RTL 5",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/rtl5",
-     "titel": "P.I. Haaglanden",
-     "uitzending": "2026-12-27T17:30:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-22T02:52:43.411Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "P.I. Haaglanden. Physician assistant Lotte is druk met een hongerstaker en een aan GHB-verslaafde gedetineerde die verplicht moet...",
-     "citaat": "",
-     "bron": "Tv-gids RTL 5",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/rtl5",
-     "titel": "P.I. Haaglanden",
-     "uitzending": "2026-12-29T19:30:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-23T01:45:28.417Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "P.I. Haaglanden. Physician assistant Lotte is druk met een hongerstaker en een aan GHB-verslaafde gedetineerde die verplicht moet...",
-     "citaat": "",
-     "bron": "Tv-gids RTL 5",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/rtl5",
-     "titel": "P.I. Haaglanden",
-     "uitzending": "2026-12-30T16:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-27T01:01:55.228Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "P.I. Haaglanden. Physician assistant Lotte is druk met een hongerstaker en een aan GHB-verslaafde gedetineerde die verplicht moet...",
-     "citaat": "",
-     "bron": "Tv-gids RTL 5",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/rtl5",
-     "titel": "P.I. Haaglanden",
-     "uitzending": "2027-01-03T17:30:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-29T19:30:00.000Z",
-    "zender": "RTL 5",
-    "titel": "P.I. Haaglanden",
-    "herhaling": true
-   },
-   "status": "genoemd"
-  },
-  {
    "sleutel": "west|katwijk|meer dan verwacht",
    "omroep": "west",
    "gemeente": "Katwijk",
@@ -1006,42 +1491,6 @@
     }
    ],
    "volgende": null,
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "rijnmond|rotterdam|top 2000 a gogo",
-   "omroep": "rijnmond",
-   "gemeente": "Rotterdam",
-   "plaats": "Rotterdam",
-   "persoon": null,
-   "programma": "Top 2000 a gogo",
-   "zender": "NPO 1",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-27T01:01:55.228Z",
-   "bijgewerkt": "2026-12-27T01:01:55.228Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-27T01:01:55.228Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "ik... van het Dutch Pinball Museum. We hebben dus 'n flipperkastenmuseum in Nederland. In Rotterdam. Ik kom straks bij jou terecht, maar ik begin bij jou. Wat maakt popmuziek en flipperen zo…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/top-2000-quiz/seizoen-86_1/top-2000-a-gogo-2026_5",
-     "titel": "Top 2000 a gogo",
-     "uitzending": "2026-12-26T20:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "10:47"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-28T20:35:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Top 2000 a gogo",
-    "herhaling": false
-   },
    "status": "genoemd"
   },
   {
@@ -1233,7 +1682,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-02T16:40:00.000Z",
+    "start": "2027-01-02T16:50:00.000Z",
     "zender": "NPO 2",
     "titel": "Zappsport",
     "herhaling": true
@@ -1713,7 +2162,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-28T22:33:00.000Z",
+    "start": "2026-12-29T22:50:00.000Z",
     "zender": "NPO 2",
     "titel": "De nachtzoen",
     "herhaling": true
@@ -2219,7 +2668,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-28T18:15:00.000Z",
+    "start": "2026-12-29T18:15:00.000Z",
     "zender": "NPO 2",
     "titel": "Waku waku",
     "herhaling": false
@@ -2560,7 +3009,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-28T17:58:00.000Z",
+    "start": "2026-12-29T17:58:00.000Z",
     "zender": "SBS6",
     "titel": "Overtreders",
     "herhaling": false
@@ -2666,117 +3115,6 @@
     }
    ],
    "volgende": null,
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "rijnmond|rotterdam|noord zuid oost west",
-   "omroep": "rijnmond",
-   "gemeente": "Rotterdam",
-   "plaats": "Rotterdam",
-   "persoon": null,
-   "programma": "Noord-Zuid-Oost-West",
-   "zender": "NPO 2",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-16T01:07:52.952Z",
-   "bijgewerkt": "2026-12-22T20:50:39.856Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-16T01:07:52.952Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "n. Ik vond het hartstikke leuk. Ik ook. De singels hier behoren tot de mooiste plekken in Rotterdam. Maar het staat wel in schril contrast met de reden waarom ze hier zo idyllisch bij liggen.…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_681",
-     "titel": "Noord-Zuid-Oost-West",
-     "uitzending": "2026-12-15T17:30:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "9:20"
-    },
-    {
-     "gezien": "2026-12-22T02:52:43.411Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "aars. In Droge Voeten, Natte Voeten kijkt presentator Florian Franken naar de link tussen Rotterdam en Vaticaanstad.",
-     "citaat": "",
-     "bron": "NPO-gids NPO 1",
-     "soort": "gids",
-     "url": "https://npo.nl/start/gids",
-     "titel": "Noord-Zuid-Oost-West",
-     "uitzending": "2026-12-29T14:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-22T20:50:39.856Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "kig. Dank je wel voor alles. Graag gedaan. Het Berg- en Broekpark hier in het noorden van Rotterdam... is een mooi en rustig park, waar een speciaal veld is ingericht. Waar, en dat wist ik dus…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/natuurlijk-droge-voeten-natte-voeten",
-     "titel": "Noord-Zuid-Oost-West",
-     "uitzending": "2026-12-22T14:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "9:36"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-29T14:20:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Noord-Zuid-Oost-West",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "west|leiden|noord zuid oost west",
-   "omroep": "west",
-   "gemeente": "Leiden",
-   "plaats": "Leiden",
-   "persoon": null,
-   "programma": "Noord-Zuid-Oost-West",
-   "zender": "NPO 2",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-16T01:07:52.952Z",
-   "bijgewerkt": "2026-12-22T20:50:39.856Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-16T01:07:52.952Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "[9:03] Ik vind het een prachtig plekje. En heel leuk voor kinderen. Heb jij kinderen? Ja, ik heb twee kinderen. Hoe oud zijn ze? V",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_681",
-     "titel": "Noord-Zuid-Oost-West",
-     "uitzending": "2026-12-15T17:30:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "9:20"
-    },
-    {
-     "gezien": "2026-12-22T20:50:39.856Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "derlandse Laila al-Zwaini... door de oosterse collectie van de Universitaire Bibliotheken Leiden. Ze zwerft door de stad op zoek naar de overblijfselen... uit het Midden-Oosten en achterhaalt waarom…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/natuurlijk-droge-voeten-natte-voeten",
-     "titel": "Noord-Zuid-Oost-West",
-     "uitzending": "2026-12-22T14:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "9:36"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-29T14:20:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Noord-Zuid-Oost-West",
-    "herhaling": false
-   },
    "status": "genoemd"
   },
   {
@@ -3000,12 +3338,7 @@
      "tijdcode": "4:27"
     }
    ],
-   "volgende": {
-    "start": "2026-12-28T21:40:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Het uur van de wolf",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -3706,7 +4039,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-28T17:25:00.000Z",
+    "start": "2026-12-29T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": true
@@ -4679,7 +5012,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-28T17:45:00.000Z",
+    "start": "2026-12-29T17:45:00.000Z",
     "zender": "NPO 2",
     "titel": "Het klokhuis",
     "herhaling": false
@@ -6241,10 +6574,10 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-28T19:30:00.000Z",
+    "start": "2026-12-29T15:06:00.000Z",
     "zender": "RTL 4",
     "titel": "De moeite waard?!",
-    "herhaling": false
+    "herhaling": true
    },
    "status": "genoemd"
   },
@@ -6370,7 +6703,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-28T17:25:00.000Z",
+    "start": "2026-12-29T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": true
@@ -7054,7 +7387,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-28T17:25:00.000Z",
+    "start": "2026-12-29T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": true
@@ -9203,7 +9536,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-02T17:05:00.000Z",
+    "start": "2027-01-02T17:10:00.000Z",
     "zender": "NPO 2",
     "titel": "Klaas kan alles",
     "herhaling": true
@@ -9448,7 +9781,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-28T17:25:00.000Z",
+    "start": "2026-12-29T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": true
@@ -9484,7 +9817,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-28T17:45:00.000Z",
+    "start": "2026-12-29T17:45:00.000Z",
     "zender": "NPO 2",
     "titel": "Het klokhuis",
     "herhaling": false
