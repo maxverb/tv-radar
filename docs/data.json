@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-30T02:15:39.960Z",
+ "gemaakt": "2026-12-30T12:48:26.288Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 0,
-   "melding": "4 van 4 bronnen bereikbaar, 0 nieuwe artikelen gelezen",
-   "op": "2026-12-30T02:15:39.960Z"
+   "aantal": 10,
+   "melding": "4 van 4 bronnen bereikbaar, 10 nieuwe artikelen gelezen",
+   "op": "2026-12-30T12:48:26.288Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,96 @@
    "ok": true,
    "aantal": 49,
    "melding": "49 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-30T02:15:39.960Z"
+   "op": "2026-12-30T12:48:26.288Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 4,
-   "melding": "4 nieuwe uitzendingen doorzocht, bij 29 is er (nog) geen ondertitel",
-   "op": "2026-12-30T02:15:39.960Z"
+   "aantal": 25,
+   "melding": "25 nieuwe uitzendingen doorzocht, bij 48 is er (nog) geen ondertitel",
+   "op": "2026-12-30T12:48:26.288Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2600,
-   "melding": "2600 uitzendingen gelezen",
-   "op": "2026-12-30T02:15:39.960Z"
+   "aantal": 2601,
+   "melding": "2601 uitzendingen gelezen",
+   "op": "2026-12-30T12:48:26.288Z"
   }
  ],
  "telling": {
-  "beoordeeld": 3,
+  "beoordeeld": 6,
   "nieuw": 2,
-  "moment": 2,
-  "dubbel": 0,
+  "moment": 0,
+  "dubbel": 5,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "rijnmond|rotterdam|andre hazes jr alweer verloofd wie vraagt hij in 2027 ten huwelijk",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": null,
+   "zender": null,
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-30T12:48:26.288Z",
+   "bijgewerkt": "2026-12-30T12:48:26.288Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-30T12:48:26.288Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "naar Monique en in december 2020 ging hij voor háár op één knie. Dat prachtige aanzoek in Rotterdam op die hele mooie locatie met al die kaarsen en al. Nou, we hebben het allemaal gezien.”…",
+     "citaat": "",
+     "bron": "Mediacourant",
+     "soort": "nieuws",
+     "url": "https://www.mediacourant.nl/2026/12/andre-hazes-jr-alweer-verloofd-wie-vraagt-hij-in-2027-ten-huwelijk/",
+     "titel": "André Hazes jr. alwéér verloofd: wie vraagt hij in 2027 ten huwelijk?",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|voorne aan zee|binnenkijken bij els uit b b vol liefde appartement in rockanje te koop",
+   "omroep": "rijnmond",
+   "gemeente": "Voorne aan Zee",
+   "plaats": "Rockanje",
+   "persoon": null,
+   "programma": null,
+   "zender": null,
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-30T12:48:26.288Z",
+   "bijgewerkt": "2026-12-30T12:48:26.288Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-30T12:48:26.288Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Binnenkijken bij Els uit B&B Vol Liefde: appartement in Rockanje te koop Binnenkijken bij Els uit B&B Vol Liefde: appartement in Rockanje te koop Reality Binnenkijken bij Els uit B&B Vol",
+     "citaat": "",
+     "bron": "TVgids.nl",
+     "soort": "nieuws",
+     "url": "https://www.tvgids.nl/nieuws/reality/binnenkijken-bij-els-b-en-b-vol-liefde-appartement-rockanje-te-koop-reality",
+     "titel": "Binnenkijken bij Els uit B&B Vol Liefde: appartement in Rockanje te koop",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
   {
    "sleutel": "west|haaglanden|p i haaglanden",
    "omroep": "west",
@@ -1091,7 +1153,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-30T10:50:00.000Z",
+    "start": "2026-12-31T10:55:00.000Z",
     "zender": "NPO 2",
     "titel": "Sneeuwpret",
     "herhaling": true
@@ -6868,7 +6930,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-30T09:55:00.000Z",
+    "start": "2026-12-31T09:47:00.000Z",
     "zender": "NPO 2",
     "titel": "Sesamstraat: 10 voor ...",
     "herhaling": true
