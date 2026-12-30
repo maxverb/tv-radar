@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-29T21:49:48.067Z",
+ "gemaakt": "2026-12-30T02:15:39.960Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 7,
-   "melding": "4 van 4 bronnen bereikbaar, 7 nieuwe artikelen gelezen",
-   "op": "2026-12-29T21:49:48.067Z"
+   "aantal": 0,
+   "melding": "4 van 4 bronnen bereikbaar, 0 nieuwe artikelen gelezen",
+   "op": "2026-12-30T02:15:39.960Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,321 @@
    "ok": true,
    "aantal": 49,
    "melding": "49 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-29T21:49:48.067Z"
+   "op": "2026-12-30T02:15:39.960Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 25,
-   "melding": "25 nieuwe uitzendingen doorzocht, bij 28 is er (nog) geen ondertitel",
-   "op": "2026-12-29T21:49:48.067Z"
+   "aantal": 4,
+   "melding": "4 nieuwe uitzendingen doorzocht, bij 29 is er (nog) geen ondertitel",
+   "op": "2026-12-30T02:15:39.960Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2615,
-   "melding": "2615 uitzendingen gelezen",
-   "op": "2026-12-29T21:49:48.067Z"
+   "aantal": 2600,
+   "melding": "2600 uitzendingen gelezen",
+   "op": "2026-12-30T02:15:39.960Z"
   }
  ],
  "telling": {
-  "beoordeeld": 11,
-  "nieuw": 11,
-  "moment": 5,
-  "dubbel": 2,
+  "beoordeeld": 3,
+  "nieuw": 2,
+  "moment": 2,
+  "dubbel": 0,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "west|haaglanden|p i haaglanden",
+   "omroep": "west",
+   "gemeente": "Haaglanden",
+   "plaats": "Haaglanden",
+   "persoon": null,
+   "programma": "P.I. Haaglanden",
+   "zender": "RTL 5",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-15T15:44:11.392Z",
+   "bijgewerkt": "2026-12-30T02:15:39.960Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-15T15:44:11.392Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "P.I. Haaglanden. Beveiliger John gaat op een vechtpartij tussen twee gedetineerden af waarbij een collega betrokken is geraakt.",
+     "citaat": "",
+     "bron": "Tv-gids RTL 5",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl5",
+     "titel": "P.I. Haaglanden",
+     "uitzending": "2026-12-22T19:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-16T01:07:52.952Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "P.I. Haaglanden. Beveiliger John gaat op een vechtpartij tussen twee gedetineerden af waarbij een collega betrokken is geraakt.",
+     "citaat": "",
+     "bron": "Tv-gids RTL 5",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl5",
+     "titel": "P.I. Haaglanden",
+     "uitzending": "2026-12-23T16:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-20T00:01:48.384Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "P.I. Haaglanden. Beveiliger John gaat op een vechtpartij tussen twee gedetineerden af waarbij een collega betrokken is geraakt.",
+     "citaat": "",
+     "bron": "Tv-gids RTL 5",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl5",
+     "titel": "P.I. Haaglanden",
+     "uitzending": "2026-12-27T17:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-22T02:52:43.411Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "P.I. Haaglanden. Physician assistant Lotte is druk met een hongerstaker en een aan GHB-verslaafde gedetineerde die verplicht moet...",
+     "citaat": "",
+     "bron": "Tv-gids RTL 5",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl5",
+     "titel": "P.I. Haaglanden",
+     "uitzending": "2026-12-29T19:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-23T01:45:28.417Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "P.I. Haaglanden. Physician assistant Lotte is druk met een hongerstaker en een aan GHB-verslaafde gedetineerde die verplicht moet...",
+     "citaat": "",
+     "bron": "Tv-gids RTL 5",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl5",
+     "titel": "P.I. Haaglanden",
+     "uitzending": "2026-12-30T16:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-27T01:01:55.228Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "P.I. Haaglanden. Physician assistant Lotte is druk met een hongerstaker en een aan GHB-verslaafde gedetineerde die verplicht moet...",
+     "citaat": "",
+     "bron": "Tv-gids RTL 5",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl5",
+     "titel": "P.I. Haaglanden",
+     "uitzending": "2027-01-03T17:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "P.I. Haaglanden. Behandelcoördinator Reineke heeft haar handen vol aan een ernstig gestoorde gedetineerde die te gevaarlijk is om bij..",
+     "citaat": "",
+     "bron": "Tv-gids RTL 5",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl5",
+     "titel": "P.I. Haaglanden",
+     "uitzending": "2027-01-05T19:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-30T02:15:39.960Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "P.I. Haaglanden. Behandelcoördinator Reineke heeft haar handen vol aan een ernstig gestoorde gedetineerde die te gevaarlijk is om bij..",
+     "citaat": "",
+     "bron": "Tv-gids RTL 5",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl5",
+     "titel": "P.I. Haaglanden",
+     "uitzending": "2027-01-06T16:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-30T16:58:00.000Z",
+    "zender": "RTL 5",
+    "titel": "P.I. Haaglanden",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|overtreders",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Overtreders",
+   "zender": "SBS6",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T00:44:50.476Z",
+   "bijgewerkt": "2026-12-30T02:15:39.960Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T00:44:50.476Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2026-12-28T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-22T02:52:43.411Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2026-12-29T11:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-28T01:43:07.338Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. De akoestiek is vreselijk in Den Haag, Anil verstoort een dansvoorstelling en waarom vissen twee Duitse kinderen in...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-04T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. De akoestiek is vreselijk in Den Haag, Anil verstoort een dansvoorstelling en waarom vissen twee Duitse kinderen in...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-05T11:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-30T02:15:39.960Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Bekende meelopers in Rotterdam, een duur rondje indrinken in Den Haag en een tentje middenin Helmond.",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-06T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-30T17:58:00.000Z",
+    "zender": "SBS6",
+    "titel": "Overtreders",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|van kan tot claudia de traditie van de oudejaarsconference",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdamse",
+   "persoon": null,
+   "programma": "Van Kan tot Claudia: De Traditie van de Oudejaarsconference",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-30T02:15:39.960Z",
+   "bijgewerkt": "2026-12-30T02:15:39.960Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-30T02:15:39.960Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ek op droogbloemen. Zijn hele tuin staat vol met dode Afrikaantjes. Wist je dat niet? Een Rotterdamse hoer stormt een kroeg binnen en die barkeeper zegt: Heb je peper in je reet? Die hoer zegt: Nou,…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/van-kan-tot-claudia-de-traditie-van-de-oudejaarsconference/seizoen-1/het-was-me-het-jaartje-wel_2",
+     "titel": "Van Kan tot Claudia: De Traditie van de Oudejaarsconference",
+     "uitzending": "2026-12-29T21:45:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "16:24"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-30T21:55:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Van Kan tot Claudia: De traditie van de oudejaarsconference",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|overtreders",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Overtreders",
+   "zender": "SBS6",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-30T02:15:39.960Z",
+   "bijgewerkt": "2026-12-30T02:15:39.960Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-30T02:15:39.960Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Bekende meelopers in Rotterdam, een duur rondje indrinken in Den Haag en een tentje middenin Helmond.",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-06T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-30T17:58:00.000Z",
+    "zender": "SBS6",
+    "titel": "Overtreders",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "west|leiden|noord zuid oost west",
    "omroep": "west",
@@ -812,120 +1099,6 @@
    "status": "genoemd"
   },
   {
-   "sleutel": "west|haaglanden|p i haaglanden",
-   "omroep": "west",
-   "gemeente": "Haaglanden",
-   "plaats": "Haaglanden",
-   "persoon": null,
-   "programma": "P.I. Haaglanden",
-   "zender": "RTL 5",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-15T15:44:11.392Z",
-   "bijgewerkt": "2026-12-29T00:10:58.354Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-15T15:44:11.392Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "P.I. Haaglanden. Beveiliger John gaat op een vechtpartij tussen twee gedetineerden af waarbij een collega betrokken is geraakt.",
-     "citaat": "",
-     "bron": "Tv-gids RTL 5",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/rtl5",
-     "titel": "P.I. Haaglanden",
-     "uitzending": "2026-12-22T19:30:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-16T01:07:52.952Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "P.I. Haaglanden. Beveiliger John gaat op een vechtpartij tussen twee gedetineerden af waarbij een collega betrokken is geraakt.",
-     "citaat": "",
-     "bron": "Tv-gids RTL 5",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/rtl5",
-     "titel": "P.I. Haaglanden",
-     "uitzending": "2026-12-23T16:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-20T00:01:48.384Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "P.I. Haaglanden. Beveiliger John gaat op een vechtpartij tussen twee gedetineerden af waarbij een collega betrokken is geraakt.",
-     "citaat": "",
-     "bron": "Tv-gids RTL 5",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/rtl5",
-     "titel": "P.I. Haaglanden",
-     "uitzending": "2026-12-27T17:30:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-22T02:52:43.411Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "P.I. Haaglanden. Physician assistant Lotte is druk met een hongerstaker en een aan GHB-verslaafde gedetineerde die verplicht moet...",
-     "citaat": "",
-     "bron": "Tv-gids RTL 5",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/rtl5",
-     "titel": "P.I. Haaglanden",
-     "uitzending": "2026-12-29T19:30:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-23T01:45:28.417Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "P.I. Haaglanden. Physician assistant Lotte is druk met een hongerstaker en een aan GHB-verslaafde gedetineerde die verplicht moet...",
-     "citaat": "",
-     "bron": "Tv-gids RTL 5",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/rtl5",
-     "titel": "P.I. Haaglanden",
-     "uitzending": "2026-12-30T16:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-27T01:01:55.228Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "P.I. Haaglanden. Physician assistant Lotte is druk met een hongerstaker en een aan GHB-verslaafde gedetineerde die verplicht moet...",
-     "citaat": "",
-     "bron": "Tv-gids RTL 5",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/rtl5",
-     "titel": "P.I. Haaglanden",
-     "uitzending": "2027-01-03T17:30:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-29T00:10:58.354Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "P.I. Haaglanden. Behandelcoördinator Reineke heeft haar handen vol aan een ernstig gestoorde gedetineerde die te gevaarlijk is om bij..",
-     "citaat": "",
-     "bron": "Tv-gids RTL 5",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/rtl5",
-     "titel": "P.I. Haaglanden",
-     "uitzending": "2027-01-05T19:30:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-30T16:58:00.000Z",
-    "zender": "RTL 5",
-    "titel": "P.I. Haaglanden",
-    "herhaling": true
-   },
-   "status": "genoemd"
-  },
-  {
    "sleutel": "rijnmond|rotterdam|noord zuid oost west",
    "omroep": "rijnmond",
    "gemeente": "Rotterdam",
@@ -996,81 +1169,6 @@
     "start": "2026-12-30T14:20:00.000Z",
     "zender": "NPO 1",
     "titel": "Noord-Zuid-Oost-West",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "west|den haag|overtreders",
-   "omroep": "west",
-   "gemeente": "Den Haag",
-   "plaats": "Den Haag",
-   "persoon": null,
-   "programma": "Overtreders",
-   "zender": "SBS6",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-21T00:44:50.476Z",
-   "bijgewerkt": "2026-12-29T00:10:58.354Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-21T00:44:50.476Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2026-12-28T18:00:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-22T02:52:43.411Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2026-12-29T11:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-28T01:43:07.338Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. De akoestiek is vreselijk in Den Haag, Anil verstoort een dansvoorstelling en waarom vissen twee Duitse kinderen in...",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2027-01-04T18:00:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-29T00:10:58.354Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. De akoestiek is vreselijk in Den Haag, Anil verstoort een dansvoorstelling en waarom vissen twee Duitse kinderen in...",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2027-01-05T11:15:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-30T17:58:00.000Z",
-    "zender": "SBS6",
-    "titel": "Overtreders",
     "herhaling": false
    },
    "status": "genoemd"
@@ -2792,7 +2890,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-29T22:50:00.000Z",
+    "start": "2026-12-30T23:10:00.000Z",
     "zender": "NPO 2",
     "titel": "De nachtzoen",
     "herhaling": true
@@ -5969,7 +6067,12 @@
      "tijdcode": "0:53"
     }
    ],
-   "volgende": null,
+   "volgende": {
+    "start": "2027-01-06T21:55:00.000Z",
+    "zender": "NPO 3",
+    "titel": "NPO Cultuur",
+    "herhaling": false
+   },
    "status": "genoemd"
   },
   {
@@ -9920,7 +10023,12 @@
      "tijdcode": "1:48"
     }
    ],
-   "volgende": null,
+   "volgende": {
+    "start": "2027-01-06T20:15:00.000Z",
+    "zender": "NPO 3",
+    "titel": "Powned of view",
+    "herhaling": true
+   },
    "status": "genoemd"
   },
   {
