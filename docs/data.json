@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-30T12:48:26.288Z",
+ "gemaakt": "2026-12-30T21:19:47.359Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 10,
-   "melding": "4 van 4 bronnen bereikbaar, 10 nieuwe artikelen gelezen",
-   "op": "2026-12-30T12:48:26.288Z"
+   "aantal": 7,
+   "melding": "4 van 4 bronnen bereikbaar, 7 nieuwe artikelen gelezen",
+   "op": "2026-12-30T21:19:47.359Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,509 @@
    "ok": true,
    "aantal": 49,
    "melding": "49 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-30T12:48:26.288Z"
+   "op": "2026-12-30T21:19:47.359Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 25,
-   "melding": "25 nieuwe uitzendingen doorzocht, bij 48 is er (nog) geen ondertitel",
-   "op": "2026-12-30T12:48:26.288Z"
+   "aantal": 23,
+   "melding": "23 nieuwe uitzendingen doorzocht, bij 32 is er (nog) geen ondertitel",
+   "op": "2026-12-30T21:19:47.359Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2601,
-   "melding": "2601 uitzendingen gelezen",
-   "op": "2026-12-30T12:48:26.288Z"
+   "aantal": 2604,
+   "melding": "2604 uitzendingen gelezen",
+   "op": "2026-12-30T21:19:47.359Z"
   }
  ],
  "telling": {
   "beoordeeld": 6,
-  "nieuw": 2,
-  "moment": 0,
-  "dubbel": 5,
+  "nieuw": 6,
+  "moment": 3,
+  "dubbel": 3,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "rijnmond|rotterdam|noord zuid oost west",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Noord-Zuid-Oost-West",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-16T01:07:52.952Z",
+   "bijgewerkt": "2026-12-30T21:19:47.359Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-16T01:07:52.952Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "n. Ik vond het hartstikke leuk. Ik ook. De singels hier behoren tot de mooiste plekken in Rotterdam. Maar het staat wel in schril contrast met de reden waarom ze hier zo idyllisch bij liggen.…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_681",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-15T17:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:20"
+    },
+    {
+     "gezien": "2026-12-22T02:52:43.411Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "aars. In Droge Voeten, Natte Voeten kijkt presentator Florian Franken naar de link tussen Rotterdam en Vaticaanstad.",
+     "citaat": "",
+     "bron": "NPO-gids NPO 1",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-29T14:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-22T20:50:39.856Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "kig. Dank je wel voor alles. Graag gedaan. Het Berg- en Broekpark hier in het noorden van Rotterdam... is een mooi en rustig park, waar een speciaal veld is ingericht. Waar, en dat wist ik dus…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/natuurlijk-droge-voeten-natte-voeten",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-22T14:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:36"
+    },
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "!: schorzijdebijen en schorviltbijen. In Droge voeten, natte voeten: opslag regenwater in Rotterdam. In De Oosterse Collectie in Leiden: een reis naar het hedendaagse Midden-Oosten.",
+     "citaat": "",
+     "bron": "NPO-gids NPO 1",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2027-01-05T14:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-30T21:19:47.359Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "orlog. Vlak na de oorlog? Ik heb die kogelgaten nog hier... in Bezuidenhout gezien. En in Rotterdam. Ja. Was een grote puinhoop. Dan was u een heel klein jongetje nog dan. Ja, toen was ik acht jaar.…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_685",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-30T14:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:24"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-31T14:20:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Noord-Zuid-Oost-West",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|leiden|noord zuid oost west",
+   "omroep": "west",
+   "gemeente": "Leiden",
+   "plaats": "Leiden",
+   "persoon": null,
+   "programma": "Noord-Zuid-Oost-West",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-16T01:07:52.952Z",
+   "bijgewerkt": "2026-12-30T21:19:47.359Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-16T01:07:52.952Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "[9:03] Ik vind het een prachtig plekje. En heel leuk voor kinderen. Heb jij kinderen? Ja, ik heb twee kinderen. Hoe oud zijn ze? V",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_681",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-15T17:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:20"
+    },
+    {
+     "gezien": "2026-12-22T20:50:39.856Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "derlandse Laila al-Zwaini... door de oosterse collectie van de Universitaire Bibliotheken Leiden. Ze zwerft door de stad op zoek naar de overblijfselen... uit het Midden-Oosten en achterhaalt waarom…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/natuurlijk-droge-voeten-natte-voeten",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-22T14:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:36"
+    },
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Noord-Zuid-Oost-West. Natuurlijk! - Droge voeten, natte voeten - De Oosterse Collectie In Leiden. In Natuurlijk!: schorzijdebijen en schorviltbijen. In Droge voeten, natte voeten: opslag regenwater…",
+     "citaat": "",
+     "bron": "NPO-gids NPO 1",
+     "soort": "gids",
+     "url": "https://npo.nl/start/gids",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2027-01-05T14:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-29T21:49:48.067Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Wikipedia goed onderzocht. Ja. We moeten door, jongens! Ik sta hier in de Pieterskerk in Leiden. Ik ben een dochter van twee religies. Mijn vader is een Arabische moslim uit Bagdad... mijn moeder…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_687",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-29T14:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:42"
+    },
+    {
+     "gezien": "2026-12-30T21:19:47.359Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "aiden zo bijzonder? Ja, ze natuurlijk jaar geleden live gezien. In de Groenoordhallen, in Leiden. En, ja. Ze hebben iets... in zich wat geen enkele andere rockband heeft, of... Dat dacht ik nou bij…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_685",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-30T14:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:24"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-31T14:20:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Noord-Zuid-Oost-West",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|noord zuid oost west",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Noord-Zuid-Oost-West",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-17T01:56:09.190Z",
+   "bijgewerkt": "2026-12-30T21:19:47.359Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-17T01:56:09.190Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "dacht u: Ik ga toch eens daar kijken. En ik bleef. En u bleef. En waar kwam u terecht? In Den Haag. In Den Haag? Ik kwam hier met Pasen '69. Ik kwam hier aan met een koffer. Met de trein ben ik…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_683",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-16T17:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "26:40"
+    },
+    {
+     "gezien": "2026-12-17T19:43:28.241Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "en, het is echt waar. Het NK tegelwippen, je verzint 'm niet. Echt waar. Vorig jaar heeft Den Haag gewonnen, maar ik wil dat Utrecht gaat winnen. En dat is een oproep aan mensen met een tegeltuin...…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_682",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-17T17:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "25:06"
+    },
+    {
+     "gezien": "2026-12-23T20:39:47.201Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "n waar komt dat vandaan, dat idee? Het is een samenwerking met het conservatorium hier in Den Haag. En we gaan muziek brengen... aan kinderen die dat denk ik goed kunnen gebruiken. We hebben veel…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/de-geheimen-van-het-palmhoutwrak-hoe-gaat-het",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-23T14:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "27:25"
+    },
+    {
+     "gezien": "2026-12-29T21:49:48.067Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "religies. Mijn vader is een Arabische moslim uit Bagdad... mijn moeder een katholiek uit Den Haag. We denken bij het Midden-Oosten vooral aan de islam. Maar er waren veel verschillende religies. In…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_687",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-29T14:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:42"
+    },
+    {
+     "gezien": "2026-12-30T21:19:47.359Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "reselijk koud hier? Het was hartstikke koud. 7 augustus 1946. Koud! Regen. Het was op z'n Haags gezegd kloteweer. Kloteweer. Haha! Maar wat was de reden dat uw vader en moeder met u samen hier…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_685",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-30T14:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:24"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-31T14:20:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Noord-Zuid-Oost-West",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|koninklijke familie negeert zwaaiende corry konings strakke blik",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": null,
+   "zender": null,
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-30T21:19:47.359Z",
+   "bijgewerkt": "2026-12-30T21:19:47.359Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-30T21:19:47.359Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "blikt in een groot eindejaarsinterview met het AD terug op haar bijzondere uitstapje naar Den Haag. Haar aanwezigheid bleef bepaald niet onopgemerkt. Toen ze in haar chique blauwe outfit tussen de…",
+     "citaat": "",
+     "bron": "Mediacourant",
+     "soort": "nieuws",
+     "url": "https://www.mediacourant.nl/2026/12/koninklijke-familie-negeert-zwaaiende-corry-konings-strakke-blik/",
+     "titel": "Koninklijke familie negeert zwaaiende Corry Konings: ‘Strakke blik’",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|rijswijk|noord zuid oost west",
+   "omroep": "west",
+   "gemeente": "Rijswijk",
+   "plaats": "Rijswijk",
+   "persoon": null,
+   "programma": "Noord-Zuid-Oost-West",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-30T21:19:47.359Z",
+   "bijgewerkt": "2026-12-30T21:19:47.359Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-30T21:19:47.359Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "r een wereld voor je open. En je hebt mooie... Pantoffeltjes. Pompoenen aan. Ik moet naar Rijswijk. Ik word overgeplaatst. Wat is er allemaal aan de hand? Vertel eens even? Ik heb COPD. Ja. En dan…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_685",
+     "titel": "Noord-Zuid-Oost-West",
+     "uitzending": "2026-12-30T14:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:24"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-31T14:20:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Noord-Zuid-Oost-West",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|leiden|grand hotel aan zee",
+   "omroep": "west",
+   "gemeente": "Leiden",
+   "plaats": "Leiden",
+   "persoon": null,
+   "programma": "Grand Hotel aan Zee",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-30T21:19:47.359Z",
+   "bijgewerkt": "2026-12-30T21:19:47.359Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-30T21:19:47.359Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "k het seizoen moet openen in het zwart? Laat staan mijn intrede doen bij de damessalon in Leiden. Het zijn allemaal vrouwen van de elite. Ik heb één keer de kans om een indruk te maken. Wilt u dat…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/grand-hotel-aan-zee/seizoen-1/grand-hotel-aan-zee",
+     "titel": "Grand Hotel aan Zee",
+     "uitzending": "2026-12-30T19:40:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "3:25"
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-06T19:40:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Grand Hotel aan Zee",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|grand hotel aan zee",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Scheveningen",
+   "persoon": null,
+   "programma": "Grand Hotel aan Zee",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-30T21:19:47.359Z",
+   "bijgewerkt": "2026-12-30T21:19:47.359Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-30T21:19:47.359Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "hoofd in de huishouding gearriveerd? Meneer Cornelissen heeft haar ontvangen. Ze komt uit Scheveningen? Ze heeft voor het badhuis gewerkt, hoorde ik. Het badhuis van Scheveningen? Nee, dat is van…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/grand-hotel-aan-zee/seizoen-1/grand-hotel-aan-zee",
+     "titel": "Grand Hotel aan Zee",
+     "uitzending": "2026-12-30T19:40:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "3:25"
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-06T19:40:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Grand Hotel aan Zee",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|katwijk|grand hotel aan zee",
+   "omroep": "west",
+   "gemeente": "Katwijk",
+   "plaats": "Katwijk",
+   "persoon": null,
+   "programma": "Grand Hotel aan Zee",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-30T21:19:47.359Z",
+   "bijgewerkt": "2026-12-30T21:19:47.359Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-30T21:19:47.359Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "heeft voor het badhuis gewerkt, hoorde ik. Het badhuis van Scheveningen? Nee, dat is van Katwijk. Hoe heet ze? De echte vraag is: Waarom komt een Scheveningse van een luxe badhuis naar een hotel in…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/grand-hotel-aan-zee/seizoen-1/grand-hotel-aan-zee",
+     "titel": "Grand Hotel aan Zee",
+     "uitzending": "2026-12-30T19:40:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "3:25"
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-06T19:40:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Grand Hotel aan Zee",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|noordwijk|grand hotel aan zee",
+   "omroep": "west",
+   "gemeente": "Noordwijk",
+   "plaats": "Noordwijk",
+   "persoon": null,
+   "programma": "Grand Hotel aan Zee",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-30T21:19:47.359Z",
+   "bijgewerkt": "2026-12-30T21:19:47.359Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-30T21:19:47.359Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "e? De echte vraag is: Waarom komt een Scheveningse van een luxe badhuis naar een hotel in Noordwijk? Mevrouw Von Wiegmann heeft grootse plannen. Alles hangt af van dit seizoen, Suusje. Goedemorgen.…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/grand-hotel-aan-zee/seizoen-1/grand-hotel-aan-zee",
+     "titel": "Grand Hotel aan Zee",
+     "uitzending": "2026-12-30T19:40:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "3:25"
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-06T19:40:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Grand Hotel aan Zee",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "rijnmond|rotterdam|andre hazes jr alweer verloofd wie vraagt hij in 2027 ten huwelijk",
    "omroep": "rijnmond",
@@ -265,7 +740,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-30T16:58:00.000Z",
+    "start": "2027-01-03T17:30:00.000Z",
     "zender": "RTL 5",
     "titel": "P.I. Haaglanden",
     "herhaling": true
@@ -353,7 +828,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-30T17:58:00.000Z",
+    "start": "2026-12-31T17:57:00.000Z",
     "zender": "SBS6",
     "titel": "Overtreders",
     "herhaling": false
@@ -425,84 +900,9 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-30T17:58:00.000Z",
+    "start": "2026-12-31T17:57:00.000Z",
     "zender": "SBS6",
     "titel": "Overtreders",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "west|leiden|noord zuid oost west",
-   "omroep": "west",
-   "gemeente": "Leiden",
-   "plaats": "Leiden",
-   "persoon": null,
-   "programma": "Noord-Zuid-Oost-West",
-   "zender": "NPO 2",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-16T01:07:52.952Z",
-   "bijgewerkt": "2026-12-29T21:49:48.067Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-16T01:07:52.952Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "[9:03] Ik vind het een prachtig plekje. En heel leuk voor kinderen. Heb jij kinderen? Ja, ik heb twee kinderen. Hoe oud zijn ze? V",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_681",
-     "titel": "Noord-Zuid-Oost-West",
-     "uitzending": "2026-12-15T17:30:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "9:20"
-    },
-    {
-     "gezien": "2026-12-22T20:50:39.856Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "derlandse Laila al-Zwaini... door de oosterse collectie van de Universitaire Bibliotheken Leiden. Ze zwerft door de stad op zoek naar de overblijfselen... uit het Midden-Oosten en achterhaalt waarom…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/natuurlijk-droge-voeten-natte-voeten",
-     "titel": "Noord-Zuid-Oost-West",
-     "uitzending": "2026-12-22T14:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "9:36"
-    },
-    {
-     "gezien": "2026-12-29T00:10:58.354Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Noord-Zuid-Oost-West. Natuurlijk! - Droge voeten, natte voeten - De Oosterse Collectie In Leiden. In Natuurlijk!: schorzijdebijen en schorviltbijen. In Droge voeten, natte voeten: opslag regenwater…",
-     "citaat": "",
-     "bron": "NPO-gids NPO 1",
-     "soort": "gids",
-     "url": "https://npo.nl/start/gids",
-     "titel": "Noord-Zuid-Oost-West",
-     "uitzending": "2027-01-05T14:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-29T21:49:48.067Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Wikipedia goed onderzocht. Ja. We moeten door, jongens! Ik sta hier in de Pieterskerk in Leiden. Ik ben een dochter van twee religies. Mijn vader is een Arabische moslim uit Bagdad... mijn moeder…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_687",
-     "titel": "Noord-Zuid-Oost-West",
-     "uitzending": "2026-12-29T14:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "9:42"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-30T14:20:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Noord-Zuid-Oost-West",
     "herhaling": false
    },
    "status": "genoemd"
@@ -565,81 +965,6 @@
    "status": "genoemd"
   },
   {
-   "sleutel": "west|den haag|noord zuid oost west",
-   "omroep": "west",
-   "gemeente": "Den Haag",
-   "plaats": "Den Haag",
-   "persoon": null,
-   "programma": "Noord-Zuid-Oost-West",
-   "zender": "NPO 2",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-17T01:56:09.190Z",
-   "bijgewerkt": "2026-12-29T21:49:48.067Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-17T01:56:09.190Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "dacht u: Ik ga toch eens daar kijken. En ik bleef. En u bleef. En waar kwam u terecht? In Den Haag. In Den Haag? Ik kwam hier met Pasen '69. Ik kwam hier aan met een koffer. Met de trein ben ik…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_683",
-     "titel": "Noord-Zuid-Oost-West",
-     "uitzending": "2026-12-16T17:30:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "26:40"
-    },
-    {
-     "gezien": "2026-12-17T19:43:28.241Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "en, het is echt waar. Het NK tegelwippen, je verzint 'm niet. Echt waar. Vorig jaar heeft Den Haag gewonnen, maar ik wil dat Utrecht gaat winnen. En dat is een oproep aan mensen met een tegeltuin...…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_682",
-     "titel": "Noord-Zuid-Oost-West",
-     "uitzending": "2026-12-17T17:30:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "25:06"
-    },
-    {
-     "gezien": "2026-12-23T20:39:47.201Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "n waar komt dat vandaan, dat idee? Het is een samenwerking met het conservatorium hier in Den Haag. En we gaan muziek brengen... aan kinderen die dat denk ik goed kunnen gebruiken. We hebben veel…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/de-geheimen-van-het-palmhoutwrak-hoe-gaat-het",
-     "titel": "Noord-Zuid-Oost-West",
-     "uitzending": "2026-12-23T14:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "27:25"
-    },
-    {
-     "gezien": "2026-12-29T21:49:48.067Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "religies. Mijn vader is een Arabische moslim uit Bagdad... mijn moeder een katholiek uit Den Haag. We denken bij het Midden-Oosten vooral aan de islam. Maar er waren veel verschillende religies. In…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_687",
-     "titel": "Noord-Zuid-Oost-West",
-     "uitzending": "2026-12-29T14:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "9:42"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-30T14:20:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Noord-Zuid-Oost-West",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
    "sleutel": "rijnmond|rotterdam|een huis vol",
    "omroep": "rijnmond",
    "gemeente": "Rotterdam",
@@ -694,7 +1019,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-30T18:05:00.000Z",
+    "start": "2026-12-31T18:05:00.000Z",
     "zender": "NPO 1",
     "titel": "Een huis vol",
     "herhaling": false
@@ -947,7 +1272,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-30T14:20:00.000Z",
+    "start": "2026-12-31T14:20:00.000Z",
     "zender": "NPO 1",
     "titel": "Noord-Zuid-Oost-West",
     "herhaling": false
@@ -1161,81 +1486,6 @@
    "status": "genoemd"
   },
   {
-   "sleutel": "rijnmond|rotterdam|noord zuid oost west",
-   "omroep": "rijnmond",
-   "gemeente": "Rotterdam",
-   "plaats": "Rotterdam",
-   "persoon": null,
-   "programma": "Noord-Zuid-Oost-West",
-   "zender": "NPO 2",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-16T01:07:52.952Z",
-   "bijgewerkt": "2026-12-29T00:10:58.354Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-16T01:07:52.952Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "n. Ik vond het hartstikke leuk. Ik ook. De singels hier behoren tot de mooiste plekken in Rotterdam. Maar het staat wel in schril contrast met de reden waarom ze hier zo idyllisch bij liggen.…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/noord-zuid-oost-west_681",
-     "titel": "Noord-Zuid-Oost-West",
-     "uitzending": "2026-12-15T17:30:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "9:20"
-    },
-    {
-     "gezien": "2026-12-22T02:52:43.411Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "aars. In Droge Voeten, Natte Voeten kijkt presentator Florian Franken naar de link tussen Rotterdam en Vaticaanstad.",
-     "citaat": "",
-     "bron": "NPO-gids NPO 1",
-     "soort": "gids",
-     "url": "https://npo.nl/start/gids",
-     "titel": "Noord-Zuid-Oost-West",
-     "uitzending": "2026-12-29T14:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-22T20:50:39.856Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "kig. Dank je wel voor alles. Graag gedaan. Het Berg- en Broekpark hier in het noorden van Rotterdam... is een mooi en rustig park, waar een speciaal veld is ingericht. Waar, en dat wist ik dus…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/noord-zuid-oost-west/seizoen-7/natuurlijk-droge-voeten-natte-voeten",
-     "titel": "Noord-Zuid-Oost-West",
-     "uitzending": "2026-12-22T14:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "9:36"
-    },
-    {
-     "gezien": "2026-12-29T00:10:58.354Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "!: schorzijdebijen en schorviltbijen. In Droge voeten, natte voeten: opslag regenwater in Rotterdam. In De Oosterse Collectie in Leiden: een reis naar het hedendaagse Midden-Oosten.",
-     "citaat": "",
-     "bron": "NPO-gids NPO 1",
-     "soort": "gids",
-     "url": "https://npo.nl/start/gids",
-     "titel": "Noord-Zuid-Oost-West",
-     "uitzending": "2027-01-05T14:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-30T14:20:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Noord-Zuid-Oost-West",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
    "sleutel": "rijnmond|rotterdam|top 2000 a gogo",
    "omroep": "rijnmond",
    "gemeente": "Rotterdam",
@@ -1313,7 +1563,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-30T18:05:00.000Z",
+    "start": "2026-12-31T18:05:00.000Z",
     "zender": "NPO 1",
     "titel": "Een huis vol",
     "herhaling": false
@@ -1349,7 +1599,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-30T18:05:00.000Z",
+    "start": "2026-12-31T18:05:00.000Z",
     "zender": "NPO 1",
     "titel": "Een huis vol",
     "herhaling": false
@@ -2002,7 +2252,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-30T18:00:00.000Z",
+    "start": "2026-12-31T18:00:00.000Z",
     "zender": "NPO 2",
     "titel": "Jeugdjournaal",
     "herhaling": false
@@ -3068,7 +3318,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T13:55:00.000Z",
+    "start": "2027-01-01T14:01:00.000Z",
     "zender": "RTL 4",
     "titel": "The Pianoman: De grootste pianobar van Nederland",
     "herhaling": true
@@ -3396,7 +3646,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-30T18:15:00.000Z",
+    "start": "2026-12-31T18:15:00.000Z",
     "zender": "NPO 2",
     "titel": "Waku waku",
     "herhaling": false
@@ -3737,7 +3987,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-30T17:58:00.000Z",
+    "start": "2026-12-31T17:57:00.000Z",
     "zender": "SBS6",
     "titel": "Overtreders",
     "herhaling": false
@@ -4713,7 +4963,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-30T17:25:00.000Z",
+    "start": "2026-12-31T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": true
@@ -7377,7 +7627,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-30T17:25:00.000Z",
+    "start": "2026-12-31T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": true
@@ -8061,7 +8311,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-30T17:25:00.000Z",
+    "start": "2026-12-31T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": true
@@ -10460,7 +10710,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-30T17:25:00.000Z",
+    "start": "2026-12-31T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": true
