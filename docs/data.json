@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-31T13:03:15.486Z",
+ "gemaakt": "2026-12-31T21:22:46.483Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 14,
-   "melding": "4 van 4 bronnen bereikbaar, 14 nieuwe artikelen gelezen",
-   "op": "2026-12-31T13:03:15.486Z"
+   "aantal": 3,
+   "melding": "4 van 4 bronnen bereikbaar, 3 nieuwe artikelen gelezen",
+   "op": "2026-12-31T21:22:46.483Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,189 @@
    "ok": true,
    "aantal": 49,
    "melding": "49 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-31T13:03:15.486Z"
+   "op": "2026-12-31T21:22:46.483Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 28,
-   "melding": "28 nieuwe uitzendingen doorzocht, bij 50 is er (nog) geen ondertitel",
-   "op": "2026-12-31T13:03:15.486Z"
+   "aantal": 21,
+   "melding": "21 nieuwe uitzendingen doorzocht, bij 27 is er (nog) geen ondertitel",
+   "op": "2026-12-31T21:22:46.483Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2590,
-   "melding": "2590 uitzendingen gelezen",
-   "op": "2026-12-31T13:03:15.486Z"
+   "aantal": 2588,
+   "melding": "2588 uitzendingen gelezen",
+   "op": "2026-12-31T21:22:46.483Z"
   }
  ],
  "telling": {
-  "beoordeeld": 4,
-  "nieuw": 4,
-  "moment": 0,
-  "dubbel": 0,
+  "beoordeeld": 7,
+  "nieuw": 1,
+  "moment": 2,
+  "dubbel": 4,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "rijnmond|rotterdam|met het mes op tafel",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Met het Mes op Tafel",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-17T01:56:09.190Z",
+   "bijgewerkt": "2026-12-31T21:22:46.483Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-17T01:56:09.190Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "! Gezelliger, dacht ik altijd. Ook. Wat doet u voor werk? Ik ben docent aan de hogeschool Rotterdam. Welk vak geeft u? Niet echt een vak. Ik ben verbonden aan de opleidingen data analytics en data…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/met-het-mes-op-tafel_1/seizoen-21/met-het-mes-op-tafel_1065",
+     "titel": "Met het Mes op Tafel",
+     "uitzending": "2026-12-16T18:50:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "1:04"
+    },
+    {
+     "gezien": "2026-12-31T21:22:46.483Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "tisch dat u hier bent vanavond... om met ons het oude jaar af te sluiten. 51 keer heeft u Ahoy uitverkocht in uw carrière. 80 jaar oud bent u. Heeft u nog wensen voor volgend jaar? Gezond blijven.…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/met-het-mes-op-tafel_1/seizoen-21/oudejaarsspecial_5",
+     "titel": "Met het Mes op Tafel",
+     "uitzending": "2026-12-31T18:50:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "28:09"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|een huis vol",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Euromast",
+   "persoon": null,
+   "programma": "Een huis vol",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-29T00:10:58.354Z",
+   "bijgewerkt": "2026-12-31T21:22:46.483Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "op huwelijksreis. Proost. Fijne reis. Naar de romantische stad Parijs. Picknicken bij de Euromast. Euromast? Ik bedoel... En eenmaal thuis breekt er een nieuw tijdperk aan. Jaaaa, ik ga naar de…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/een-huis-vol/seizoen-23/een-huis-vol_268",
+     "titel": "Een huis vol",
+     "uitzending": "2026-12-28T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "0:41"
+    },
+    {
+     "gezien": "2026-12-29T21:49:48.067Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ij weer naar bed moet. (ze lacht) René is aangekomen op zijn werk. En zoals het een echte Rotterdammer betaamt... werkt hij, hoe kan het ook anders, in de haven. En het is in deze oase van roest dat…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/een-huis-vol/seizoen-23/een-huis-vol_269",
+     "titel": "Een huis vol",
+     "uitzending": "2026-12-29T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:30"
+    },
+    {
+     "gezien": "2026-12-29T21:49:48.067Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Een huis vol. De Rotterdamse familie Vianen met zeven kinderen is dit seizoen aangehaakt bij Een Huis Vol.",
+     "citaat": "",
+     "bron": "Tv-gids NPO 1",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/npo1",
+     "titel": "Een huis vol",
+     "uitzending": "2026-12-30T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-31T21:22:46.483Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "egtuig krijg je boterhammen. Wil je die vruchten..? Ja! Ja? Dan ga ik die vers zetten. In Rotterdam is de familie Vianen vandaag in rep en roer. Want ze gaan op vakantie. Het hele huis is weer…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/een-huis-vol/seizoen-23/een-huis-vol_267",
+     "titel": "Een huis vol",
+     "uitzending": "2026-12-31T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "4:32"
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-01T18:05:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Een huis vol",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|tijd voor max oudejaarsshow",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Ahoy",
+   "persoon": null,
+   "programma": "Tijd voor MAX Oudejaarsshow",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-31T21:22:46.483Z",
+   "bijgewerkt": "2026-12-31T21:22:46.483Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-31T21:22:46.483Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "k geloof er geen rrr... niks van. Haha. Nou, niet afsluiten. Dit soort grote concerten in Ahoy, waar 16-17 duizend mensen ingaan... dat geeft ook best wel veel stress en spanning en organisatie. En…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/tijd-voor-max-oudejaarsshow/seizoen-15/tijd-voor-max-oudejaarsshow_11",
+     "titel": "Tijd voor MAX Oudejaarsshow",
+     "uitzending": "2026-12-31T15:45:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "10:51"
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-01T03:15:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Tijd voor MAX oudejaarsshow",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "west|den haag|de toppers hebben nu al een probleem met tino martin laveloos",
    "omroep": "west",
@@ -301,7 +456,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T17:57:00.000Z",
+    "start": "2027-01-01T17:56:00.000Z",
     "zender": "SBS6",
     "titel": "Overtreders",
     "herhaling": false
@@ -350,7 +505,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-03T06:20:00.000Z",
+    "start": "2027-01-03T06:25:00.000Z",
     "zender": "NPO 1",
     "titel": "De verwondering",
     "herhaling": true
@@ -411,12 +566,7 @@
      "tijdcode": "42:57"
     }
    ],
-   "volgende": {
-    "start": "2026-12-31T19:40:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Top 2000 a gogo",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -461,7 +611,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T17:57:00.000Z",
+    "start": "2027-01-01T17:56:00.000Z",
     "zender": "SBS6",
     "titel": "Overtreders",
     "herhaling": false
@@ -569,7 +719,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-03T06:20:00.000Z",
+    "start": "2027-01-03T06:25:00.000Z",
     "zender": "NPO 1",
     "titel": "De verwondering",
     "herhaling": true
@@ -688,7 +838,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T14:20:00.000Z",
+    "start": "2027-01-01T15:10:00.000Z",
     "zender": "NPO 1",
     "titel": "Noord-Zuid-Oost-West",
     "herhaling": false
@@ -776,7 +926,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T14:20:00.000Z",
+    "start": "2027-01-01T15:10:00.000Z",
     "zender": "NPO 1",
     "titel": "Noord-Zuid-Oost-West",
     "herhaling": false
@@ -864,7 +1014,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T14:20:00.000Z",
+    "start": "2027-01-01T15:10:00.000Z",
     "zender": "NPO 1",
     "titel": "Noord-Zuid-Oost-West",
     "herhaling": false
@@ -931,7 +1081,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T14:20:00.000Z",
+    "start": "2027-01-01T15:10:00.000Z",
     "zender": "NPO 1",
     "titel": "Noord-Zuid-Oost-West",
     "herhaling": false
@@ -1365,68 +1515,6 @@
    "status": "genoemd"
   },
   {
-   "sleutel": "rijnmond|rotterdam|een huis vol",
-   "omroep": "rijnmond",
-   "gemeente": "Rotterdam",
-   "plaats": "Euromast",
-   "persoon": null,
-   "programma": "Een huis vol",
-   "zender": "NPO 1",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-29T00:10:58.354Z",
-   "bijgewerkt": "2026-12-29T21:49:48.067Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-29T00:10:58.354Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "op huwelijksreis. Proost. Fijne reis. Naar de romantische stad Parijs. Picknicken bij de Euromast. Euromast? Ik bedoel... En eenmaal thuis breekt er een nieuw tijdperk aan. Jaaaa, ik ga naar de…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/een-huis-vol/seizoen-23/een-huis-vol_268",
-     "titel": "Een huis vol",
-     "uitzending": "2026-12-28T18:05:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "0:41"
-    },
-    {
-     "gezien": "2026-12-29T21:49:48.067Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "ij weer naar bed moet. (ze lacht) René is aangekomen op zijn werk. En zoals het een echte Rotterdammer betaamt... werkt hij, hoe kan het ook anders, in de haven. En het is in deze oase van roest dat…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/een-huis-vol/seizoen-23/een-huis-vol_269",
-     "titel": "Een huis vol",
-     "uitzending": "2026-12-29T18:05:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "9:30"
-    },
-    {
-     "gezien": "2026-12-29T21:49:48.067Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Een huis vol. De Rotterdamse familie Vianen met zeven kinderen is dit seizoen aangehaakt bij Een Huis Vol.",
-     "citaat": "",
-     "bron": "Tv-gids NPO 1",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/npo1",
-     "titel": "Een huis vol",
-     "uitzending": "2026-12-30T18:05:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-31T18:05:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Een huis vol",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
    "sleutel": "west|den haag|diederik ebbinge kreeg volle laag van femke halsema beduusd",
    "omroep": "west",
    "gemeente": "Den Haag",
@@ -1672,7 +1760,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T14:20:00.000Z",
+    "start": "2027-01-01T15:10:00.000Z",
     "zender": "NPO 1",
     "titel": "Noord-Zuid-Oost-West",
     "herhaling": false
@@ -1744,7 +1832,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T17:45:00.000Z",
+    "start": "2027-01-05T17:45:00.000Z",
     "zender": "NPO 2",
     "titel": "Het klokhuis",
     "herhaling": false
@@ -1914,7 +2002,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T18:05:00.000Z",
+    "start": "2027-01-01T18:05:00.000Z",
     "zender": "NPO 1",
     "titel": "Een huis vol",
     "herhaling": false
@@ -1950,7 +2038,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T18:05:00.000Z",
+    "start": "2027-01-01T18:05:00.000Z",
     "zender": "NPO 1",
     "titel": "Een huis vol",
     "herhaling": false
@@ -1986,7 +2074,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T17:45:00.000Z",
+    "start": "2027-01-05T17:45:00.000Z",
     "zender": "NPO 2",
     "titel": "Het klokhuis",
     "herhaling": false
@@ -2603,7 +2691,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T18:00:00.000Z",
+    "start": "2027-01-01T18:00:00.000Z",
     "zender": "NPO 2",
     "titel": "Jeugdjournaal",
     "herhaling": false
@@ -2913,7 +3001,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-03T15:00:00.000Z",
+    "start": "2027-01-03T15:03:00.000Z",
     "zender": "SBS6",
     "titel": "Nederland in beeld",
     "herhaling": false
@@ -3277,7 +3365,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-02T11:35:00.000Z",
+    "start": "2027-01-02T11:43:00.000Z",
     "zender": "SBS6",
     "titel": "Het roer om",
     "herhaling": true
@@ -3956,7 +4044,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T18:15:00.000Z",
+    "start": "2027-01-01T18:15:00.000Z",
     "zender": "NPO 2",
     "titel": "Waku waku",
     "herhaling": false
@@ -4297,7 +4385,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T17:57:00.000Z",
+    "start": "2027-01-01T17:56:00.000Z",
     "zender": "SBS6",
     "titel": "Overtreders",
     "herhaling": false
@@ -5273,7 +5361,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T17:25:00.000Z",
+    "start": "2027-01-01T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": true
@@ -6246,7 +6334,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T17:45:00.000Z",
+    "start": "2027-01-05T17:45:00.000Z",
     "zender": "NPO 2",
     "titel": "Het klokhuis",
     "herhaling": false
@@ -7221,48 +7309,7 @@
      "tijdcode": "1:04"
     }
    ],
-   "volgende": {
-    "start": "2026-12-31T18:50:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Met het mes op tafel",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "rijnmond|rotterdam|met het mes op tafel",
-   "omroep": "rijnmond",
-   "gemeente": "Rotterdam",
-   "plaats": "Rotterdam",
-   "persoon": null,
-   "programma": "Met het Mes op Tafel",
-   "zender": "NPO 2",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-17T01:56:09.190Z",
-   "bijgewerkt": "2026-12-17T01:56:09.190Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-17T01:56:09.190Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "! Gezelliger, dacht ik altijd. Ook. Wat doet u voor werk? Ik ben docent aan de hogeschool Rotterdam. Welk vak geeft u? Niet echt een vak. Ik ben verbonden aan de opleidingen data analytics en data…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/met-het-mes-op-tafel_1/seizoen-21/met-het-mes-op-tafel_1065",
-     "titel": "Met het Mes op Tafel",
-     "uitzending": "2026-12-16T18:50:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "1:04"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-31T18:50:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Met het mes op tafel",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -7293,12 +7340,7 @@
      "tijdcode": "1:04"
     }
    ],
-   "volgende": {
-    "start": "2026-12-31T18:50:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Met het mes op tafel",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -7329,12 +7371,7 @@
      "tijdcode": "1:04"
     }
    ],
-   "volgende": {
-    "start": "2026-12-31T18:50:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Met het mes op tafel",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -7937,7 +7974,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T17:25:00.000Z",
+    "start": "2027-01-01T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": true
@@ -8621,7 +8658,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T17:25:00.000Z",
+    "start": "2027-01-01T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": true
@@ -10387,12 +10424,7 @@
      "tijdcode": "0:38"
     }
    ],
-   "volgende": {
-    "start": "2026-12-31T20:15:00.000Z",
-    "zender": "NPO 2",
-    "titel": "2 voor 12 oudejaarsspecial",
-    "herhaling": false
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -10953,7 +10985,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-03T07:45:00.000Z",
+    "start": "2027-01-03T07:50:00.000Z",
     "zender": "NPO 1",
     "titel": "Nederland zingt",
     "herhaling": false
@@ -11020,7 +11052,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T17:25:00.000Z",
+    "start": "2027-01-01T17:25:00.000Z",
     "zender": "NPO 2",
     "titel": "De faker feestmaand",
     "herhaling": true
@@ -11056,7 +11088,7 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-31T17:45:00.000Z",
+    "start": "2027-01-05T17:45:00.000Z",
     "zender": "NPO 2",
     "titel": "Het klokhuis",
     "herhaling": false
