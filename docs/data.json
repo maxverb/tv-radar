@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-30T21:19:47.359Z",
+ "gemaakt": "2026-12-31T01:57:07.236Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 7,
-   "melding": "4 van 4 bronnen bereikbaar, 7 nieuwe artikelen gelezen",
-   "op": "2026-12-30T21:19:47.359Z"
+   "aantal": 0,
+   "melding": "4 van 4 bronnen bereikbaar, 0 nieuwe artikelen gelezen",
+   "op": "2026-12-31T01:57:07.236Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,434 @@
    "ok": true,
    "aantal": 49,
    "melding": "49 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-30T21:19:47.359Z"
+   "op": "2026-12-31T01:57:07.236Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 23,
-   "melding": "23 nieuwe uitzendingen doorzocht, bij 32 is er (nog) geen ondertitel",
-   "op": "2026-12-30T21:19:47.359Z"
+   "aantal": 7,
+   "melding": "7 nieuwe uitzendingen doorzocht, bij 33 is er (nog) geen ondertitel",
+   "op": "2026-12-31T01:57:07.236Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2604,
-   "melding": "2604 uitzendingen gelezen",
-   "op": "2026-12-30T21:19:47.359Z"
+   "aantal": 2590,
+   "melding": "2590 uitzendingen gelezen",
+   "op": "2026-12-31T01:57:07.236Z"
   }
  ],
  "telling": {
   "beoordeeld": 6,
-  "nieuw": 6,
-  "moment": 3,
-  "dubbel": 3,
+  "nieuw": 4,
+  "moment": 4,
+  "dubbel": 2,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "west|den haag|overtreders",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Overtreders",
+   "zender": "SBS6",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T00:44:50.476Z",
+   "bijgewerkt": "2026-12-31T01:57:07.236Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T00:44:50.476Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2026-12-28T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-22T02:52:43.411Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2026-12-29T11:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-28T01:43:07.338Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. De akoestiek is vreselijk in Den Haag, Anil verstoort een dansvoorstelling en waarom vissen twee Duitse kinderen in...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-04T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. De akoestiek is vreselijk in Den Haag, Anil verstoort een dansvoorstelling en waarom vissen twee Duitse kinderen in...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-05T11:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-30T02:15:39.960Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Bekende meelopers in Rotterdam, een duur rondje indrinken in Den Haag en een tentje middenin Helmond.",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-06T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-31T01:57:07.236Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Bekende meelopers in Rotterdam, een duur rondje indrinken in Den Haag en een tentje middenin Helmond.",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-07T11:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-31T17:57:00.000Z",
+    "zender": "SBS6",
+    "titel": "Overtreders",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|de verwondering",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "De verwondering",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-24T01:55:27.986Z",
+   "bijgewerkt": "2026-12-31T01:57:07.236Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-24T01:55:27.986Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "rwerken. Maar ik had wel meteen, toen ik in de auto terug naar huis zat... want dit is in Rotterdam, daar zit een specialistisch centrum... dat ik dacht: Oké, maar dit gaat niet betekenen dat ik nu…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/de-verwondering/seizoen-12_1/de-verwondering_126",
+     "titel": "De verwondering",
+     "uitzending": "2026-12-23T21:40:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "2:09"
+    },
+    {
+     "gezien": "2026-12-31T01:57:07.236Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "de loop van je leven... dat inzicht gegroeid? Ja. Het is ook een begrip gemunt... door de Rotterdamse filosoof: Henk Oosterling. Ja. Ik had wel van jongs af aan een missie en een passie. Ja, want je…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/de-verwondering/seizoen-12_1/de-verwondering_127",
+     "titel": "De verwondering",
+     "uitzending": "2026-12-30T21:40:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "3:16"
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-03T06:20:00.000Z",
+    "zender": "NPO 1",
+    "titel": "De verwondering",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|top 2000 a gogo",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Top 2000 a gogo",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-27T01:01:55.228Z",
+   "bijgewerkt": "2026-12-31T01:57:07.236Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-27T01:01:55.228Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ik... van het Dutch Pinball Museum. We hebben dus 'n flipperkastenmuseum in Nederland. In Rotterdam. Ik kom straks bij jou terecht, maar ik begin bij jou. Wat maakt popmuziek en flipperen zo…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/top-2000-quiz/seizoen-86_1/top-2000-a-gogo-2026_5",
+     "titel": "Top 2000 a gogo",
+     "uitzending": "2026-12-26T20:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "10:47"
+    },
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ezelf *Ben vanavond met mezelf* Kwijt is wel... Dat liedje voelt zo ver weg. Ik woonde in Rotterdam en ik ben daar best wel vroeg gaan wonen. Dus ik ben op m'n 16e uit huis gegaan en daar gaan…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/top-2000-quiz/seizoen-88_1/top-2000-a-gogo-2026",
+     "titel": "Top 2000 a gogo",
+     "uitzending": "2026-12-28T20:35:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "47:13"
+    },
+    {
+     "gezien": "2026-12-31T01:57:07.236Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "t heel grappig. Leuk. En daardoor is hij ook weer vaker gewenst. Ja, ja. Ik heb laatst in Ahoy opgetreden met Beste Zangers Live. Zou je geen cross-over kunnen bedenken? Daar ben ik zeker mee bezig.…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/top-2000-quiz/seizoen-88_1/top-2000-a-gogo-2026_2",
+     "titel": "Top 2000 a gogo",
+     "uitzending": "2026-12-30T20:45:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "42:57"
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-31T19:40:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Top 2000 a gogo",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|overtreders",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Overtreders",
+   "zender": "SBS6",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-30T02:15:39.960Z",
+   "bijgewerkt": "2026-12-31T01:57:07.236Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-30T02:15:39.960Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Bekende meelopers in Rotterdam, een duur rondje indrinken in Den Haag en een tentje middenin Helmond.",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-06T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-31T01:57:07.236Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Bekende meelopers in Rotterdam, een duur rondje indrinken in Den Haag en een tentje middenin Helmond.",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-07T11:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2026-12-31T17:57:00.000Z",
+    "zender": "SBS6",
+    "titel": "Overtreders",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|van kan tot claudia de traditie van de oudejaarsconference",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Van Kan tot Claudia: De Traditie van de Oudejaarsconference",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-31T01:57:07.236Z",
+   "bijgewerkt": "2026-12-31T01:57:07.236Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-31T01:57:07.236Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "de. Het interesseert toch niemand meer? Het zal u toch aan uw reet roesten wat ze doen in Den Haag? Heeft iemand van u een moeilijke zomer gehad omdat we een demissionair kabinet hadden? Dat u zegt:…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/van-kan-tot-claudia-de-traditie-van-de-oudejaarsconference/seizoen-1/het-was-me-het-jaartje-wel_1",
+     "titel": "Van Kan tot Claudia: De Traditie van de Oudejaarsconference",
+     "uitzending": "2026-12-30T21:55:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "22:48"
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-01T07:05:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Van Kan tot Claudia: De traditie van de oudejaarsconference",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|capelle aan den ijssel|van kan tot claudia de traditie van de oudejaarsconference",
+   "omroep": "rijnmond",
+   "gemeente": "Capelle aan den IJssel",
+   "plaats": "Capelle aan den IJssel",
+   "persoon": null,
+   "programma": "Van Kan tot Claudia: De Traditie van de Oudejaarsconference",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-31T01:57:07.236Z",
+   "bijgewerkt": "2026-12-31T01:57:07.236Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-31T01:57:07.236Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "t raam begint te staren... zich omdraait en tegen z'n ouders zegt: 'Pap, mam, ik wil naar Capelle aan den IJssel.' Dat vind ik het leukst om te doen, om dan een beetje door te peuteren. En te…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/van-kan-tot-claudia-de-traditie-van-de-oudejaarsconference/seizoen-1/het-was-me-het-jaartje-wel_1",
+     "titel": "Van Kan tot Claudia: De Traditie van de Oudejaarsconference",
+     "uitzending": "2026-12-30T21:55:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "22:48"
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-01T07:05:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Van Kan tot Claudia: De traditie van de oudejaarsconference",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|krimpenerwaard|de verwondering",
+   "omroep": "west",
+   "gemeente": "Krimpenerwaard",
+   "plaats": "Lekkerkerk",
+   "persoon": null,
+   "programma": "De verwondering",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-31T01:57:07.236Z",
+   "bijgewerkt": "2026-12-31T01:57:07.236Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-31T01:57:07.236Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Ik voel medevreugde. Een vriend van mij, die spiritueel is... die woont in een boerderij, Lekkerkerk. Een paar weilanden. Hij zegt: ik heb wat paarden staan. Mijn vrouw had vroeger een paard... ik…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/de-verwondering/seizoen-12_1/de-verwondering_127",
+     "titel": "De verwondering",
+     "uitzending": "2026-12-30T21:40:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "3:16"
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-03T06:20:00.000Z",
+    "zender": "NPO 1",
+    "titel": "De verwondering",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|capelle aan den ijssel|de nachtzoen",
+   "omroep": "rijnmond",
+   "gemeente": "Capelle aan den IJssel",
+   "plaats": "Capelle",
+   "persoon": null,
+   "programma": "De Nachtzoen",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-31T01:57:07.236Z",
+   "bijgewerkt": "2026-12-31T01:57:07.236Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-31T01:57:07.236Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "len stellen. Ik wilde met het OV zelfstandig naar mijn ouders kunnen reizen. Die wonen in Capelle aan de IJssel, best een trip vanuit Amsterdam. Dat hele traject wilde ik zelfstandig kunnen. Daar…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/de-nachtzoen/seizoen-16/de-nachtzoen_239",
+     "titel": "De Nachtzoen",
+     "uitzending": "2026-12-30T23:10:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "0:37"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
   {
    "sleutel": "rijnmond|rotterdam|noord zuid oost west",
    "omroep": "rijnmond",
@@ -748,94 +1148,6 @@
    "status": "genoemd"
   },
   {
-   "sleutel": "west|den haag|overtreders",
-   "omroep": "west",
-   "gemeente": "Den Haag",
-   "plaats": "Den Haag",
-   "persoon": null,
-   "programma": "Overtreders",
-   "zender": "SBS6",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-21T00:44:50.476Z",
-   "bijgewerkt": "2026-12-30T02:15:39.960Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-21T00:44:50.476Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2026-12-28T18:00:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-22T02:52:43.411Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2026-12-29T11:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-28T01:43:07.338Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. De akoestiek is vreselijk in Den Haag, Anil verstoort een dansvoorstelling en waarom vissen twee Duitse kinderen in...",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2027-01-04T18:00:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-29T00:10:58.354Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. De akoestiek is vreselijk in Den Haag, Anil verstoort een dansvoorstelling en waarom vissen twee Duitse kinderen in...",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2027-01-05T11:15:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-30T02:15:39.960Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. Bekende meelopers in Rotterdam, een duur rondje indrinken in Den Haag en een tentje middenin Helmond.",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2027-01-06T18:00:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-31T17:57:00.000Z",
-    "zender": "SBS6",
-    "titel": "Overtreders",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
    "sleutel": "rijnmond|rotterdam|van kan tot claudia de traditie van de oudejaarsconference",
    "omroep": "rijnmond",
    "gemeente": "Rotterdam",
@@ -864,46 +1176,10 @@
     }
    ],
    "volgende": {
-    "start": "2026-12-30T21:55:00.000Z",
+    "start": "2027-01-01T07:05:00.000Z",
     "zender": "NPO 1",
     "titel": "Van Kan tot Claudia: De traditie van de oudejaarsconference",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "rijnmond|rotterdam|overtreders",
-   "omroep": "rijnmond",
-   "gemeente": "Rotterdam",
-   "plaats": "Rotterdam",
-   "persoon": null,
-   "programma": "Overtreders",
-   "zender": "SBS6",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-30T02:15:39.960Z",
-   "bijgewerkt": "2026-12-30T02:15:39.960Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-30T02:15:39.960Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. Bekende meelopers in Rotterdam, een duur rondje indrinken in Den Haag en een tentje middenin Helmond.",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2027-01-06T18:00:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-31T17:57:00.000Z",
-    "zender": "SBS6",
-    "titel": "Overtreders",
-    "herhaling": false
+    "herhaling": true
    },
    "status": "genoemd"
   },
@@ -1482,55 +1758,6 @@
     "zender": "NPO 2",
     "titel": "Sneeuwpret",
     "herhaling": true
-   },
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "rijnmond|rotterdam|top 2000 a gogo",
-   "omroep": "rijnmond",
-   "gemeente": "Rotterdam",
-   "plaats": "Rotterdam",
-   "persoon": null,
-   "programma": "Top 2000 a gogo",
-   "zender": "NPO 1",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-27T01:01:55.228Z",
-   "bijgewerkt": "2026-12-29T00:10:58.354Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-27T01:01:55.228Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "ik... van het Dutch Pinball Museum. We hebben dus 'n flipperkastenmuseum in Nederland. In Rotterdam. Ik kom straks bij jou terecht, maar ik begin bij jou. Wat maakt popmuziek en flipperen zo…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/top-2000-quiz/seizoen-86_1/top-2000-a-gogo-2026_5",
-     "titel": "Top 2000 a gogo",
-     "uitzending": "2026-12-26T20:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "10:47"
-    },
-    {
-     "gezien": "2026-12-29T00:10:58.354Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "ezelf *Ben vanavond met mezelf* Kwijt is wel... Dat liedje voelt zo ver weg. Ik woonde in Rotterdam en ik ben daar best wel vroeg gaan wonen. Dus ik ben op m'n 16e uit huis gegaan en daar gaan…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/top-2000-quiz/seizoen-88_1/top-2000-a-gogo-2026",
-     "titel": "Top 2000 a gogo",
-     "uitzending": "2026-12-28T20:35:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "47:13"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-30T20:45:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Top 2000 a gogo",
-    "herhaling": false
    },
    "status": "genoemd"
   },
@@ -3201,12 +3428,7 @@
      "tijdcode": "0:45"
     }
    ],
-   "volgende": {
-    "start": "2026-12-30T23:10:00.000Z",
-    "zender": "NPO 2",
-    "titel": "De nachtzoen",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -3385,42 +3607,6 @@
     }
    ],
    "volgende": null,
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "rijnmond|rotterdam|de verwondering",
-   "omroep": "rijnmond",
-   "gemeente": "Rotterdam",
-   "plaats": "Rotterdam",
-   "persoon": null,
-   "programma": "De verwondering",
-   "zender": "NPO 2",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-24T01:55:27.986Z",
-   "bijgewerkt": "2026-12-24T01:55:27.986Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-24T01:55:27.986Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "rwerken. Maar ik had wel meteen, toen ik in de auto terug naar huis zat... want dit is in Rotterdam, daar zit een specialistisch centrum... dat ik dacht: Oké, maar dit gaat niet betekenen dat ik nu…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/de-verwondering/seizoen-12_1/de-verwondering_126",
-     "titel": "De verwondering",
-     "uitzending": "2026-12-23T21:40:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "2:09"
-    }
-   ],
-   "volgende": {
-    "start": "2026-12-30T21:40:00.000Z",
-    "zender": "NPO 2",
-    "titel": "De verwondering",
-    "herhaling": false
-   },
    "status": "genoemd"
   },
   {
@@ -10114,10 +10300,10 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-03T06:50:00.000Z",
-    "zender": "NPO 1",
+    "start": "2027-01-07T21:40:00.000Z",
+    "zender": "NPO 2",
     "titel": "De verandering",
-    "herhaling": true
+    "herhaling": false
    },
    "status": "genoemd"
   },
