@@ -1,5 +1,5 @@
 {
- "gemaakt": "2026-12-31T21:22:46.483Z",
+ "gemaakt": "2027-01-01T02:09:27.426Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 3,
-   "melding": "4 van 4 bronnen bereikbaar, 3 nieuwe artikelen gelezen",
-   "op": "2026-12-31T21:22:46.483Z"
+   "aantal": 0,
+   "melding": "4 van 4 bronnen bereikbaar, 0 nieuwe artikelen gelezen",
+   "op": "2027-01-01T02:09:27.426Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,375 @@
    "ok": true,
    "aantal": 49,
    "melding": "49 pagina's met iemand uit de regio in beeld",
-   "op": "2026-12-31T21:22:46.483Z"
+   "op": "2027-01-01T02:09:27.426Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 21,
-   "melding": "21 nieuwe uitzendingen doorzocht, bij 27 is er (nog) geen ondertitel",
-   "op": "2026-12-31T21:22:46.483Z"
+   "aantal": 9,
+   "melding": "9 nieuwe uitzendingen doorzocht, bij 28 is er (nog) geen ondertitel",
+   "op": "2027-01-01T02:09:27.426Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2588,
-   "melding": "2588 uitzendingen gelezen",
-   "op": "2026-12-31T21:22:46.483Z"
+   "aantal": 2585,
+   "melding": "2585 uitzendingen gelezen",
+   "op": "2027-01-01T02:09:27.426Z"
   }
  ],
  "telling": {
-  "beoordeeld": 7,
-  "nieuw": 1,
+  "beoordeeld": 8,
+  "nieuw": 5,
   "moment": 2,
   "dubbel": 4,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "west|den haag|overtreders",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Overtreders",
+   "zender": "SBS6",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-21T00:44:50.476Z",
+   "bijgewerkt": "2027-01-01T02:09:27.426Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-21T00:44:50.476Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2026-12-28T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-22T02:52:43.411Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2026-12-29T11:20:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-28T01:43:07.338Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. De akoestiek is vreselijk in Den Haag, Anil verstoort een dansvoorstelling en waarom vissen twee Duitse kinderen in...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-04T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. De akoestiek is vreselijk in Den Haag, Anil verstoort een dansvoorstelling en waarom vissen twee Duitse kinderen in...",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-05T11:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-30T02:15:39.960Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Bekende meelopers in Rotterdam, een duur rondje indrinken in Den Haag en een tentje middenin Helmond.",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-06T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-31T01:57:07.236Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Bekende meelopers in Rotterdam, een duur rondje indrinken in Den Haag en een tentje middenin Helmond.",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-07T11:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2027-01-01T02:09:27.426Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Bedelen en meisjes kijken in Helmond, stiekem bier drinken in Den Haag en heftige beledigingen in Rotterdam.",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-08T11:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-01T17:56:00.000Z",
+    "zender": "SBS6",
+    "titel": "Overtreders",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|overtreders",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Overtreders",
+   "zender": "SBS6",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-30T02:15:39.960Z",
+   "bijgewerkt": "2027-01-01T02:09:27.426Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-30T02:15:39.960Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Bekende meelopers in Rotterdam, een duur rondje indrinken in Den Haag en een tentje middenin Helmond.",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-06T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-31T01:57:07.236Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Overtreders. Bekende meelopers in Rotterdam, een duur rondje indrinken in Den Haag en een tentje middenin Helmond.",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-07T11:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2027-01-01T02:09:27.426Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "en meisjes kijken in Helmond, stiekem bier drinken in Den Haag en heftige beledigingen in Rotterdam.",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Overtreders",
+     "uitzending": "2027-01-08T11:15:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-01T17:56:00.000Z",
+    "zender": "SBS6",
+    "titel": "Overtreders",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|claudia de breij oudejaarsconference 2026",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Den Haag",
+   "persoon": null,
+   "programma": "Claudia de Breij: Oudejaarsconference 2026",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2027-01-01T02:09:27.426Z",
+   "bijgewerkt": "2027-01-01T02:09:27.426Z",
+   "momenten": [
+    {
+     "gezien": "2027-01-01T02:09:27.426Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "schuld. Mona Keijzer krijgt het voor mekaar om op een werkdag... dat zij dus eigenlijk in Den Haag had moeten zijn... in Loosdrecht mee te lopen met een anti-azc-demonstratie. En als iemand dan…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/oudejaarsconference/seizoen-1/claudia-de-breij-oudejaarsconference-2026",
+     "titel": "Claudia de Breij: Oudejaarsconference 2026",
+     "uitzending": "2026-12-31T21:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "21:02"
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-01T01:45:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Claudia de Breij: Oudejaarsconference 2026",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|molenlanden|de avond van de filmmuziek",
+   "omroep": "rijnmond",
+   "gemeente": "Molenlanden",
+   "plaats": "Streefkerk",
+   "persoon": null,
+   "programma": "De Avond van de Filmmuziek",
+   "zender": "NPO 2",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2027-01-01T02:09:27.426Z",
+   "bijgewerkt": "2027-01-01T02:09:27.426Z",
+   "momenten": [
+    {
+     "gezien": "2027-01-01T02:09:27.426Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "[57:12] (applaus) (applaus) (applaus) (applaus) Pieter Streefkerk, dames en heren. (applaus) Of moet ik Jake zeggen? Nee, nee, nee, jij bent echt Jake. Ik ben duidelijk Elwood. Jij bent",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/de-avond-van-de-filmmuziek/seizoen-7/de-avond-van-de-filmmuziek_7",
+     "titel": "De Avond van de Filmmuziek",
+     "uitzending": "2026-12-31T22:50:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "1:06:24"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|muziekfeest van het jaar 2026",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Muziekfeest van het Jaar 2026",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2027-01-01T02:09:27.426Z",
+   "bijgewerkt": "2027-01-01T02:09:27.426Z",
+   "momenten": [
+    {
+     "gezien": "2027-01-01T02:09:27.426Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ta samen met Lee Towers het prachtige Run to me. Bovendien geeft ze meerdere concerten in Rotterdam Ahoy. Als Anita in 1993 wordt gevraagd de titelsong van het programma 'Het spijt me' te zingen...…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/muziekfeest-van-het-jaar/seizoen-10/muziekfeest-van-het-jaar-2026",
+     "titel": "Muziekfeest van het Jaar 2026",
+     "uitzending": "2026-12-31T23:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "1:45:49"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|schiedam|muziekfeest van het jaar 2026",
+   "omroep": "rijnmond",
+   "gemeente": "Schiedam",
+   "plaats": "Schiedam",
+   "persoon": null,
+   "programma": "Muziekfeest van het Jaar 2026",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2027-01-01T02:09:27.426Z",
+   "bijgewerkt": "2027-01-01T02:09:27.426Z",
+   "momenten": [
+    {
+     "gezien": "2027-01-01T02:09:27.426Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "even *Moet je stapel mesjokke zijn *Lang leve het bier en de klare *Het heerlijke nat van Schiedam *De vrouwen, de wijn en de sigaren *In ons heerlijk mooi Amsterdam *Lalalalalalala, lalalala…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/muziekfeest-van-het-jaar/seizoen-10/muziekfeest-van-het-jaar-2026",
+     "titel": "Muziekfeest van het Jaar 2026",
+     "uitzending": "2026-12-31T23:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "1:45:49"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|als de brandweer",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Rotterdam",
+   "persoon": null,
+   "programma": "Als de brandweer",
+   "zender": "RTL 5",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2027-01-01T02:09:27.426Z",
+   "bijgewerkt": "2027-01-01T02:09:27.426Z",
+   "momenten": [
+    {
+     "gezien": "2027-01-01T02:09:27.426Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Als de brandweer. Rotterdam wordt in het holst van de nacht opgeschrikt door een explosie in een shisha-lounge.",
+     "citaat": "",
+     "bron": "Tv-gids RTL 5",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/rtl5",
+     "titel": "Als de brandweer",
+     "uitzending": "2027-01-08T21:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-01T21:21:00.000Z",
+    "zender": "RTL 5",
+    "titel": "Als de brandweer",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "rijnmond|rotterdam|met het mes op tafel",
    "omroep": "rijnmond",
@@ -363,107 +704,6 @@
    "status": "genoemd"
   },
   {
-   "sleutel": "west|den haag|overtreders",
-   "omroep": "west",
-   "gemeente": "Den Haag",
-   "plaats": "Den Haag",
-   "persoon": null,
-   "programma": "Overtreders",
-   "zender": "SBS6",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-21T00:44:50.476Z",
-   "bijgewerkt": "2026-12-31T01:57:07.236Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-21T00:44:50.476Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2026-12-28T18:00:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-22T02:52:43.411Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. Stoned wegrennen in Den Haag, een scheldkannonade in Katwijk en van je vrienden moet je het maar hebben in de...",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2026-12-29T11:20:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-28T01:43:07.338Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. De akoestiek is vreselijk in Den Haag, Anil verstoort een dansvoorstelling en waarom vissen twee Duitse kinderen in...",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2027-01-04T18:00:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-29T00:10:58.354Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. De akoestiek is vreselijk in Den Haag, Anil verstoort een dansvoorstelling en waarom vissen twee Duitse kinderen in...",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2027-01-05T11:15:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-30T02:15:39.960Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. Bekende meelopers in Rotterdam, een duur rondje indrinken in Den Haag en een tentje middenin Helmond.",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2027-01-06T18:00:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-31T01:57:07.236Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. Bekende meelopers in Rotterdam, een duur rondje indrinken in Den Haag en een tentje middenin Helmond.",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2027-01-07T11:15:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2027-01-01T17:56:00.000Z",
-    "zender": "SBS6",
-    "titel": "Overtreders",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
    "sleutel": "rijnmond|rotterdam|de verwondering",
    "omroep": "rijnmond",
    "gemeente": "Rotterdam",
@@ -567,55 +807,6 @@
     }
    ],
    "volgende": null,
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "rijnmond|rotterdam|overtreders",
-   "omroep": "rijnmond",
-   "gemeente": "Rotterdam",
-   "plaats": "Rotterdam",
-   "persoon": null,
-   "programma": "Overtreders",
-   "zender": "SBS6",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-30T02:15:39.960Z",
-   "bijgewerkt": "2026-12-31T01:57:07.236Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-30T02:15:39.960Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. Bekende meelopers in Rotterdam, een duur rondje indrinken in Den Haag en een tentje middenin Helmond.",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2027-01-06T18:00:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-31T01:57:07.236Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Overtreders. Bekende meelopers in Rotterdam, een duur rondje indrinken in Den Haag en een tentje middenin Helmond.",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Overtreders",
-     "uitzending": "2027-01-07T11:15:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2027-01-01T17:56:00.000Z",
-    "zender": "SBS6",
-    "titel": "Overtreders",
-    "herhaling": false
-   },
    "status": "genoemd"
   },
   {
@@ -3911,12 +4102,7 @@
      "tijdcode": null
     }
    ],
-   "volgende": {
-    "start": "2026-12-31T21:45:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Ahoy zingt De Nijs",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -10424,7 +10610,12 @@
      "tijdcode": "0:38"
     }
    ],
-   "volgende": null,
+   "volgende": {
+    "start": "2027-01-08T19:30:00.000Z",
+    "zender": "NPO 2",
+    "titel": "2 voor 12",
+    "herhaling": false
+   },
    "status": "genoemd"
   },
   {
