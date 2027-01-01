@@ -1,5 +1,5 @@
 {
- "gemaakt": "2027-01-01T02:09:27.426Z",
+ "gemaakt": "2027-01-01T13:38:10.282Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 0,
-   "melding": "4 van 4 bronnen bereikbaar, 0 nieuwe artikelen gelezen",
-   "op": "2027-01-01T02:09:27.426Z"
+   "aantal": 12,
+   "melding": "4 van 4 bronnen bereikbaar, 12 nieuwe artikelen gelezen",
+   "op": "2027-01-01T13:38:10.282Z"
   },
   {
    "id": "deelnemers",
@@ -55,15 +55,15 @@
    "ok": true,
    "aantal": 49,
    "melding": "49 pagina's met iemand uit de regio in beeld",
-   "op": "2027-01-01T02:09:27.426Z"
+   "op": "2027-01-01T13:38:10.282Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 9,
-   "melding": "9 nieuwe uitzendingen doorzocht, bij 28 is er (nog) geen ondertitel",
-   "op": "2027-01-01T02:09:27.426Z"
+   "aantal": 26,
+   "melding": "26 nieuwe uitzendingen doorzocht, bij 52 is er (nog) geen ondertitel",
+   "op": "2027-01-01T13:38:10.282Z"
   },
   {
    "id": "gids",
@@ -71,18 +71,111 @@
    "ok": true,
    "aantal": 2585,
    "melding": "2585 uitzendingen gelezen",
-   "op": "2027-01-01T02:09:27.426Z"
+   "op": "2027-01-01T13:38:10.282Z"
   }
  ],
  "telling": {
-  "beoordeeld": 8,
-  "nieuw": 5,
-  "moment": 2,
-  "dubbel": 4,
+  "beoordeeld": 2,
+  "nieuw": 3,
+  "moment": 0,
+  "dubbel": 0,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "west|den haag|tino martin krijgt drankverbod bij toppers geldt dat ook voor froger",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Scheveningen",
+   "persoon": null,
+   "programma": null,
+   "zender": null,
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2027-01-01T13:38:10.282Z",
+   "bijgewerkt": "2027-01-01T13:38:10.282Z",
+   "momenten": [
+    {
+     "gezien": "2027-01-01T13:38:10.282Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Tino Martin wordt ervan beticht dinsdagavond laveloos op het podium te hebben gestaan in Scheveningen. Hoewel zijn manager stelt dat het allemaal ernstig uit zijn verband is getrokken, voelt…",
+     "citaat": "",
+     "bron": "Mediacourant",
+     "soort": "nieuws",
+     "url": "https://www.mediacourant.nl/2027/01/tino-martin-krijgt-drankverbod-bij-toppers-geldt-dat-ook-voor-froger/",
+     "titel": "Tino Martin krijgt drankverbod bij Toppers: geldt dat ook voor Froger?",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|midden delfland|gerard joling blikt in only joling terug op zijn jeugd en de toppers",
+   "omroep": "west",
+   "gemeente": "Midden-Delfland",
+   "plaats": "Schipluiden",
+   "persoon": null,
+   "programma": null,
+   "zender": null,
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2027-01-01T13:38:10.282Z",
+   "bijgewerkt": "2027-01-01T13:38:10.282Z",
+   "momenten": [
+    {
+     "gezien": "2027-01-01T13:38:10.282Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ugd, vertelt hij aan het ANP. \"Als kind speelde ik altijd met mijn neefjes en nichtjes in Schipluiden, waar mijn moeder geboren was\", aldus Joling. \"Bepaalde dingen daar zijn nog exact hetzelfde.\"…",
+     "citaat": "",
+     "bron": "TVgids.nl",
+     "soort": "nieuws",
+     "url": "https://www.tvgids.nl/nieuws/reality/gerard-joling-blikt-in-only-joling-terug-op-zijn-jeugd-en-de-toppers",
+     "titel": "Gerard Joling blikt in Only Joling terug op zijn jeugd en De Toppers",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|rotterdam|gerard joling blikt in only joling terug op zijn jeugd en de toppers",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Ahoy",
+   "persoon": null,
+   "programma": null,
+   "zender": null,
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2027-01-01T13:38:10.282Z",
+   "bijgewerkt": "2027-01-01T13:38:10.282Z",
+   "momenten": [
+    {
+     "gezien": "2027-01-01T13:38:10.282Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "mmigen van hen waren er wel klaar mee. Soloshows Toch vond hij de aankomende concerten in Ahoy iets moois om naartoe te werken in een nieuw seizoen. \"Ik ga hierna niet meer in die grote Ahoy staan…",
+     "citaat": "",
+     "bron": "TVgids.nl",
+     "soort": "nieuws",
+     "url": "https://www.tvgids.nl/nieuws/reality/gerard-joling-blikt-in-only-joling-terug-op-zijn-jeugd-en-de-toppers",
+     "titel": "Gerard Joling blikt in Only Joling terug op zijn jeugd en De Toppers",
+     "uitzending": null,
+     "heeftTijd": false,
+     "tijdcode": null
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
   {
    "sleutel": "west|den haag|overtreders",
    "omroep": "west",
@@ -288,8 +381,8 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T01:45:00.000Z",
-    "zender": "NPO 1",
+    "start": "2027-01-01T13:05:00.000Z",
+    "zender": "NPO 3",
     "titel": "Claudia de Breij: Oudejaarsconference 2026",
     "herhaling": true
    },
@@ -572,10 +665,10 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T03:15:00.000Z",
+    "start": "2027-01-04T15:45:00.000Z",
     "zender": "NPO 1",
-    "titel": "Tijd voor MAX oudejaarsshow",
-    "herhaling": true
+    "titel": "Tijd voor MAX",
+    "herhaling": false
    },
    "status": "genoemd"
   },
@@ -838,8 +931,8 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T07:10:00.000Z",
-    "zender": "NPO 1",
+    "start": "2027-01-03T13:55:00.000Z",
+    "zender": "NPO 3",
     "titel": "Van Kan tot Claudia: De traditie van de oudejaarsconference",
     "herhaling": true
    },
@@ -874,8 +967,8 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T07:10:00.000Z",
-    "zender": "NPO 1",
+    "start": "2027-01-03T13:55:00.000Z",
+    "zender": "NPO 3",
     "titel": "Van Kan tot Claudia: De traditie van de oudejaarsconference",
     "herhaling": true
    },
@@ -1641,8 +1734,8 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T07:10:00.000Z",
-    "zender": "NPO 1",
+    "start": "2027-01-03T13:55:00.000Z",
+    "zender": "NPO 3",
     "titel": "Van Kan tot Claudia: De traditie van de oudejaarsconference",
     "herhaling": true
    },
@@ -2157,7 +2250,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T10:55:00.000Z",
+    "start": "2027-01-04T07:32:00.000Z",
     "zender": "NPO 2",
     "titel": "Sneeuwpret",
     "herhaling": true
@@ -3125,8 +3218,8 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T06:15:00.000Z",
-    "zender": "NPO 1",
+    "start": "2027-01-03T18:05:00.000Z",
+    "zender": "NPO 3",
     "titel": "Meer dan verwacht",
     "herhaling": true
    },
@@ -3254,8 +3347,8 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T06:15:00.000Z",
-    "zender": "NPO 1",
+    "start": "2027-01-03T18:05:00.000Z",
+    "zender": "NPO 3",
     "titel": "Meer dan verwacht",
     "herhaling": true
    },
@@ -3303,8 +3396,8 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T06:15:00.000Z",
-    "zender": "NPO 1",
+    "start": "2027-01-03T18:05:00.000Z",
+    "zender": "NPO 3",
     "titel": "Meer dan verwacht",
     "herhaling": true
    },
@@ -6623,7 +6716,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T08:25:00.000Z",
+    "start": "2027-01-08T13:20:00.000Z",
     "zender": "NPO 1",
     "titel": "Fryslân dok",
     "herhaling": false
@@ -7713,7 +7806,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T09:56:00.000Z",
+    "start": "2027-01-04T09:50:00.000Z",
     "zender": "NPO 2",
     "titel": "Sesamstraat: 10 voor ...",
     "herhaling": true
