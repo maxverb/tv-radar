@@ -1,5 +1,5 @@
 {
- "gemaakt": "2027-01-01T13:38:10.282Z",
+ "gemaakt": "2027-01-01T21:41:18.934Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 12,
-   "melding": "4 van 4 bronnen bereikbaar, 12 nieuwe artikelen gelezen",
-   "op": "2027-01-01T13:38:10.282Z"
+   "aantal": 3,
+   "melding": "4 van 4 bronnen bereikbaar, 3 nieuwe artikelen gelezen",
+   "op": "2027-01-01T21:41:18.934Z"
   },
   {
    "id": "deelnemers",
@@ -55,15 +55,15 @@
    "ok": true,
    "aantal": 49,
    "melding": "49 pagina's met iemand uit de regio in beeld",
-   "op": "2027-01-01T13:38:10.282Z"
+   "op": "2027-01-01T21:41:18.934Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 26,
-   "melding": "26 nieuwe uitzendingen doorzocht, bij 52 is er (nog) geen ondertitel",
-   "op": "2027-01-01T13:38:10.282Z"
+   "aantal": 15,
+   "melding": "15 nieuwe uitzendingen doorzocht, bij 37 is er (nog) geen ondertitel",
+   "op": "2027-01-01T21:41:18.934Z"
   },
   {
    "id": "gids",
@@ -71,18 +71,222 @@
    "ok": true,
    "aantal": 2585,
    "melding": "2585 uitzendingen gelezen",
-   "op": "2027-01-01T13:38:10.282Z"
+   "op": "2027-01-01T21:41:18.934Z"
   }
  ],
  "telling": {
-  "beoordeeld": 2,
-  "nieuw": 3,
-  "moment": 0,
+  "beoordeeld": 3,
+  "nieuw": 2,
+  "moment": 2,
   "dubbel": 0,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "rijnmond|rotterdam|een huis vol",
+   "omroep": "rijnmond",
+   "gemeente": "Rotterdam",
+   "plaats": "Euromast",
+   "persoon": null,
+   "programma": "Een huis vol",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-29T00:10:58.354Z",
+   "bijgewerkt": "2027-01-01T21:41:18.934Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "op huwelijksreis. Proost. Fijne reis. Naar de romantische stad Parijs. Picknicken bij de Euromast. Euromast? Ik bedoel... En eenmaal thuis breekt er een nieuw tijdperk aan. Jaaaa, ik ga naar de…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/een-huis-vol/seizoen-23/een-huis-vol_268",
+     "titel": "Een huis vol",
+     "uitzending": "2026-12-28T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "0:41"
+    },
+    {
+     "gezien": "2026-12-29T21:49:48.067Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "ij weer naar bed moet. (ze lacht) René is aangekomen op zijn werk. En zoals het een echte Rotterdammer betaamt... werkt hij, hoe kan het ook anders, in de haven. En het is in deze oase van roest dat…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/een-huis-vol/seizoen-23/een-huis-vol_269",
+     "titel": "Een huis vol",
+     "uitzending": "2026-12-29T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "9:30"
+    },
+    {
+     "gezien": "2026-12-29T21:49:48.067Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Een huis vol. De Rotterdamse familie Vianen met zeven kinderen is dit seizoen aangehaakt bij Een Huis Vol.",
+     "citaat": "",
+     "bron": "Tv-gids NPO 1",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/npo1",
+     "titel": "Een huis vol",
+     "uitzending": "2026-12-30T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2026-12-31T21:22:46.483Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "egtuig krijg je boterhammen. Wil je die vruchten..? Ja! Ja? Dan ga ik die vers zetten. In Rotterdam is de familie Vianen vandaag in rep en roer. Want ze gaan op vakantie. Het hele huis is weer…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/een-huis-vol/seizoen-23/een-huis-vol_267",
+     "titel": "Een huis vol",
+     "uitzending": "2026-12-31T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "4:32"
+    },
+    {
+     "gezien": "2027-01-01T21:41:18.934Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "milie Vianen is terug van vakantie. Vandaag staat er een bezoek aan de open dag... van de Rotterdamse haven op de planning. We gaan naar de Wereldhavendagen. Dat is al drie dagen lang in Rotterdam.…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/een-huis-vol/seizoen-23/een-huis-vol_265",
+     "titel": "Een huis vol",
+     "uitzending": "2027-01-01T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "7:14"
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-04T18:05:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Een huis vol",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|molenlanden|een huis vol",
+   "omroep": "rijnmond",
+   "gemeente": "Molenlanden",
+   "plaats": "Streefkerk",
+   "persoon": null,
+   "programma": "Een huis vol",
+   "zender": "NPO 1",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-29T00:10:58.354Z",
+   "bijgewerkt": "2027-01-01T21:41:18.934Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-29T00:10:58.354Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "geen uur. Nou. Dat is toch heerlijk. Alle vijf weer gehad. (muziek) In het Zuid-Hollandse Streefkerk... woont de veertienkoppige familie Kooiman. Hier hebben Jasper en Esther Kooiman een enorme…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/een-huis-vol/seizoen-23/een-huis-vol_268",
+     "titel": "Een huis vol",
+     "uitzending": "2026-12-28T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "0:41"
+    },
+    {
+     "gezien": "2027-01-01T21:41:18.934Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "uurtje met 'm als baby op de bank willen zitten. Even relaxed en dat. Maar... (claxon) In Streefkerk zit de werkdag voor Jasper Kooiman er op. Ik ben er weer. Ik ga douchen. De meeste van de 12…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/een-huis-vol/seizoen-23/een-huis-vol_265",
+     "titel": "Een huis vol",
+     "uitzending": "2027-01-01T18:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "7:14"
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-04T18:05:00.000Z",
+    "zender": "NPO 1",
+    "titel": "Een huis vol",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|gouda|nbe nieuwjaarsconcert 2027 the roaring twenties",
+   "omroep": "west",
+   "gemeente": "Gouda",
+   "plaats": "Gouda",
+   "persoon": null,
+   "programma": "NBE Nieuwjaarsconcert 2027: The Roaring Twenties",
+   "zender": "NPO 3",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2027-01-01T21:41:18.934Z",
+   "bijgewerkt": "2027-01-01T21:41:18.934Z",
+   "momenten": [
+    {
+     "gezien": "2027-01-01T21:41:18.934Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Ga maar naar het podium, dan ga ik jou aankondigen. Dames en heren, Jala Heywood komt uit Gouda, is 18 jaar oud... speelt contrabas, zingt en is een waanzinnig talent. Geef haar een ongelooflijk…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/serie/nieuwjaarsconcert/seizoen-1/nbe-nieuwjaarsconcert-2027-the-roaring-twenties",
+     "titel": "NBE Nieuwjaarsconcert 2027: The Roaring Twenties",
+     "uitzending": "2027-01-01T17:25:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "55:07"
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-03T08:40:00.000Z",
+    "zender": "NPO 3",
+    "titel": "NBE Nieuwjaarsconcert 2027: The roaring twenties",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "west|den haag|hans teeuwen de laffe verlosser",
+   "omroep": "west",
+   "gemeente": "Den Haag",
+   "plaats": "Scheveningen",
+   "persoon": null,
+   "programma": "Hans Teeuwen: De Laffe Verlosser",
+   "zender": "NPO 3",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2027-01-01T21:41:18.934Z",
+   "bijgewerkt": "2027-01-01T21:41:18.934Z",
+   "momenten": [
+    {
+     "gezien": "2027-01-01T21:41:18.934Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "or onze Stan. De jaren gingen voorbij. Stan werd 18 jaar en hij was op een schoolfeest in Scheveningen... en hij was in een discotheek aan het dansen met een meisje. Dat meisje zei: Ik wil…",
+     "citaat": "",
+     "bron": "NPO-ondertitels",
+     "soort": "ondertitels",
+     "url": "https://npo.nl/start/video/hans-teeuwen-de-laffe-verlosser",
+     "titel": "Hans Teeuwen: De Laffe Verlosser",
+     "uitzending": "2027-01-01T19:30:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": "1:22:24"
+    }
+   ],
+   "volgende": null,
+   "status": "genoemd"
+  },
   {
    "sleutel": "west|den haag|tino martin krijgt drankverbod bij toppers geldt dat ook voor froger",
    "omroep": "west",
@@ -283,7 +487,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T17:56:00.000Z",
+    "start": "2027-01-04T17:58:00.000Z",
     "zender": "SBS6",
     "titel": "Overtreders",
     "herhaling": false
@@ -345,7 +549,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T17:56:00.000Z",
+    "start": "2027-01-04T17:58:00.000Z",
     "zender": "SBS6",
     "titel": "Overtreders",
     "herhaling": false
@@ -380,12 +584,7 @@
      "tijdcode": "21:02"
     }
    ],
-   "volgende": {
-    "start": "2027-01-01T13:05:00.000Z",
-    "zender": "NPO 3",
-    "titel": "Claudia de Breij: Oudejaarsconference 2026",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -559,81 +758,6 @@
     }
    ],
    "volgende": null,
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "rijnmond|rotterdam|een huis vol",
-   "omroep": "rijnmond",
-   "gemeente": "Rotterdam",
-   "plaats": "Euromast",
-   "persoon": null,
-   "programma": "Een huis vol",
-   "zender": "NPO 1",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-29T00:10:58.354Z",
-   "bijgewerkt": "2026-12-31T21:22:46.483Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-29T00:10:58.354Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "op huwelijksreis. Proost. Fijne reis. Naar de romantische stad Parijs. Picknicken bij de Euromast. Euromast? Ik bedoel... En eenmaal thuis breekt er een nieuw tijdperk aan. Jaaaa, ik ga naar de…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/een-huis-vol/seizoen-23/een-huis-vol_268",
-     "titel": "Een huis vol",
-     "uitzending": "2026-12-28T18:05:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "0:41"
-    },
-    {
-     "gezien": "2026-12-29T21:49:48.067Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "ij weer naar bed moet. (ze lacht) René is aangekomen op zijn werk. En zoals het een echte Rotterdammer betaamt... werkt hij, hoe kan het ook anders, in de haven. En het is in deze oase van roest dat…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/een-huis-vol/seizoen-23/een-huis-vol_269",
-     "titel": "Een huis vol",
-     "uitzending": "2026-12-29T18:05:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "9:30"
-    },
-    {
-     "gezien": "2026-12-29T21:49:48.067Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Een huis vol. De Rotterdamse familie Vianen met zeven kinderen is dit seizoen aangehaakt bij Een Huis Vol.",
-     "citaat": "",
-     "bron": "Tv-gids NPO 1",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/npo1",
-     "titel": "Een huis vol",
-     "uitzending": "2026-12-30T18:05:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    },
-    {
-     "gezien": "2026-12-31T21:22:46.483Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "egtuig krijg je boterhammen. Wil je die vruchten..? Ja! Ja? Dan ga ik die vers zetten. In Rotterdam is de familie Vianen vandaag in rep en roer. Want ze gaan op vakantie. Het hele huis is weer…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/een-huis-vol/seizoen-23/een-huis-vol_267",
-     "titel": "Een huis vol",
-     "uitzending": "2026-12-31T18:05:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "4:32"
-    }
-   ],
-   "volgende": {
-    "start": "2027-01-01T18:05:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Een huis vol",
-    "herhaling": false
-   },
    "status": "genoemd"
   },
   {
@@ -1122,7 +1246,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T15:10:00.000Z",
+    "start": "2027-01-05T14:20:00.000Z",
     "zender": "NPO 1",
     "titel": "Noord-Zuid-Oost-West",
     "herhaling": false
@@ -1210,7 +1334,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T15:10:00.000Z",
+    "start": "2027-01-05T14:20:00.000Z",
     "zender": "NPO 1",
     "titel": "Noord-Zuid-Oost-West",
     "herhaling": false
@@ -1298,7 +1422,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T15:10:00.000Z",
+    "start": "2027-01-05T14:20:00.000Z",
     "zender": "NPO 1",
     "titel": "Noord-Zuid-Oost-West",
     "herhaling": false
@@ -1365,7 +1489,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T15:10:00.000Z",
+    "start": "2027-01-05T14:20:00.000Z",
     "zender": "NPO 1",
     "titel": "Noord-Zuid-Oost-West",
     "herhaling": false
@@ -2044,7 +2168,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T15:10:00.000Z",
+    "start": "2027-01-05T14:20:00.000Z",
     "zender": "NPO 1",
     "titel": "Noord-Zuid-Oost-West",
     "herhaling": false
@@ -2258,42 +2382,6 @@
    "status": "genoemd"
   },
   {
-   "sleutel": "rijnmond|molenlanden|een huis vol",
-   "omroep": "rijnmond",
-   "gemeente": "Molenlanden",
-   "plaats": "Streefkerk",
-   "persoon": null,
-   "programma": "Een huis vol",
-   "zender": "NPO 1",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-29T00:10:58.354Z",
-   "bijgewerkt": "2026-12-29T00:10:58.354Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-29T00:10:58.354Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "geen uur. Nou. Dat is toch heerlijk. Alle vijf weer gehad. (muziek) In het Zuid-Hollandse Streefkerk... woont de veertienkoppige familie Kooiman. Hier hebben Jasper en Esther Kooiman een enorme…",
-     "citaat": "",
-     "bron": "NPO-ondertitels",
-     "soort": "ondertitels",
-     "url": "https://npo.nl/start/serie/een-huis-vol/seizoen-23/een-huis-vol_268",
-     "titel": "Een huis vol",
-     "uitzending": "2026-12-28T18:05:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": "0:41"
-    }
-   ],
-   "volgende": {
-    "start": "2027-01-01T18:05:00.000Z",
-    "zender": "NPO 1",
-    "titel": "Een huis vol",
-    "herhaling": false
-   },
-   "status": "genoemd"
-  },
-  {
    "sleutel": "rijnmond|hendrik ido ambacht|een huis vol",
    "omroep": "rijnmond",
    "gemeente": "Hendrik-Ido-Ambacht",
@@ -2322,7 +2410,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T18:05:00.000Z",
+    "start": "2027-01-04T18:05:00.000Z",
     "zender": "NPO 1",
     "titel": "Een huis vol",
     "herhaling": false
@@ -2975,7 +3063,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T18:00:00.000Z",
+    "start": "2027-01-02T18:00:00.000Z",
     "zender": "NPO 2",
     "titel": "Jeugdjournaal",
     "herhaling": false
@@ -3813,12 +3901,7 @@
      "tijdcode": null
     }
    ],
-   "volgende": {
-    "start": "2027-01-01T16:05:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Het grote Junior Songfestival concert",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -3862,12 +3945,7 @@
      "tijdcode": null
     }
    ],
-   "volgende": {
-    "start": "2027-01-01T16:05:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Het grote Junior Songfestival concert",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -3968,12 +4046,7 @@
      "tijdcode": null
     }
    ],
-   "volgende": {
-    "start": "2027-01-01T16:05:00.000Z",
-    "zender": "NPO 2",
-    "titel": "Het grote Junior Songfestival concert",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -4035,12 +4108,7 @@
      "tijdcode": null
     }
    ],
-   "volgende": {
-    "start": "2027-01-01T14:01:00.000Z",
-    "zender": "RTL 4",
-    "titel": "The Pianoman: De grootste pianobar van Nederland",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -4323,7 +4391,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T18:15:00.000Z",
+    "start": "2027-01-04T18:15:00.000Z",
     "zender": "NPO 2",
     "titel": "Waku waku",
     "herhaling": false
@@ -4664,7 +4732,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T17:56:00.000Z",
+    "start": "2027-01-04T17:58:00.000Z",
     "zender": "SBS6",
     "titel": "Overtreders",
     "herhaling": false
@@ -5639,12 +5707,7 @@
      "tijdcode": "1:13"
     }
    ],
-   "volgende": {
-    "start": "2027-01-01T17:25:00.000Z",
-    "zender": "NPO 2",
-    "titel": "De faker feestmaand",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -8252,12 +8315,7 @@
      "tijdcode": null
     }
    ],
-   "volgende": {
-    "start": "2027-01-01T17:25:00.000Z",
-    "zender": "NPO 2",
-    "titel": "De faker feestmaand",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -8869,12 +8927,7 @@
      "tijdcode": "3:38"
     }
    ],
-   "volgende": {
-    "start": "2027-01-01T16:30:00.000Z",
-    "zender": "NPO 3",
-    "titel": "Boerderij Van Dorst kerstspecial",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -8936,12 +8989,7 @@
      "tijdcode": null
     }
    ],
-   "volgende": {
-    "start": "2027-01-01T17:25:00.000Z",
-    "zender": "NPO 2",
-    "titel": "De faker feestmaand",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
@@ -11335,12 +11383,7 @@
      "tijdcode": null
     }
    ],
-   "volgende": {
-    "start": "2027-01-01T17:25:00.000Z",
-    "zender": "NPO 2",
-    "titel": "De faker feestmaand",
-    "herhaling": true
-   },
+   "volgende": null,
    "status": "genoemd"
   },
   {
