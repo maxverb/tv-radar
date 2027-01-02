@@ -1,5 +1,5 @@
 {
- "gemaakt": "2027-01-01T21:41:18.934Z",
+ "gemaakt": "2027-01-02T02:13:01.450Z",
  "ai": false,
  "aiMelding": "Mistral vraagt eerst om een betaalmethode of tegoed in het account (HTTP 402)",
  "omroepen": {
@@ -45,9 +45,9 @@
    "id": "nieuws",
    "naam": "Tv-nieuws en persberichten",
    "ok": true,
-   "aantal": 3,
-   "melding": "4 van 4 bronnen bereikbaar, 3 nieuwe artikelen gelezen",
-   "op": "2027-01-01T21:41:18.934Z"
+   "aantal": 0,
+   "melding": "4 van 4 bronnen bereikbaar, 0 nieuwe artikelen gelezen",
+   "op": "2027-01-02T02:13:01.450Z"
   },
   {
    "id": "deelnemers",
@@ -55,34 +55,119 @@
    "ok": true,
    "aantal": 49,
    "melding": "49 pagina's met iemand uit de regio in beeld",
-   "op": "2027-01-01T21:41:18.934Z"
+   "op": "2027-01-02T02:13:01.450Z"
   },
   {
    "id": "ondertitels",
    "naam": "NPO-ondertitels",
    "ok": true,
-   "aantal": 15,
-   "melding": "15 nieuwe uitzendingen doorzocht, bij 37 is er (nog) geen ondertitel",
-   "op": "2027-01-01T21:41:18.934Z"
+   "aantal": 1,
+   "melding": "1 nieuwe uitzendingen doorzocht, bij 39 is er (nog) geen ondertitel",
+   "op": "2027-01-02T02:13:01.450Z"
   },
   {
    "id": "gids",
    "naam": "Tv-gids (TVgids.nl)",
    "ok": true,
-   "aantal": 2585,
-   "melding": "2585 uitzendingen gelezen",
-   "op": "2027-01-01T21:41:18.934Z"
+   "aantal": 2582,
+   "melding": "2582 uitzendingen gelezen",
+   "op": "2027-01-02T02:13:01.450Z"
   }
  ],
  "telling": {
-  "beoordeeld": 3,
-  "nieuw": 2,
-  "moment": 2,
-  "dubbel": 0,
+  "beoordeeld": 4,
+  "nieuw": 1,
+  "moment": 1,
+  "dubbel": 2,
   "uitgesteld": 0,
   "aanroepen": 0
  },
  "signalen": [
+  {
+   "sleutel": "west|wassenaar|nederland in beeld",
+   "omroep": "west",
+   "gemeente": "Wassenaar",
+   "plaats": "Wassenaar",
+   "persoon": null,
+   "programma": "Nederland in beeld",
+   "zender": "SBS6",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2026-12-27T01:01:55.228Z",
+   "bijgewerkt": "2027-01-02T02:13:01.450Z",
+   "momenten": [
+    {
+     "gezien": "2026-12-27T01:01:55.228Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Nederland in beeld. Verscholen tussen de duinen en het groen ligt Museum Voorlinden in Wassenaar.",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Nederland in beeld",
+     "uitzending": "2027-01-03T15:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    },
+    {
+     "gezien": "2027-01-02T02:13:01.450Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Nederland in beeld. Verscholen tussen de duinen en het groen ligt Museum Voorlinden in Wassenaar.",
+     "citaat": "",
+     "bron": "Tv-gids SBS6",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/sbs6",
+     "titel": "Nederland in beeld",
+     "uitzending": "2027-01-09T09:00:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-03T15:03:00.000Z",
+    "zender": "SBS6",
+    "titel": "Nederland in beeld",
+    "herhaling": false
+   },
+   "status": "genoemd"
+  },
+  {
+   "sleutel": "rijnmond|schiedam|brandweer 010",
+   "omroep": "rijnmond",
+   "gemeente": "Schiedam",
+   "plaats": "Schiedam",
+   "persoon": null,
+   "programma": "Brandweer 010",
+   "zender": "Veronica",
+   "rol": "onderwerp",
+   "zekerheid": 1,
+   "onbevestigd": true,
+   "eerstGezien": "2027-01-02T02:13:01.450Z",
+   "bijgewerkt": "2027-01-02T02:13:01.450Z",
+   "momenten": [
+    {
+     "gezien": "2027-01-02T02:13:01.450Z",
+     "gebeurtenis": "genoemd",
+     "samenvatting": "Brandweer 010. De brandweer in Schiedam rukt uit voor een woningbrand waarbij de bewoner weigert te vertrekken.",
+     "citaat": "",
+     "bron": "Tv-gids Veronica",
+     "soort": "gids",
+     "url": "https://www.tvgids.nl/gids/veronica",
+     "titel": "Brandweer 010",
+     "uitzending": "2027-01-09T18:05:00.000Z",
+     "heeftTijd": true,
+     "tijdcode": null
+    }
+   ],
+   "volgende": {
+    "start": "2027-01-02T18:04:00.000Z",
+    "zender": "Veronica",
+    "titel": "Brandweer 010",
+    "herhaling": true
+   },
+   "status": "genoemd"
+  },
   {
    "sleutel": "rijnmond|rotterdam|een huis vol",
    "omroep": "rijnmond",
@@ -709,10 +794,10 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-01T21:21:00.000Z",
+    "start": "2027-01-04T14:05:00.000Z",
     "zender": "RTL 5",
     "titel": "Als de brandweer",
-    "herhaling": false
+    "herhaling": true
    },
    "status": "genoemd"
   },
@@ -1822,7 +1907,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-03T17:30:00.000Z",
+    "start": "2027-01-03T17:48:00.000Z",
     "zender": "RTL 5",
     "titel": "P.I. Haaglanden",
     "herhaling": true
@@ -3257,7 +3342,7 @@
     }
    ],
    "volgende": {
-    "start": "2027-01-03T22:00:00.000Z",
+    "start": "2027-01-03T21:47:00.000Z",
     "zender": "RTL 5",
     "titel": "Scheveningen: Dag & nacht",
     "herhaling": true
@@ -3342,42 +3427,6 @@
     }
    ],
    "volgende": null,
-   "status": "genoemd"
-  },
-  {
-   "sleutel": "west|wassenaar|nederland in beeld",
-   "omroep": "west",
-   "gemeente": "Wassenaar",
-   "plaats": "Wassenaar",
-   "persoon": null,
-   "programma": "Nederland in beeld",
-   "zender": "SBS6",
-   "rol": "onderwerp",
-   "zekerheid": 1,
-   "onbevestigd": true,
-   "eerstGezien": "2026-12-27T01:01:55.228Z",
-   "bijgewerkt": "2026-12-27T01:01:55.228Z",
-   "momenten": [
-    {
-     "gezien": "2026-12-27T01:01:55.228Z",
-     "gebeurtenis": "genoemd",
-     "samenvatting": "Nederland in beeld. Verscholen tussen de duinen en het groen ligt Museum Voorlinden in Wassenaar.",
-     "citaat": "",
-     "bron": "Tv-gids SBS6",
-     "soort": "gids",
-     "url": "https://www.tvgids.nl/gids/sbs6",
-     "titel": "Nederland in beeld",
-     "uitzending": "2027-01-03T15:00:00.000Z",
-     "heeftTijd": true,
-     "tijdcode": null
-    }
-   ],
-   "volgende": {
-    "start": "2027-01-03T15:03:00.000Z",
-    "zender": "SBS6",
-    "titel": "Nederland in beeld",
-    "herhaling": false
-   },
    "status": "genoemd"
   },
   {
@@ -6151,7 +6200,12 @@
      "tijdcode": "31:21"
     }
    ],
-   "volgende": null,
+   "volgende": {
+    "start": "2027-01-09T18:55:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Blauw bloed",
+    "herhaling": false
+   },
    "status": "genoemd"
   },
   {
@@ -6182,7 +6236,12 @@
      "tijdcode": "31:21"
     }
    ],
-   "volgende": null,
+   "volgende": {
+    "start": "2027-01-09T18:55:00.000Z",
+    "zender": "NPO 2",
+    "titel": "Blauw bloed",
+    "herhaling": false
+   },
    "status": "genoemd"
   },
   {
